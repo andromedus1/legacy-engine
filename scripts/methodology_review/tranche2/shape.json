@@ -1,0 +1,60 @@
+{
+ "subjects": 92,
+ "opponents": 86,
+ "ordered_cells": 7826,
+ "era_cell_n_dist": {
+  "0": 4256,
+  "1": 1321,
+  "2-4": 1237,
+  "5-9": 518,
+  "10-19": 238,
+  "20+": 256
+ },
+ "fallback_cell_n_dist": {
+  "0": 3806,
+  "1": 730,
+  "2-4": 1130,
+  "5-9": 842,
+  "10-19": 586,
+  "20+": 732
+ },
+ "era_share_empty": 0.5438,
+ "era_and_fallback_both_empty": 0.4367,
+ "field_weight_in_empty_cells_median": 0.226,
+ "field_weight_in_cells_under5_median": 0.835,
+ "row_total_matches_quartiles": [
+  35,
+  115,
+  276,
+  1468
+ ],
+ "rows_under_30_matches": 19,
+ "rows_under_100": 45,
+ "rows_200plus": 25,
+ "unordered_pairs_among_subjects": 3655,
+ "unordered_observed": 1780,
+ "total_matches_in_era_cells_unordered": 10106,
+ "closed_triads_all_edges_ge_1": 19476,
+ "units_in_such_triads_ge_1": 86,
+ "pairs_ge_1": 1780,
+ "closed_triads_all_edges_ge_3": 5028,
+ "units_in_such_triads_ge_3": 72,
+ "pairs_ge_3": 810,
+ "closed_triads_all_edges_ge_5": 2555,
+ "units_in_such_triads_ge_5": 58,
+ "pairs_ge_5": 506,
+ "closed_triads_all_edges_ge_10": 1007,
+ "units_in_such_triads_ge_10": 35,
+ "pairs_ge_10": 247,
+ "components_sizes": [
+  86,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "isolated_units": 6,
+ "units_all_wins_or_all_losses_with_matches": 2,
+ "units_no_matches": 5
+}

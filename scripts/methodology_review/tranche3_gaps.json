@@ -1,0 +1,72 @@
+{
+ "pre_cells": 1470,
+ "names": 83,
+ "names_in_decks_archetype": 83,
+ "names_missing": [],
+ "entities_with_gaps": 54,
+ "example_gaps": {
+  "4c (no Blue) Stompy": [
+   [
+    "2024-03-30",
+    "2024-12-16"
+   ]
+  ],
+  "4c (no Green) Reanimator": [
+   [
+    "2023-12-31",
+    "2024-08-26"
+   ],
+   [
+    "2023-12-31",
+    "2025-11-10"
+   ]
+  ],
+  "4c (no Red) Midrange": [
+   [
+    "2024-03-30",
+    "2024-12-16"
+   ]
+  ],
+  "Ad Nauseam Tendrils": [
+   [
+    "2026-06-19",
+    "2026-08-10"
+   ]
+  ],
+  "Black Midrange": [
+   [
+    "2023-12-31",
+    "2024-08-26"
+   ],
+   [
+    "2023-12-31",
+    "2025-03-31"
+   ],
+   [
+    "2024-03-30",
+    "2024-12-16"
+   ]
+  ],
+  "Blue Artifacts": [
+   [
+    "2024-03-30",
+    "2024-12-16"
+   ],
+   [
+    "2026-06-19",
+    "2026-08-10"
+   ]
+  ]
+ },
+ "pre_cells_by_history": {
+  "no earlier pairing rows": 440,
+  "entirely outside gaps": 341,
+  "partly inside gaps": 190,
+  "entirely inside gaps": 499
+ },
+ "deciding_floor_pre_cells_by_history": {
+  "entirely inside gaps": 12,
+  "partly inside gaps": 8,
+  "entirely outside gaps": 4
+ }
+}

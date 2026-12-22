@@ -1,0 +1,1383 @@
+{
+ "db": "data/benchmarks/methodology-review-deck-rankings-2026-12-20/legacy-snapshot-2026-12-20.duckdb",
+ "origins": [
+  {
+   "phase": "development",
+   "fold_id": "2026-07-13--2026-07-20",
+   "note": null,
+   "decisive_matches": 278,
+   "directed_cases_scored": 523,
+   "directed_cases_skipped": 33,
+   "weight_by_stratum": {
+    "n=0": 35.0,
+    "n>=8": 129.0,
+    "n=1-7": 97.5
+   }
+  },
+  {
+   "phase": "development",
+   "fold_id": "2026-07-20--2026-07-27",
+   "note": null,
+   "decisive_matches": 229,
+   "directed_cases_scored": 379,
+   "directed_cases_skipped": 79,
+   "weight_by_stratum": {
+    "n>=8": 94.5,
+    "n=1-7": 58.5,
+    "n=0": 36.5
+   }
+  },
+  {
+   "phase": "development",
+   "fold_id": "2026-07-27--2026-08-03",
+   "note": null,
+   "decisive_matches": 186,
+   "directed_cases_scored": 297,
+   "directed_cases_skipped": 75,
+   "weight_by_stratum": {
+    "n>=8": 74.0,
+    "n=1-7": 53.0,
+    "n=0": 21.5
+   }
+  },
+  {
+   "phase": "confirmation",
+   "fold_id": "2026-08-17--2026-08-24",
+   "note": null,
+   "decisive_matches": 900,
+   "directed_cases_scored": 1594,
+   "directed_cases_skipped": 206,
+   "weight_by_stratum": {
+    "n>=8": 326.5,
+    "n=1-7": 313.5,
+    "n=0": 157.0
+   }
+  },
+  {
+   "phase": "confirmation",
+   "fold_id": "2026-08-24--2026-08-31",
+   "note": null,
+   "decisive_matches": 372,
+   "directed_cases_scored": 630,
+   "directed_cases_skipped": 114,
+   "weight_by_stratum": {
+    "n>=8": 114.5,
+    "n=1-7": 145.5,
+    "n=0": 55.0
+   }
+  },
+  {
+   "phase": "confirmation",
+   "fold_id": "2026-08-31--2026-09-04",
+   "note": null,
+   "decisive_matches": 53,
+   "directed_cases_scored": 103,
+   "directed_cases_skipped": 3,
+   "weight_by_stratum": {
+    "n=1-7": 23.0,
+    "n>=8": 19.0,
+    "n=0": 9.5
+   }
+  }
+ ],
+ "summary": {
+  "development": {
+   "all": {
+    "events": 43,
+    "weight": 599.5,
+    "log_loss": {
+     "served": 0.696730285071411,
+     "reconciled": 0.6958100201922667,
+     "ablated": 0.6909331295751336,
+     "pooled-row": 0.6894070314246629,
+     "two-row": 0.6860769135594955,
+     "constant": 0.6931471805599454
+    },
+    "differences": {
+     "served minus reconciled": {
+      "point": 0.0009202648791443169,
+      "interval95": [
+       0.0006647877509988742,
+       0.0012488933194655383
+      ]
+     },
+     "served minus ablated": {
+      "point": 0.005797155496277351,
+      "interval95": [
+       -0.006888025720116375,
+       0.018989078122500058
+      ]
+     },
+     "served minus pooled-row": {
+      "point": 0.007323253646748129,
+      "interval95": [
+       -0.005387646007556479,
+       0.020792463315373544
+      ]
+     },
+     "served minus two-row": {
+      "point": 0.010653371511915477,
+      "interval95": [
+       -0.003268423190739611,
+       0.026176968451099958
+      ]
+     },
+     "reconciled minus two-row": {
+      "point": 0.00973310663277116,
+      "interval95": [
+       -0.004097788031330318,
+       0.02498487615213152
+      ]
+     },
+     "reconciled minus pooled-row": {
+      "point": 0.006402988767603812,
+      "interval95": [
+       -0.006257863246596385,
+       0.019906336113944323
+      ]
+     },
+     "two-row minus pooled-row": {
+      "point": -0.003330117865167348,
+      "interval95": [
+       -0.007514923835408083,
+       -1.3949430230364435e-05
+      ]
+     },
+     "served minus constant": {
+      "point": 0.0035831045114655957,
+      "interval95": [
+       -0.008429125113508129,
+       0.015537129193655241
+      ]
+     },
+     "reconciled minus constant": {
+      "point": 0.002662839632321279,
+      "interval95": [
+       -0.009402573901623912,
+       0.01460298696400375
+      ]
+     },
+     "two-row minus constant": {
+      "point": -0.007070267000449881,
+      "interval95": [
+       -0.015638084983515377,
+       -0.0004064090949370547
+      ]
+     },
+     "pooled-row minus constant": {
+      "point": -0.0037401491352825333,
+      "interval95": [
+       -0.008244607967790252,
+       -0.00033922185746992906
+      ]
+     }
+    }
+   },
+   "n=0": {
+    "events": 28,
+    "weight": 93.0,
+    "log_loss": {
+     "served": 0.6924792388882249,
+     "reconciled": 0.6911346709437315,
+     "ablated": 0.6924792388882249,
+     "pooled-row": 0.6853043300548138,
+     "two-row": 0.6795508670941574,
+     "constant": 0.6931471805599453
+    },
+    "differences": {
+     "served minus reconciled": {
+      "point": 0.0013445679444934466,
+      "interval95": [
+       0.0005106655123916504,
+       0.002669707949563449
+      ]
+     },
+     "served minus ablated": {
+      "point": 0.0,
+      "interval95": [
+       -1.1102230246251565e-16,
+       0.0
+      ]
+     },
+     "served minus pooled-row": {
+      "point": 0.007174908833411098,
+      "interval95": [
+       -0.010247886382765636,
+       0.029960948877609028
+      ]
+     },
+     "served minus two-row": {
+      "point": 0.012928371794067584,
+      "interval95": [
+       -0.01057464374405015,
+       0.04177967480101097
+      ]
+     },
+     "reconciled minus two-row": {
+      "point": 0.011583803849574137,
+      "interval95": [
+       -0.011606681380746275,
+       0.04017203640179878
+      ]
+     },
+     "reconciled minus pooled-row": {
+      "point": 0.005830340888917651,
+      "interval95": [
+       -0.011292205028314295,
+       0.028271458636371594
+      ]
+     },
+     "two-row minus pooled-row": {
+      "point": -0.005753462960656486,
+      "interval95": [
+       -0.018395000017490726,
+       0.0060858353530469644
+      ]
+     },
+     "served minus constant": {
+      "point": -0.0006679416717203512,
+      "interval95": [
+       -0.018861263814392903,
+       0.018960289954398135
+      ]
+     },
+     "reconciled minus constant": {
+      "point": -0.002012509616213798,
+      "interval95": [
+       -0.020167594215525497,
+       0.017358260362086764
+      ]
+     },
+     "two-row minus constant": {
+      "point": -0.013596313465787935,
+      "interval95": [
+       -0.03991577379184352,
+       0.010031836185286469
+      ]
+     },
+     "pooled-row minus constant": {
+      "point": -0.007842850505131449,
+      "interval95": [
+       -0.023263405205830923,
+       0.00502871393005333
+      ]
+     }
+    }
+   },
+   "n>=8": {
+    "events": 41,
+    "weight": 297.5,
+    "log_loss": {
+     "served": 0.6977189370986819,
+     "reconciled": 0.6974618131535862,
+     "ablated": 0.6924638170858736,
+     "pooled-row": 0.6919922806610312,
+     "two-row": 0.6900581055249944,
+     "constant": 0.6931471805599452
+    },
+    "differences": {
+     "served minus reconciled": {
+      "point": 0.00025712394509569414,
+      "interval95": [
+       0.0001822967031400724,
+       0.000336489099083237
+      ]
+     },
+     "served minus ablated": {
+      "point": 0.0052551200128083675,
+      "interval95": [
+       -0.017801758792574063,
+       0.028451551047709134
+      ]
+     },
+     "served minus pooled-row": {
+      "point": 0.00572665643765069,
+      "interval95": [
+       -0.015535683744648865,
+       0.026980108121501645
+      ]
+     },
+     "served minus two-row": {
+      "point": 0.0076608315736875765,
+      "interval95": [
+       -0.012995364111720642,
+       0.029340440404814983
+      ]
+     },
+     "reconciled minus two-row": {
+      "point": 0.007403707628591882,
+      "interval95": [
+       -0.01322716112411293,
+       0.029078938297444012
+      ]
+     },
+     "reconciled minus pooled-row": {
+      "point": 0.005469532492554996,
+      "interval95": [
+       -0.015762795397882723,
+       0.02672051313714463
+      ]
+     },
+     "two-row minus pooled-row": {
+      "point": -0.0019341751360368864,
+      "interval95": [
+       -0.006734398404614317,
+       0.0027990403434320354
+      ]
+     },
+     "served minus constant": {
+      "point": 0.00457175653873676,
+      "interval95": [
+       -0.017674862620648768,
+       0.027548935144854125
+      ]
+     },
+     "reconciled minus constant": {
+      "point": 0.004314632593641066,
+      "interval95": [
+       -0.01790759774914641,
+       0.02727383177976206
+      ]
+     },
+     "two-row minus constant": {
+      "point": -0.0030890750349508167,
+      "interval95": [
+       -0.012775826644336963,
+       0.00657442613167003
+      ]
+     },
+     "pooled-row minus constant": {
+      "point": -0.0011548998989139303,
+      "interval95": [
+       -0.006152924294838491,
+       0.0036648872235378605
+      ]
+     }
+    }
+   },
+   "n=1-7": {
+    "events": 38,
+    "weight": 209.0,
+    "log_loss": {
+     "served": 0.6972146071619527,
+     "reconciled": 0.695539202365095,
+     "ablated": 0.6880662984719633,
+     "pooled-row": 0.6875526753460809,
+     "two-row": 0.6833138404089716,
+     "constant": 0.693147180559945
+    },
+    "differences": {
+     "served minus reconciled": {
+      "point": 0.0016754047968576824,
+      "interval95": [
+       0.0011919397462409886,
+       0.0022734688878329745
+      ]
+     },
+     "served minus ablated": {
+      "point": 0.009148308689989393,
+      "interval95": [
+       -0.005091871711354279,
+       0.023307302325944024
+      ]
+     },
+     "served minus pooled-row": {
+      "point": 0.009661931815871827,
+      "interval95": [
+       -0.003515301077598343,
+       0.02308791159628365
+      ]
+     },
+     "served minus two-row": {
+      "point": 0.01390076675298113,
+      "interval95": [
+       -0.0023681220729554475,
+       0.031541115503556094
+      ]
+     },
+     "reconciled minus two-row": {
+      "point": 0.012225361956123448,
+      "interval95": [
+       -0.004048010356427767,
+       0.029848300239159187
+      ]
+     },
+     "reconciled minus pooled-row": {
+      "point": 0.007986527019014145,
+      "interval95": [
+       -0.00509060873342182,
+       0.021083990352141257
+      ]
+     },
+     "two-row minus pooled-row": {
+      "point": -0.004238834937109304,
+      "interval95": [
+       -0.01399610171629595,
+       0.0034817546529910537
+      ]
+     },
+     "served minus constant": {
+      "point": 0.004067426602007762,
+      "interval95": [
+       -0.011348564464255362,
+       0.01812366215717054
+      ]
+     },
+     "reconciled minus constant": {
+      "point": 0.0023920218051500797,
+      "interval95": [
+       -0.012777059485935771,
+       0.01599736800533136
+      ]
+     },
+     "two-row minus constant": {
+      "point": -0.009833340150973369,
+      "interval95": [
+       -0.029608646721419163,
+       0.0056045099856333325
+      ]
+     },
+     "pooled-row minus constant": {
+      "point": -0.005594505213864065,
+      "interval95": [
+       -0.015448895854118905,
+       0.002288886265160217
+      ]
+     }
+    }
+   }
+  },
+  "confirmation": {
+   "all": {
+    "events": 36,
+    "weight": 1163.5,
+    "log_loss": {
+     "served": 0.6896496900753948,
+     "reconciled": 0.6888674877897198,
+     "ablated": 0.690971217649856,
+     "pooled-row": 0.6905131581866468,
+     "two-row": 0.6879894988146984,
+     "constant": 0.6931471805599462
+    },
+    "differences": {
+     "served minus reconciled": {
+      "point": 0.0007822022856749378,
+      "interval95": [
+       0.0006864695147426048,
+       0.0008962816121285133
+      ]
+     },
+     "served minus ablated": {
+      "point": -0.0013215275744612454,
+      "interval95": [
+       -0.011950693648228095,
+       0.005134098820610111
+      ]
+     },
+     "served minus pooled-row": {
+      "point": -0.0008634681112520415,
+      "interval95": [
+       -0.009637669798686077,
+       0.0033169591988867486
+      ]
+     },
+     "served minus two-row": {
+      "point": 0.0016601912606963865,
+      "interval95": [
+       -0.006253942441038163,
+       0.005948684631241097
+      ]
+     },
+     "reconciled minus two-row": {
+      "point": 0.0008779889750214487,
+      "interval95": [
+       -0.007080058379115295,
+       0.005128907570703056
+      ]
+     },
+     "reconciled minus pooled-row": {
+      "point": -0.0016456703969269793,
+      "interval95": [
+       -0.010367614035922013,
+       0.0024987920187306
+      ]
+     },
+     "two-row minus pooled-row": {
+      "point": -0.002523659371948428,
+      "interval95": [
+       -0.0052238414745715556,
+       -0.00012483797170814714
+      ]
+     },
+     "served minus constant": {
+      "point": -0.003497490484551391,
+      "interval95": [
+       -0.013004680184504847,
+       0.0015789372981753758
+      ]
+     },
+     "reconciled minus constant": {
+      "point": -0.004279692770226329,
+      "interval95": [
+       -0.013780727316640151,
+       0.0007119468163224729
+      ]
+     },
+     "two-row minus constant": {
+      "point": -0.0051576817452477774,
+      "interval95": [
+       -0.010201203650527457,
+       -0.0003110445633648373
+      ]
+     },
+     "pooled-row minus constant": {
+      "point": -0.0026340223732993495,
+      "interval95": [
+       -0.005189401495794388,
+       -0.00016112679829638488
+      ]
+     }
+    }
+   },
+   "n>=8": {
+    "events": 33,
+    "weight": 460.0,
+    "log_loss": {
+     "served": 0.6904973954289512,
+     "reconciled": 0.6902197918770219,
+     "ablated": 0.6924884679403481,
+     "pooled-row": 0.6911117216273392,
+     "two-row": 0.6888238467128893,
+     "constant": 0.693147180559946
+    },
+    "differences": {
+     "served minus reconciled": {
+      "point": 0.0002776035519292952,
+      "interval95": [
+       0.00020419204024457738,
+       0.0003951631741848649
+      ]
+     },
+     "served minus ablated": {
+      "point": -0.001991072511396963,
+      "interval95": [
+       -0.022124527448202813,
+       0.010395048966008402
+      ]
+     },
+     "served minus pooled-row": {
+      "point": -0.0006143261983880821,
+      "interval95": [
+       -0.019491981290011395,
+       0.011269935315457058
+      ]
+     },
+     "served minus two-row": {
+      "point": 0.0016735487160618456,
+      "interval95": [
+       -0.01582299489735073,
+       0.011549850217482338
+      ]
+     },
+     "reconciled minus two-row": {
+      "point": 0.0013959451641325504,
+      "interval95": [
+       -0.016119017366953092,
+       0.011257562876130223
+      ]
+     },
+     "reconciled minus pooled-row": {
+      "point": -0.0008919297503173773,
+      "interval95": [
+       -0.01978800375961376,
+       0.011027825630744115
+      ]
+     },
+     "two-row minus pooled-row": {
+      "point": -0.0022878749144499277,
+      "interval95": [
+       -0.005615407006004602,
+       0.0008639977729506532
+      ]
+     },
+     "served minus constant": {
+      "point": -0.002649785130994786,
+      "interval95": [
+       -0.02398256769611018,
+       0.011120335126250547
+      ]
+     },
+     "reconciled minus constant": {
+      "point": -0.0029273886829240814,
+      "interval95": [
+       -0.024279469260501063,
+       0.010834465301424068
+      ]
+     },
+     "two-row minus constant": {
+      "point": -0.004323333847056632,
+      "interval95": [
+       -0.010666861065412925,
+       0.0015077418532707387
+      ]
+     },
+     "pooled-row minus constant": {
+      "point": -0.002035458932606704,
+      "interval95": [
+       -0.005108534925955532,
+       0.0006024158361971343
+      ]
+     }
+    }
+   },
+   "n=1-7": {
+    "events": 35,
+    "weight": 482.0,
+    "log_loss": {
+     "served": 0.6917556898878353,
+     "reconciled": 0.6904567488896289,
+     "ablated": 0.693045532165103,
+     "pooled-row": 0.6923371529745236,
+     "two-row": 0.6916829395218683,
+     "constant": 0.6931471805599458
+    },
+    "differences": {
+     "served minus reconciled": {
+      "point": 0.001298940998206377,
+      "interval95": [
+       0.0010292823845960974,
+       0.0014858057580601214
+      ]
+     },
+     "served minus ablated": {
+      "point": -0.0012898422772676943,
+      "interval95": [
+       -0.010915671427211171,
+       0.005633921367189987
+      ]
+     },
+     "served minus pooled-row": {
+      "point": -0.000581463086688272,
+      "interval95": [
+       -0.009575754445636853,
+       0.005454409646662883
+      ]
+     },
+     "served minus two-row": {
+      "point": 7.275036596698925e-05,
+      "interval95": [
+       -0.009325908676952599,
+       0.006423614808441558
+      ]
+     },
+     "reconciled minus two-row": {
+      "point": -0.0012261906322393878,
+      "interval95": [
+       -0.010699816912171922,
+       0.005083291338706997
+      ]
+     },
+     "reconciled minus pooled-row": {
+      "point": -0.001880404084894649,
+      "interval95": [
+       -0.010558101030267997,
+       0.004154618690215717
+      ]
+     },
+     "two-row minus pooled-row": {
+      "point": -0.0006542134526552612,
+      "interval95": [
+       -0.004092791694040754,
+       0.0027119711067673524
+      ]
+     },
+     "served minus constant": {
+      "point": -0.0013914906721105291,
+      "interval95": [
+       -0.01052769572300638,
+       0.0054562100006827485
+      ]
+     },
+     "reconciled minus constant": {
+      "point": -0.0026904316703169062,
+      "interval95": [
+       -0.011696750771129416,
+       0.004150692066367978
+      ]
+     },
+     "two-row minus constant": {
+      "point": -0.0014642410380775184,
+      "interval95": [
+       -0.008059546982581933,
+       0.005865542636368515
+      ]
+     },
+     "pooled-row minus constant": {
+      "point": -0.0008100275854222572,
+      "interval95": [
+       -0.004238118248526157,
+       0.0034201317301729706
+      ]
+     }
+    }
+   },
+   "n=0": {
+    "events": 29,
+    "weight": 221.5,
+    "log_loss": {
+     "served": 0.6833064107425172,
+     "reconciled": 0.6826007440862673,
+     "ablated": 0.6833064107425172,
+     "pooled-row": 0.6853009474847249,
+     "two-row": 0.6782195735143635,
+     "constant": 0.6931471805599456
+    },
+    "differences": {
+     "served minus reconciled": {
+      "point": 0.000705666656249937,
+      "interval95": [
+       0.0004965124609839222,
+       0.0011206073887918278
+      ]
+     },
+     "served minus ablated": {
+      "point": 0.0,
+      "interval95": [
+       0.0,
+       0.0
+      ]
+     },
+     "served minus pooled-row": {
+      "point": -0.001994536742207731,
+      "interval95": [
+       -0.01825236886376136,
+       0.017888038601038714
+      ]
+     },
+     "served minus two-row": {
+      "point": 0.005086837228153729,
+      "interval95": [
+       -0.016255265857037404,
+       0.02907886349957234
+      ]
+     },
+     "reconciled minus two-row": {
+      "point": 0.004381170571903792,
+      "interval95": [
+       -0.01684031441943179,
+       0.028099950047278166
+      ]
+     },
+     "reconciled minus pooled-row": {
+      "point": -0.002700203398457668,
+      "interval95": [
+       -0.018770641582454783,
+       0.016940186006368152
+      ]
+     },
+     "two-row minus pooled-row": {
+      "point": -0.00708137397036146,
+      "interval95": [
+       -0.015473359821827182,
+       -0.0007095128481843238
+      ]
+     },
+     "served minus constant": {
+      "point": -0.00984076981742843,
+      "interval95": [
+       -0.02254042762068198,
+       0.006459079788422195
+      ]
+     },
+     "reconciled minus constant": {
+      "point": -0.010546436473678367,
+      "interval95": [
+       -0.02320700124316699,
+       0.005500868871087694
+      ]
+     },
+     "two-row minus constant": {
+      "point": -0.014927607045582159,
+      "interval95": [
+       -0.03206251551667305,
+       -0.0024211194736232233
+      ]
+     },
+     "pooled-row minus constant": {
+      "point": -0.007846233075220699,
+      "interval95": [
+       -0.016770944706337,
+       -0.0012633426913021273
+      ]
+     }
+    }
+   }
+  }
+ },
+ "calls": [
+  {
+   "fold_id": "2026-07-13--2026-07-20",
+   "phase": "development",
+   "eligible": 72,
+   "served_recompute_max_err": 4.440892098500626e-16,
+   "leaders": {
+    "served": [
+     [
+      "ReaShow",
+      0.5677
+     ],
+     [
+      "Oops! All Spells",
+      0.5596
+     ],
+     [
+      "Aluren",
+      0.5586
+     ]
+    ],
+    "reconciled": [
+     [
+      "ReaShow",
+      0.5348
+     ],
+     [
+      "Blue Artifacts",
+      0.5346
+     ],
+     [
+      "Oops! All Spells",
+      0.534
+     ]
+    ],
+    "pooled-row": [
+     [
+      "Oops! All Spells",
+      0.6104
+     ],
+     [
+      "ReaShow",
+      0.5971
+     ],
+     [
+      "Aluren",
+      0.5888
+     ]
+    ],
+    "two-row": [
+     [
+      "Oops! All Spells",
+      0.6069
+     ],
+     [
+      "ReaShow",
+      0.5931
+     ],
+     [
+      "Aluren",
+      0.5861
+     ]
+    ]
+   },
+   "leader_followup": {
+    "served": {
+     "deck": "ReaShow",
+     "wins_matches": [
+      0,
+      0
+     ]
+    },
+    "reconciled": {
+     "deck": "ReaShow",
+     "wins_matches": [
+      0,
+      0
+     ]
+    },
+    "pooled-row": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      3,
+      3
+     ]
+    },
+    "two-row": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      3,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "fold_id": "2026-07-20--2026-07-27",
+   "phase": "development",
+   "eligible": 73,
+   "served_recompute_max_err": 3.3306690738754696e-16,
+   "leaders": {
+    "served": [
+     [
+      "Oops! All Spells",
+      0.572
+     ],
+     [
+      "ReaShow",
+      0.5678
+     ],
+     [
+      "Aluren",
+      0.5552
+     ]
+    ],
+    "reconciled": [
+     [
+      "Oops! All Spells",
+      0.5377
+     ],
+     [
+      "Blue Artifacts",
+      0.5344
+     ],
+     [
+      "ReaShow",
+      0.5342
+     ]
+    ],
+    "pooled-row": [
+     [
+      "Oops! All Spells",
+      0.6346
+     ],
+     [
+      "ReaShow",
+      0.5971
+     ],
+     [
+      "Aluren",
+      0.5888
+     ]
+    ],
+    "two-row": [
+     [
+      "Oops! All Spells",
+      0.6293
+     ],
+     [
+      "ReaShow",
+      0.5911
+     ],
+     [
+      "Aluren",
+      0.5841
+     ]
+    ]
+   },
+   "leader_followup": {
+    "served": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      1,
+      3
+     ]
+    },
+    "reconciled": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      1,
+      3
+     ]
+    },
+    "pooled-row": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      1,
+      3
+     ]
+    },
+    "two-row": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      1,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "fold_id": "2026-07-27--2026-08-03",
+   "phase": "development",
+   "eligible": 77,
+   "served_recompute_max_err": 3.3306690738754696e-16,
+   "leaders": {
+    "served": [
+     [
+      "Oops! All Spells",
+      0.5745
+     ],
+     [
+      "ReaShow",
+      0.5666
+     ],
+     [
+      "Aluren",
+      0.5544
+     ]
+    ],
+    "reconciled": [
+     [
+      "Oops! All Spells",
+      0.5396
+     ],
+     [
+      "Blue Artifacts",
+      0.5358
+     ],
+     [
+      "ReaShow",
+      0.533
+     ]
+    ],
+    "pooled-row": [
+     [
+      "Oops! All Spells",
+      0.6168
+     ],
+     [
+      "ReaShow",
+      0.5971
+     ],
+     [
+      "Aluren",
+      0.5888
+     ]
+    ],
+    "two-row": [
+     [
+      "Oops! All Spells",
+      0.6098
+     ],
+     [
+      "ReaShow",
+      0.5894
+     ],
+     [
+      "Aluren",
+      0.5824
+     ]
+    ]
+   },
+   "leader_followup": {
+    "served": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      3,
+      3
+     ]
+    },
+    "reconciled": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      3,
+      3
+     ]
+    },
+    "pooled-row": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      3,
+      3
+     ]
+    },
+    "two-row": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      3,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "fold_id": "2026-08-17--2026-08-24",
+   "phase": "confirmation",
+   "eligible": 48,
+   "served_recompute_max_err": 5.551115123125783e-16,
+   "leaders": {
+    "served": [
+     [
+      "Aluren",
+      0.5458
+     ],
+     [
+      "Dimir Tempo",
+      0.5445
+     ],
+     [
+      "Tron",
+      0.5388
+     ]
+    ],
+    "reconciled": [
+     [
+      "Dimir Tempo",
+      0.5335
+     ],
+     [
+      "Tron",
+      0.5254
+     ],
+     [
+      "Aluren",
+      0.523
+     ]
+    ],
+    "pooled-row": [
+     [
+      "4c (no Green) Reanimator",
+      0.5676
+     ],
+     [
+      "Aluren",
+      0.5663
+     ],
+     [
+      "Oops! All Spells",
+      0.5656
+     ]
+    ],
+    "two-row": [
+     [
+      "Aluren",
+      0.5595
+     ],
+     [
+      "4c (no Green) Reanimator",
+      0.5589
+     ],
+     [
+      "Oops! All Spells",
+      0.5566
+     ]
+    ]
+   },
+   "leader_followup": {
+    "served": {
+     "deck": "Aluren",
+     "wins_matches": [
+      80,
+      137
+     ]
+    },
+    "reconciled": {
+     "deck": "Dimir Tempo",
+     "wins_matches": [
+      50,
+      111
+     ]
+    },
+    "pooled-row": {
+     "deck": "4c (no Green) Reanimator",
+     "wins_matches": [
+      0,
+      2
+     ]
+    },
+    "two-row": {
+     "deck": "Aluren",
+     "wins_matches": [
+      80,
+      137
+     ]
+    }
+   }
+  },
+  {
+   "fold_id": "2026-08-24--2026-08-31",
+   "phase": "confirmation",
+   "eligible": 55,
+   "served_recompute_max_err": 2.7755575615628914e-16,
+   "leaders": {
+    "served": [
+     [
+      "Dimir Delver",
+      0.5509
+     ],
+     [
+      "Dimir Tempo",
+      0.548
+     ],
+     [
+      "Aluren",
+      0.5443
+     ]
+    ],
+    "reconciled": [
+     [
+      "Dimir Tempo",
+      0.536
+     ],
+     [
+      "Dimir Delver",
+      0.5282
+     ],
+     [
+      "Aluren",
+      0.5219
+     ]
+    ],
+    "pooled-row": [
+     [
+      "Oops! All Spells",
+      0.5655
+     ],
+     [
+      "Dimir Delver",
+      0.5605
+     ],
+     [
+      "Ad Nauseam Tendrils",
+      0.5587
+     ]
+    ],
+    "two-row": [
+     [
+      "Oops! All Spells",
+      0.5583
+     ],
+     [
+      "Dimir Delver",
+      0.5534
+     ],
+     [
+      "Ad Nauseam Tendrils",
+      0.5514
+     ]
+    ]
+   },
+   "leader_followup": {
+    "served": {
+     "deck": "Dimir Delver",
+     "wins_matches": [
+      0,
+      0
+     ]
+    },
+    "reconciled": {
+     "deck": "Dimir Tempo",
+     "wins_matches": [
+      29,
+      55
+     ]
+    },
+    "pooled-row": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      3,
+      6
+     ]
+    },
+    "two-row": {
+     "deck": "Oops! All Spells",
+     "wins_matches": [
+      3,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "fold_id": "2026-08-31--2026-09-04",
+   "phase": "confirmation",
+   "eligible": 60,
+   "served_recompute_max_err": 2.7755575615628914e-16,
+   "leaders": {
+    "served": [
+     [
+      "Tron",
+      0.5663
+     ],
+     [
+      "Dimir Delver",
+      0.5505
+     ],
+     [
+      "Dimir Tempo",
+      0.5489
+     ]
+    ],
+    "reconciled": [
+     [
+      "Tron",
+      0.5411
+     ],
+     [
+      "Dimir Tempo",
+      0.5345
+     ],
+     [
+      "Dimir Delver",
+      0.5281
+     ]
+    ],
+    "pooled-row": [
+     [
+      "Tron",
+      0.567
+     ],
+     [
+      "Oops! All Spells",
+      0.5656
+     ],
+     [
+      "Ad Nauseam Tendrils",
+      0.5587
+     ]
+    ],
+    "two-row": [
+     [
+      "Tron",
+      0.5619
+     ],
+     [
+      "Oops! All Spells",
+      0.5526
+     ],
+     [
+      "Boros Energy",
+      0.5488
+     ]
+    ]
+   },
+   "leader_followup": {
+    "served": {
+     "deck": "Tron",
+     "wins_matches": [
+      2,
+      5
+     ]
+    },
+    "reconciled": {
+     "deck": "Tron",
+     "wins_matches": [
+      2,
+      5
+     ]
+    },
+    "pooled-row": {
+     "deck": "Tron",
+     "wins_matches": [
+      2,
+      5
+     ]
+    },
+    "two-row": {
+     "deck": "Tron",
+     "wins_matches": [
+      2,
+      5
+     ]
+    }
+   }
+  }
+ ]
+}

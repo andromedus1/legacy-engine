@@ -1,0 +1,199 @@
+{
+ "cell_keys": [
+  "ci_high",
+  "ci_low",
+  "direct",
+  "effective_prior_strength",
+  "field_share",
+  "is_mirror",
+  "mean",
+  "n",
+  "opponent",
+  "original_prior_strength",
+  "prior_contribution_fraction",
+  "prior_mean",
+  "prior_source",
+  "prior_strength",
+  "prior_strength_effective",
+  "prior_strength_original",
+  "source_identity",
+  "source_kind",
+  "subject",
+  "wins"
+ ],
+ "example_source_identity": {
+  "kind": "current-direct",
+  "since": null,
+  "cell": {
+   "archetype_a": "4c (no Blue) Stompy",
+   "archetype_b": "Aluren",
+   "wins": 0,
+   "n": 1,
+   "p_raw": 0.0,
+   "p_shrunk": 0.49655720338983056,
+   "ci_low": 0.0003855809807559016,
+   "ci_high": 0.8532536836904248,
+   "tier": "speculative",
+   "is_mirror": false,
+   "display": false,
+   "prior_mean": 0.5296610169491526,
+   "prior_source": "marginal (leave-cell-out)",
+   "prior_strength": 15.0,
+   "concentration": null
+  },
+  "pair_window": null,
+  "concentration_warning": null,
+  "selected_view": {
+   "view": "certified-expanded",
+   "basis": "current-direct",
+   "clock": {
+    "data_until": "2026-11-30",
+    "knowledge_as_of": "2026-11-30T00:00:00Z",
+    "knowledge_mode": "retrospective-current-model"
+   },
+   "match_ids_sha256": "2f3a6d29c870acbbd041cfd7f6c8d99a8427072bc53d4aac7d765c51caf8b009",
+   "match_n": 1,
+   "pair_component_ids": [
+    "component-14c1eb5270faf676f9aca5d679f6c980"
+   ],
+   "certificate_ids": [],
+   "windows": [
+    "[2026-09-28, 2026-11-30)"
+   ],
+   "status": "concentrated",
+   "concentration": {
+    "raw_n": 1,
+    "distinct_events": 1,
+    "distinct_dates": 1,
+    "distinct_pilots": 2,
+    "pilot_identity_available": true,
+    "effective_events": 1.0,
+    "max_event_id": "https://melee.gg/Tournament/View/491103",
+    "max_event_share": 1.0,
+    "max_source": "paper",
+    "max_source_share": 1.0,
+    "max_component_id": "component-14c1eb5270faf676f9aca5d679f6c980",
+    "max_component_share": 1.0,
+    "event_counts": {
+     "https://melee.gg/Tournament/View/491103": 1
+    },
+    "source_counts": {
+     "paper": 1
+    },
+    "component_counts": {
+     "component-14c1eb5270faf676f9aca5d679f6c980": 1
+    }
+   }
+  }
+ },
+ "cells_by_kind": {
+  "missing": 14790,
+  "era": 2967,
+  "current-direct": 3489,
+  "localized-clean-direct": 769
+ },
+ "cells_by_prior_source": {
+  "weak 50% prior (missing cell)": 14790,
+  "marginal": 1497,
+  "pre-disturbance value (window < 2025-08-04); hierarchy: marginal": 68,
+  "pre-disturbance value (window < 2025-03-17); hierarchy: marginal": 52,
+  "marginal (leave-cell-out)": 4258,
+  "pre-disturbance value (window < 2026-03-16); hierarchy: marginal": 116,
+  "pre-disturbance value (window < 2026-04-13); hierarchy: marginal": 66,
+  "pre-disturbance value (window < 2026-05-11); hierarchy: marginal": 92,
+  "pre-disturbance value (window < 2026-07-06); hierarchy: marginal": 82,
+  "pre-disturbance value (window < 2026-09-07); hierarchy: marginal": 60,
+  "pre-disturbance value (window < 2026-09-28); hierarchy: marginal": 172,
+  "pre-disturbance value (window < 2026-10-26); hierarchy: marginal": 193,
+  "pre-disturbance value (window < 2026-08-31); hierarchy: marginal": 100,
+  "pre-disturbance value (window < 2026-11-09); hierarchy: marginal": 38,
+  "pre-disturbance value (window < 2026-06-29); hierarchy: marginal": 16,
+  "pre-disturbance value (window < 2026-08-17); hierarchy: marginal": 38,
+  "pre-disturbance value (window < 2026-02-16); hierarchy: marginal": 59,
+  "pre-disturbance value (window < 2026-09-21); hierarchy: marginal": 14,
+  "pre-disturbance value (window < 2026-06-08); hierarchy: marginal": 32,
+  "pre-disturbance value (window < 2026-05-25); hierarchy: marginal": 74,
+  "pre-disturbance value (window < 2026-03-02); hierarchy: marginal": 36,
+  "pre-disturbance value (window < 2025-04-14); hierarchy: marginal": 24,
+  "pre-disturbance value (window < 2025-11-24); hierarchy: marginal": 14,
+  "pre-disturbance value (window < 2025-01-20); hierarchy: marginal": 22,
+  "pre-disturbance value (window < 2025-06-09); hierarchy: marginal": 32,
+  "pre-disturbance value (window < 2024-06-10); hierarchy: marginal": 22,
+  "pre-disturbance value (window < 2026-11-02); hierarchy: marginal": 4,
+  "pre-disturbance value (window < 2025-05-12); hierarchy: marginal": 20,
+  "pre-disturbance value (window < 2026-10-12); hierarchy: marginal": 6,
+  "pre-disturbance value (window < 2026-08-03); hierarchy: marginal": 2,
+  "pre-disturbance value (window < 2024-10-28); hierarchy: marginal": 6,
+  "pre-disturbance value (window < 2024-05-13); hierarchy: marginal": 2,
+  "pre-disturbance value (window < 2024-12-23); hierarchy: marginal": 2,
+  "pre-disturbance value (window < 2024-09-30); hierarchy: marginal": 6
+ },
+ "pairs": 3570,
+ "pair_kind_combos": {
+  "era | era": 1478,
+  "current-direct | current-direct": 1710,
+  "localized-clean-direct | localized-clean-direct": 382
+ },
+ "pairs_kind_differs": 0,
+ "pairs_since_differs": 7,
+ "pairs_prior_source_differs": 0,
+ "sum_gap_median_same_kind": 0.0352,
+ "sum_gap_median_diff_kind": null,
+ "sum_gap_over_0.10_same_kind": 625,
+ "sum_gap_over_0.10_diff_kind": 0,
+ "decks_columns": [
+  "tournament_id",
+  "deck_idx",
+  "player",
+  "result",
+  "archetype",
+  "variant"
+ ],
+ "current_regime_decks_total_unlabelled": [
+  10164,
+  124
+ ],
+ "served_history": {
+  "era": {
+   "cells": 2967,
+   "n_zero": 2967,
+   "median_n": 0,
+   "median_prior_strength": 15.0,
+   "prior_is_predisturbance": 1470,
+   "mean_abs_dev_from_half": 0.054
+  },
+  "current-direct": {
+   "cells": 3489,
+   "n_zero": 0,
+   "median_n": 3,
+   "median_prior_strength": 15.0,
+   "prior_is_predisturbance": 0,
+   "mean_abs_dev_from_half": 0.0589
+  },
+  "localized-clean-direct": {
+   "cells": 769,
+   "n_zero": 0,
+   "median_n": 7,
+   "median_prior_strength": 15.0,
+   "prior_is_predisturbance": 0,
+   "mean_abs_dev_from_half": 0.0659
+  },
+  "predisturbance_cells": {
+   "cells": 1470,
+   "n_zero": 1470,
+   "mean_equals_prior_mean": 1470,
+   "median_abs_prior_minus_half": 0.0387,
+   "field_weight_share_median_per_deck": 0.0753
+  },
+  "era_field_weight_share_median_per_deck": 0.1078,
+  "floor_deciding_cells": {
+   "n": 85,
+   "by_kind": {
+    "current-direct": 42,
+    "era": 25,
+    "localized-clean-direct": 18
+   },
+   "predisturbance": 24
+  }
+ }
+}

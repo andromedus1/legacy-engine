@@ -1,0 +1,3572 @@
+{
+ "db": "/private/tmp/claude-501/s/372237379020/scratchpad/legacy-ro.duckdb",
+ "origins": [
+  {
+   "phase": "development",
+   "fold_id": "2026-07-13--2026-07-20",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 103,
+   "sealed_scale1": {
+    "log_loss": 0.7040109424146004,
+    "brier": 0.2550685224273949,
+    "scored_directed_weight": 97.0
+   },
+   "expanded_decisive_matches": 278,
+   "expanded_events": 15,
+   "expanded_by_provenance": {
+    "paper": 245,
+    "online": 33
+   },
+   "exclusions": {
+    "bye-draw-invalid": 44,
+    "unclassified": 79
+   },
+   "mirrors_excluded": 16,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.7158130392852552,
+     "brier": 0.2602861424032132,
+     "weight": 261.5
+    },
+    "1": {
+     "log_loss": 0.70242551036664,
+     "brier": 0.2543913446517587,
+     "weight": 261.5
+    },
+    "2": {
+     "log_loss": 0.6951278146771531,
+     "brier": 0.2509417859839083,
+     "weight": 261.5
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.7046101407563536,
+     "brier": 0.25506900628732215,
+     "weight": 261.5
+    },
+    "constant-0.5": {
+     "log_loss": 0.6931471805599468,
+     "brier": 0.25,
+     "weight": 261.5
+    },
+    "row-marginal": {
+     "log_loss": 0.6890238192950371,
+     "brier": 0.24795665614551318,
+     "weight": 261.5
+    },
+    "row-pooled": {
+     "log_loss": 0.6882071987323655,
+     "brier": 0.2475207616189993,
+     "weight": 261.5
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.7158130392852552,
+     0.7158130392852552
+    ],
+    "1": [
+     0.70242551036664,
+     0.70242551036664
+    ],
+    "2": [
+     0.6951278146771531,
+     0.6951278146771531
+    ],
+    "opponent-plan-prior-v1": [
+     0.7046101407563536,
+     0.7046101407563536
+    ]
+   },
+   "scale1_scored_matches": 271,
+   "scale1_common_case_matches": 252
+  },
+  {
+   "phase": "development",
+   "fold_id": "2026-07-20--2026-07-27",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 142,
+   "sealed_scale1": {
+    "log_loss": 0.710301541648141,
+    "brier": 0.2582896582195865,
+    "scored_directed_weight": 113.0
+   },
+   "expanded_decisive_matches": 229,
+   "expanded_events": 15,
+   "expanded_by_provenance": {
+    "paper": 197,
+    "online": 32
+   },
+   "exclusions": {
+    "bye-draw-invalid": 31,
+    "unclassified": 76
+   },
+   "mirrors_excluded": 15,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.7062516586960256,
+     "brier": 0.2562745173344632,
+     "weight": 189.5
+    },
+    "1": {
+     "log_loss": 0.7012742075547145,
+     "brier": 0.2539359610413596,
+     "weight": 189.5
+    },
+    "2": {
+     "log_loss": 0.6979666875168059,
+     "brier": 0.25236187686545836,
+     "weight": 189.5
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.7071787735930892,
+     "brier": 0.2565727328449901,
+     "weight": 189.5
+    },
+    "constant-0.5": {
+     "log_loss": 0.6931471805599467,
+     "brier": 0.25,
+     "weight": 189.5
+    },
+    "row-marginal": {
+     "log_loss": 0.691246426934082,
+     "brier": 0.249081263522263,
+     "weight": 189.5
+    },
+    "row-pooled": {
+     "log_loss": 0.6895323818449842,
+     "brier": 0.24821389602738939,
+     "weight": 189.5
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.7062516586960256,
+     0.7062516586960256
+    ],
+    "1": [
+     0.7012742075547145,
+     0.7012742075547145
+    ],
+    "2": [
+     0.6979666875168059,
+     0.6979666875168059
+    ],
+    "opponent-plan-prior-v1": [
+     0.7071787735930892,
+     0.7071787735930892
+    ]
+   },
+   "scale1_scored_matches": 199,
+   "scale1_common_case_matches": 180
+  },
+  {
+   "phase": "development",
+   "fold_id": "2026-07-27--2026-08-03",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 175,
+   "sealed_scale1": {
+    "log_loss": 0.6810926503691267,
+    "brier": 0.24405810269808212,
+    "scored_directed_weight": 137.5
+   },
+   "expanded_decisive_matches": 186,
+   "expanded_events": 13,
+   "expanded_by_provenance": {
+    "paper": 145,
+    "online": 41
+   },
+   "exclusions": {
+    "bye-draw-invalid": 11,
+    "card-metadata-unresolved": 4,
+    "unclassified": 33
+   },
+   "mirrors_excluded": 5,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.6831488481245366,
+     "brier": 0.24505603745529508,
+     "weight": 148.5
+    },
+    "1": {
+     "log_loss": 0.6809028458438802,
+     "brier": 0.2439581847609897,
+     "weight": 148.5
+    },
+    "2": {
+     "log_loss": 0.6816694069029009,
+     "brier": 0.24433161978376036,
+     "weight": 148.5
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.6916399963054701,
+     "brier": 0.24903797831200553,
+     "weight": 148.5
+    },
+    "constant-0.5": {
+     "log_loss": 0.6931471805599467,
+     "brier": 0.25,
+     "weight": 148.5
+    },
+    "row-marginal": {
+     "log_loss": 0.6905788428013521,
+     "brier": 0.2487505877882071,
+     "weight": 148.5
+    },
+    "row-pooled": {
+     "log_loss": 0.6913599091646284,
+     "brier": 0.24913561036075074,
+     "weight": 148.5
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.6831488481245366,
+     0.6831488481245366
+    ],
+    "1": [
+     0.6809028458438802,
+     0.6809028458438802
+    ],
+    "2": [
+     0.6816694069029009,
+     0.6816694069029009
+    ],
+    "opponent-plan-prior-v1": [
+     0.6916399963054701,
+     0.6916399963054701
+    ]
+   },
+   "scale1_scored_matches": 161,
+   "scale1_common_case_matches": 136
+  },
+  {
+   "phase": "confirmation",
+   "fold_id": "2026-08-17--2026-08-24",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 42,
+   "sealed_scale1": {
+    "log_loss": 0.6692864230979784,
+    "brier": 0.2383343743247413,
+    "scored_directed_weight": 40.0
+   },
+   "expanded_decisive_matches": 900,
+   "expanded_events": 13,
+   "expanded_by_provenance": {
+    "paper": 858,
+    "online": 42
+   },
+   "exclusions": {
+    "bye-draw-invalid": 58,
+    "unclassified": 93
+   },
+   "mirrors_excluded": 39,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.6958149252326751,
+     "brier": 0.25126630443351344,
+     "weight": 797.0
+    },
+    "1": {
+     "log_loss": 0.6913274565428444,
+     "brier": 0.24912330211006886,
+     "weight": 797.0
+    },
+    "2": {
+     "log_loss": 0.6893251381001451,
+     "brier": 0.24815001174603146,
+     "weight": 797.0
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.7011712860942892,
+     "brier": 0.253412853535255,
+     "weight": 797.0
+    },
+    "constant-0.5": {
+     "log_loss": 0.6931471805599165,
+     "brier": 0.25,
+     "weight": 797.0
+    },
+    "row-marginal": {
+     "log_loss": 0.6893900188844945,
+     "brier": 0.24818535776074843,
+     "weight": 797.0
+    },
+    "row-pooled": {
+     "log_loss": 0.6900429905048223,
+     "brier": 0.24846133061914502,
+     "weight": 797.0
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.6958149252326751,
+     0.6958149252326751
+    ],
+    "1": [
+     0.6913274565428444,
+     0.6913274565428444
+    ],
+    "2": [
+     0.6893251381001451,
+     0.6893251381001451
+    ],
+    "opponent-plan-prior-v1": [
+     0.7011712860942892,
+     0.7011712860942892
+    ]
+   },
+   "scale1_scored_matches": 845,
+   "scale1_common_case_matches": 749
+  },
+  {
+   "phase": "confirmation",
+   "fold_id": "2026-08-24--2026-08-31",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 39,
+   "sealed_scale1": {
+    "log_loss": 0.6887276099172038,
+    "brier": 0.24779777007573187,
+    "scored_directed_weight": 38.0
+   },
+   "expanded_decisive_matches": 372,
+   "expanded_events": 18,
+   "expanded_by_provenance": {
+    "paper": 328,
+    "online": 44
+   },
+   "exclusions": {
+    "bye-draw-invalid": 70,
+    "unclassified": 134
+   },
+   "mirrors_excluded": 13,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.6848375098523859,
+     "brier": 0.24585157460242196,
+     "weight": 315.0
+    },
+    "1": {
+     "log_loss": 0.683209882122186,
+     "brier": 0.24509819469716745,
+     "weight": 315.0
+    },
+    "2": {
+     "log_loss": 0.6843092955406674,
+     "brier": 0.24562291642450967,
+     "weight": 315.0
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.7001951425994926,
+     "brier": 0.25211554265689584,
+     "weight": 315.0
+    },
+    "constant-0.5": {
+     "log_loss": 0.693147180559947,
+     "brier": 0.25,
+     "weight": 315.0
+    },
+    "row-marginal": {
+     "log_loss": 0.6928781940823281,
+     "brier": 0.2498438517777162,
+     "weight": 315.0
+    },
+    "row-pooled": {
+     "log_loss": 0.6897793827892672,
+     "brier": 0.24831832747720153,
+     "weight": 315.0
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.6848375098523859,
+     0.6848375098523859
+    ],
+    "1": [
+     0.683209882122186,
+     0.683209882122186
+    ],
+    "2": [
+     0.6843092955406674,
+     0.6843092955406674
+    ],
+    "opponent-plan-prior-v1": [
+     0.7001951425994926,
+     0.7001951425994926
+    ]
+   },
+   "scale1_scored_matches": 333,
+   "scale1_common_case_matches": 297
+  },
+  {
+   "phase": "confirmation",
+   "fold_id": "2026-08-31--2026-09-04",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 14,
+   "sealed_scale1": {
+    "log_loss": 0.722858696037095,
+    "brier": 0.26474195123933075,
+    "scored_directed_weight": 14.0
+   },
+   "expanded_decisive_matches": 53,
+   "expanded_events": 5,
+   "expanded_by_provenance": {
+    "paper": 32,
+    "online": 21
+   },
+   "exclusions": {
+    "bye-draw-invalid": 4,
+    "unclassified": 5
+   },
+   "mirrors_excluded": 4,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.7028564465595157,
+     "brier": 0.25464852301267604,
+     "weight": 51.5
+    },
+    "1": {
+     "log_loss": 0.7030741489239932,
+     "brier": 0.25483309269320514,
+     "weight": 51.5
+    },
+    "2": {
+     "log_loss": 0.7018018171862398,
+     "brier": 0.25425941019644643,
+     "weight": 51.5
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.6950920608872807,
+     "brier": 0.2511712980375852,
+     "weight": 51.5
+    },
+    "constant-0.5": {
+     "log_loss": 0.693147180559946,
+     "brier": 0.25,
+     "weight": 51.5
+    },
+    "row-marginal": {
+     "log_loss": 0.6993114098610754,
+     "brier": 0.25305863223363056,
+     "weight": 51.5
+    },
+    "row-pooled": {
+     "log_loss": 0.7022774861980912,
+     "brier": 0.25456883098812083,
+     "weight": 51.5
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.7028564465595157,
+     0.7028564465595157
+    ],
+    "1": [
+     0.7030741489239932,
+     0.7030741489239932
+    ],
+    "2": [
+     0.7018018171862398,
+     0.7018018171862398
+    ],
+    "opponent-plan-prior-v1": [
+     0.6950920608872807,
+     0.6950920608872807
+    ]
+   },
+   "scale1_scored_matches": 53,
+   "scale1_common_case_matches": 50
+  }
+ ],
+ "per_event": {
+  "development": {
+   "0.5": {
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/444351": [
+     13.914448670950298,
+     20.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1512847671": [
+     4.428619570374009,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtgones-last-afk-du-jeudi-legacy": [
+     1.7186866797333022,
+     2.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/442250": [
+     19.508364405083647,
+     27.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/legacy-summer-league-tappa-6": [
+     3.887828235169141,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847690": [
+     4.6932445926457245,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847696": [
+     4.322578296719859,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/446032": [
+     9.097413311201656,
+     10.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lvel-up-legacy-summer-cup-2026": [
+     35.76558082051719,
+     52.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/life-support-for-a-dying-format": [
+     14.266944407204871,
+     19.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/438446": [
+     5.188442855597483,
+     6.5
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847705": [
+     5.335311129827761,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847711": [
+     4.458998841938883,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lands-for-days": [
+     50.10783277083887,
+     69.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtg-legacy-1k-proxy-friendly-14-971": [
+     10.49081518529152,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446645": [
+     12.619987910548563,
+     18.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2212848167": [
+     3.790350896185566,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442530": [
+     11.129544825741217,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848198": [
+     4.760174523759677,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848204": [
+     4.012152792406951,
+     6.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/447930": [
+     4.134797356992169,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442616": [
+     17.294189457550345,
+     24.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/curio-cavern-legacy-1k-1": [
+     39.07086435220416,
+     57.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-saturday-legacy": [
+     3.287163242741026,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/july-legacy-cash-tournament-at-kcg": [
+     1.07354737968129,
+     1.5
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/445745": [
+     7.099195673420783,
+     10.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446524": [
+     6.171287743639981,
+     8.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848214": [
+     5.48411500232199,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848220": [
+     4.807466614351677,
+     6.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-sunday-legacy-2k": [
+     9.099851551351568,
+     13.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/446650": [
+     11.68926963782483,
+     18.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2912849428": [
+     4.627286569855334,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/444802": [
+     11.18616047526558,
+     16.0
+    ],
+    "2026-07-27--2026-08-03|https://topdeck.gg/event/legacy-summer-league-tappa-7": [
+     7.348837761312413,
+     11.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849459": [
+     4.730135412928399,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849465": [
+     3.883911565401741,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/449799": [
+     13.372720731512304,
+     17.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/438447": [
+     1.6673696450943751,
+     2.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849475": [
+     4.7028008966676955,
+     6.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849481": [
+     3.23475569098828,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-showcase-qualifier-2026-08-0212849424": [
+     3.8797495234232193,
+     5.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/448012": [
+     30.038768019069433,
+     46.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/447030": [
+     1.0858380171500366,
+     2.0
+    ]
+   },
+   "1": {
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/444351": [
+     13.419495562195511,
+     20.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1512847671": [
+     4.524599630372949,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtgones-last-afk-du-jeudi-legacy": [
+     1.7186866797333022,
+     2.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/442250": [
+     19.057487827678514,
+     27.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/legacy-summer-league-tappa-6": [
+     3.9537524987803967,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847690": [
+     4.623490923897996,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847696": [
+     4.173512889796645,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/446032": [
+     8.179972879148549,
+     10.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lvel-up-legacy-summer-cup-2026": [
+     35.688745553919944,
+     52.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/life-support-for-a-dying-format": [
+     13.97270981659537,
+     19.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/438446": [
+     4.8107917358523995,
+     6.5
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847705": [
+     5.0350680478196015,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847711": [
+     4.464641917454059,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lands-for-days": [
+     49.395383542776706,
+     69.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtg-legacy-1k-proxy-friendly-14-971": [
+     10.665931454854503,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446645": [
+     12.433984540311359,
+     18.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2212848167": [
+     3.784197297822523,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442530": [
+     10.884012123143462,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848198": [
+     4.76278779415741,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848204": [
+     4.051566587654468,
+     6.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/447930": [
+     4.034630216332103,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442616": [
+     17.109477357845602,
+     24.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/curio-cavern-legacy-1k-1": [
+     39.30637953016039,
+     57.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-saturday-legacy": [
+     3.2439403862940916,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/july-legacy-cash-tournament-at-kcg": [
+     1.0381233627346993,
+     1.5
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/445745": [
+     7.103815971946954,
+     10.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446524": [
+     5.975186258423595,
+     8.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848214": [
+     5.384340665203348,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848220": [
+     4.7400753933990565,
+     6.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-sunday-legacy-2k": [
+     9.038944846189322,
+     13.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/446650": [
+     11.73761507825006,
+     18.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2912849428": [
+     4.736387472185622,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/444802": [
+     10.933313852663666,
+     16.0
+    ],
+    "2026-07-27--2026-08-03|https://topdeck.gg/event/legacy-summer-league-tappa-7": [
+     7.463833182061277,
+     11.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849459": [
+     4.841081660877309,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849465": [
+     3.899027049629975,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/449799": [
+     12.801223028852009,
+     17.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/438447": [
+     1.5564738747874864,
+     2.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849475": [
+     4.651300558779181,
+     6.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849481": [
+     3.2557686770777674,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-showcase-qualifier-2026-08-0212849424": [
+     3.717800638976383,
+     5.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/448012": [
+     30.373087416242893,
+     46.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/447030": [
+     1.14716011743245,
+     2.0
+    ]
+   },
+   "2": {
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/444351": [
+     13.220790190154403,
+     20.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1512847671": [
+     4.615425249313162,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtgones-last-afk-du-jeudi-legacy": [
+     1.7186866797333022,
+     2.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/442250": [
+     18.79015839959198,
+     27.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/legacy-summer-league-tappa-6": [
+     4.013156785821504,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847690": [
+     4.592112700521816,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847696": [
+     4.076498867581933,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/446032": [
+     7.62430969524528,
+     10.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lvel-up-legacy-summer-cup-2026": [
+     35.786089822634054,
+     52.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/life-support-for-a-dying-format": [
+     13.779351844934327,
+     19.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/438446": [
+     4.5578292470670485,
+     6.5
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847705": [
+     4.857841088087469,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847711": [
+     4.4294765659161985,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lands-for-days": [
+     48.928167934533015,
+     69.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtg-legacy-1k-proxy-friendly-14-971": [
+     10.786028466939943,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446645": [
+     12.313644399438246,
+     18.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2212848167": [
+     3.7665307187837787,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442530": [
+     10.76607627505658,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848198": [
+     4.739203312423819,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848204": [
+     4.0703093390620335,
+     6.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/447930": [
+     3.942310493954484,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442616": [
+     17.01182158557803,
+     24.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/curio-cavern-legacy-1k-1": [
+     39.49965064114227,
+     57.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-saturday-legacy": [
+     3.265063053842491,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/july-legacy-cash-tournament-at-kcg": [
+     1.0112133106930925,
+     1.5
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/445745": [
+     7.104338756968062,
+     10.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446524": [
+     5.819390381763824,
+     8.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848214": [
+     5.257234484616457,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848220": [
+     4.6952101403039865,
+     6.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-sunday-legacy-2k": [
+     9.002690390807446,
+     13.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/446650": [
+     11.806476126434573,
+     18.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2912849428": [
+     4.841569920450941,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/444802": [
+     10.818716706819652,
+     16.0
+    ],
+    "2026-07-27--2026-08-03|https://topdeck.gg/event/legacy-summer-league-tappa-7": [
+     7.5862012788766595,
+     11.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849459": [
+     4.915875099406668,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849465": [
+     3.9135118074755817,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/449799": [
+     12.365068109466483,
+     17.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/438447": [
+     1.4660013104314789,
+     2.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849475": [
+     4.603514978579661,
+     6.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849481": [
+     3.325360559235139,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-showcase-qualifier-2026-08-0212849424": [
+     3.591755508487049,
+     5.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/448012": [
+     30.79423962704632,
+     46.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/447030": [
+     1.1996158923705404,
+     2.0
+    ]
+   },
+   "opponent-plan-prior-v1": {
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/444351": [
+     13.870364686825939,
+     20.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1512847671": [
+     4.552894444686232,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtgones-last-afk-du-jeudi-legacy": [
+     1.518574188635354,
+     2.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/442250": [
+     19.58057028317679,
+     27.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/legacy-summer-league-tappa-6": [
+     4.046129315736046,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847690": [
+     4.355226681070399,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847696": [
+     4.016328710932457,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/446032": [
+     8.879559921828184,
+     10.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lvel-up-legacy-summer-cup-2026": [
+     36.38463692104325,
+     52.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/life-support-for-a-dying-format": [
+     13.87766454100677,
+     19.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/438446": [
+     4.528421174335764,
+     6.5
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847705": [
+     5.0168703738680165,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847711": [
+     4.529384474233187,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lands-for-days": [
+     48.816055298364326,
+     69.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtg-legacy-1k-proxy-friendly-14-971": [
+     10.282870792043722,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446645": [
+     12.519878604425855,
+     18.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2212848167": [
+     3.7084055653692407,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442530": [
+     11.257058500060758,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848198": [
+     4.570361795918021,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848204": [
+     4.0704306043041765,
+     6.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/447930": [
+     4.067714826447212,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442616": [
+     16.242794945844683,
+     24.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/curio-cavern-legacy-1k-1": [
+     40.18518119573078,
+     57.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-saturday-legacy": [
+     3.2686205962686237,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/july-legacy-cash-tournament-at-kcg": [
+     1.018737735656407,
+     1.5
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/445745": [
+     7.17014957356253,
+     10.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446524": [
+     6.138081824507732,
+     8.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848214": [
+     5.4242697112433325,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848220": [
+     4.842791931960847,
+     6.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-sunday-legacy-2k": [
+     9.525900184590146,
+     13.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/446650": [
+     12.019220107306333,
+     18.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2912849428": [
+     4.569943130591136,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/444802": [
+     10.666523434764933,
+     16.0
+    ],
+    "2026-07-27--2026-08-03|https://topdeck.gg/event/legacy-summer-league-tappa-7": [
+     7.505109107277486,
+     11.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849459": [
+     4.788646816839257,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849465": [
+     3.8577191877754395,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/449799": [
+     12.857191359043135,
+     17.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/438447": [
+     1.5837956209249544,
+     2.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849475": [
+     5.260800333657217,
+     6.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849481": [
+     3.3558087140783837,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-showcase-qualifier-2026-08-0212849424": [
+     3.870442353207116,
+     5.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/448012": [
+     31.18567079306475,
+     46.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/447030": [
+     1.1876684928321348,
+     2.0
+    ]
+   },
+   "constant-0.5": {
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/444351": [
+     13.862943611198892,
+     20.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1512847671": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtgones-last-afk-du-jeudi-legacy": [
+     1.3862943611198906,
+     2.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/442250": [
+     18.71497387511851,
+     27.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/legacy-summer-league-tappa-6": [
+     4.1588830833596715,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847690": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847696": [
+     4.1588830833596715,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/446032": [
+     7.278045395879426,
+     10.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lvel-up-legacy-summer-cup-2026": [
+     36.39022697939716,
+     52.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/life-support-for-a-dying-format": [
+     13.169796430638948,
+     19.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/438446": [
+     4.505456673639644,
+     6.5
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847705": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847711": [
+     4.1588830833596715,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lands-for-days": [
+     47.82715545863629,
+     69.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtg-legacy-1k-proxy-friendly-14-971": [
+     11.090354888959117,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446645": [
+     12.476649250079005,
+     18.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2212848167": [
+     3.4657359027997265,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442530": [
+     11.090354888959117,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848198": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848204": [
+     4.1588830833596715,
+     6.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/447930": [
+     3.4657359027997265,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442616": [
+     16.982105923718642,
+     24.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/curio-cavern-legacy-1k-1": [
+     39.509389291916925,
+     57.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-saturday-legacy": [
+     3.4657359027997265,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/july-legacy-cash-tournament-at-kcg": [
+     1.0397207708399179,
+     1.5
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/445745": [
+     6.931471805599453,
+     10.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446524": [
+     5.545177444479562,
+     8.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848214": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848220": [
+     4.505456673639644,
+     6.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-sunday-legacy-2k": [
+     9.010913347279287,
+     13.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/446650": [
+     12.476649250079005,
+     18.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2912849428": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/444802": [
+     11.090354888959117,
+     16.0
+    ],
+    "2026-07-27--2026-08-03|https://topdeck.gg/event/legacy-summer-league-tappa-7": [
+     7.6246189861593985,
+     11.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849459": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849465": [
+     3.8123094930796992,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/449799": [
+     11.783502069519061,
+     17.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/438447": [
+     1.3862943611198906,
+     2.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849475": [
+     4.1588830833596715,
+     6.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849481": [
+     3.8123094930796992,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-showcase-qualifier-2026-08-0212849424": [
+     3.4657359027997265,
+     5.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/448012": [
+     32.23134389603748,
+     46.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/447030": [
+     1.3862943611198906,
+     2.0
+    ]
+   },
+   "row-marginal": {
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/444351": [
+     13.559580408369232,
+     20.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1512847671": [
+     4.919555768562243,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtgones-last-afk-du-jeudi-legacy": [
+     1.7186866797333025,
+     2.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/442250": [
+     18.534059608937522,
+     27.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/legacy-summer-league-tappa-6": [
+     4.105353212736435,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847690": [
+     4.523629042181061,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847696": [
+     4.121358470973628,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/446032": [
+     7.053586445001056,
+     10.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lvel-up-legacy-summer-cup-2026": [
+     36.54997160782931,
+     52.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/life-support-for-a-dying-format": [
+     13.468738090325942,
+     19.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/438446": [
+     4.216191328262267,
+     6.5
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847705": [
+     4.73938475357407,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847711": [
+     4.144628474767379,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lands-for-days": [
+     47.5632296380251,
+     69.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtg-legacy-1k-proxy-friendly-14-971": [
+     10.961775216373708,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446645": [
+     12.402105330848919,
+     18.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2212848167": [
+     3.6116596478381977,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442530": [
+     10.76283159782911,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848198": [
+     4.8094918748539035,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848204": [
+     4.070628913710935,
+     6.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/447930": [
+     3.550667290635503,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442616": [
+     16.99359593728322,
+     24.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/curio-cavern-legacy-1k-1": [
+     39.81918089999827,
+     57.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-saturday-legacy": [
+     3.449315213708405,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/july-legacy-cash-tournament-at-kcg": [
+     1.0109120939781069,
+     1.5
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/445745": [
+     6.909082744145643,
+     10.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446524": [
+     5.359632132206165,
+     8.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848214": [
+     4.814512570107533,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848220": [
+     4.429480523514529,
+     6.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-sunday-legacy-2k": [
+     8.99810113335013,
+     13.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/446650": [
+     12.114545773299938,
+     18.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2912849428": [
+     5.06173025747622,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/444802": [
+     10.7461556402657,
+     16.0
+    ],
+    "2026-07-27--2026-08-03|https://topdeck.gg/event/legacy-summer-league-tappa-7": [
+     7.9455755593241815,
+     11.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849459": [
+     4.894091134071938,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849465": [
+     3.8553585765250924,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/449799": [
+     11.399867266028087,
+     17.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/438447": [
+     1.183629551147668,
+     2.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849475": [
+     4.28548461980341,
+     6.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849481": [
+     3.7049487375190813,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-showcase-qualifier-2026-08-0212849424": [
+     3.4554438998329178,
+     5.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/448012": [
+     32.545264083697894,
+     46.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/447030": [
+     1.3588630570085598,
+     2.0
+    ]
+   },
+   "row-pooled": {
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/444351": [
+     13.589395674896048,
+     20.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1512847671": [
+     4.8835430362167935,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtgones-last-afk-du-jeudi-legacy": [
+     1.3106153779697953,
+     2.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/442250": [
+     18.20135586346764,
+     27.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/legacy-summer-league-tappa-6": [
+     4.087888036311174,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847690": [
+     4.77119428743636,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1812847696": [
+     4.14100674392588,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/446032": [
+     7.126067305554481,
+     10.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lvel-up-legacy-summer-cup-2026": [
+     36.53064182134854,
+     52.5
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/life-support-for-a-dying-format": [
+     13.378608656183973,
+     19.0
+    ],
+    "2026-07-13--2026-07-20|https://melee.gg/Tournament/View/438446": [
+     4.256630454498288,
+     6.5
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847705": [
+     4.753532559190739,
+     7.0
+    ],
+    "2026-07-13--2026-07-20|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-1912847711": [
+     4.151875326967414,
+     6.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/lands-for-days": [
+     47.85539784653356,
+     69.0
+    ],
+    "2026-07-13--2026-07-20|https://topdeck.gg/event/mtg-legacy-1k-proxy-friendly-14-971": [
+     10.928429478013028,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446645": [
+     12.116753739156076,
+     18.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2212848167": [
+     3.561881158069104,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442530": [
+     11.075125091437787,
+     16.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848198": [
+     4.778935958773712,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2512848204": [
+     4.060846181971211,
+     6.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/447930": [
+     3.435109353742793,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/442616": [
+     16.926123229112953,
+     24.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/curio-cavern-legacy-1k-1": [
+     39.60263790153943,
+     57.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-saturday-legacy": [
+     3.4396722590965845,
+     5.0
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/july-legacy-cash-tournament-at-kcg": [
+     1.0200417705904257,
+     1.5
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/445745": [
+     6.874366050169295,
+     10.0
+    ],
+    "2026-07-20--2026-07-27|https://melee.gg/Tournament/View/446524": [
+     5.417359412662819,
+     8.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848214": [
+     4.8587590908583795,
+     7.0
+    ],
+    "2026-07-20--2026-07-27|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2612848220": [
+     4.4581665193117805,
+     6.5
+    ],
+    "2026-07-20--2026-07-27|https://topdeck.gg/event/columbus-2026-sunday-legacy-2k": [
+     9.0406086431319,
+     13.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/446650": [
+     12.30970357441698,
+     18.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-07-2912849428": [
+     5.029987209981571,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/444802": [
+     10.774004253030638,
+     16.0
+    ],
+    "2026-07-27--2026-08-03|https://topdeck.gg/event/legacy-summer-league-tappa-7": [
+     7.911969300818372,
+     11.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849459": [
+     4.8538597914990484,
+     7.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0112849465": [
+     3.8530652822845775,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/449799": [
+     11.449075127926271,
+     17.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/438447": [
+     1.204356104361309,
+     2.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849475": [
+     4.34252969786778,
+     6.0
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-0212849481": [
+     3.7184375513124044,
+     5.5
+    ],
+    "2026-07-27--2026-08-03|https://www.mtgo.com/decklist/legacy-showcase-qualifier-2026-08-0212849424": [
+     3.48050798065756,
+     5.0
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/448012": [
+     32.40568625093664,
+     46.5
+    ],
+    "2026-07-27--2026-08-03|https://melee.gg/Tournament/View/447030": [
+     1.3337643858542279,
+     2.0
+    ]
+   }
+  },
+  "confirmation": {
+   "0.5": {
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/446655": [
+     13.413597020917178,
+     20.5
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-1912852716": [
+     5.261024385586449,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/445562": [
+     13.906268614665992,
+     22.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2112852735": [
+     4.871866987271649,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2212852739": [
+     4.662258611841446,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/buffalo-chicken-dip-legacy-open-5": [
+     227.08378361524592,
+     327.5
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/curio-cavern-presents-dmv-league-bcq-legacy-1k-6": [
+     18.767125447735484,
+     26.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-3k-open": [
+     156.43287837423313,
+     221.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-win-a-box": [
+     2.7026943148358527,
+     4.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2312852754": [
+     3.364363412315638,
+     5.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-07-2212852808": [
+     4.273488470091136,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-08-2312852808": [
+     4.273488470091136,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bcdl-legacy-open-5-sunday-legacy": [
+     95.55165768561274,
+     136.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/446656": [
+     13.362407663940601,
+     20.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2512852772": [
+     4.475150047161041,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2612853166": [
+     5.391604010884798,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/445564": [
+     16.3485875982511,
+     23.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2812853185": [
+     3.0816902560317883,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0512853185": [
+     3.0816902560317883,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-summer-league-tappa-9": [
+     0.6297909040516705,
+     1.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2912853189": [
+     4.4693247069130795,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/mensual-legacy": [
+     11.39414742313198,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/453616": [
+     18.76536381702072,
+     27.5
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/455683": [
+     46.96552916107818,
+     69.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/438450": [
+     3.898807398016732,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/456988": [
+     9.870278574452865,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853199": [
+     4.534801160878153,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853204": [
+     4.4552624790978985,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/459270": [
+     20.323357701283044,
+     30.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/449904": [
+     33.09943274309158,
+     48.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-10k": [
+     11.576589702184451,
+     18.5
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/459918": [
+     10.740217513115066,
+     14.5
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0112853222": [
+     5.077064459737601,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-1012853222": [
+     5.077064459737601,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0212853731": [
+     5.104953625126125,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/451386": [
+     10.197806940098673,
+     16.0
+    ]
+   },
+   "1": {
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/446655": [
+     13.581967342899455,
+     20.5
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-1912852716": [
+     5.115170064032131,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/445562": [
+     14.08542432798101,
+     22.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2112852735": [
+     4.789030993827054,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2212852739": [
+     4.650163540777957,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/buffalo-chicken-dip-legacy-open-5": [
+     226.26447292489638,
+     327.5
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/curio-cavern-presents-dmv-league-bcq-legacy-1k-6": [
+     18.3896776103123,
+     26.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-3k-open": [
+     154.75574379530138,
+     221.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-win-a-box": [
+     2.686273956936983,
+     4.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2312852754": [
+     3.3788528920425605,
+     5.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-07-2212852808": [
+     4.4191197166197185,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-08-2312852808": [
+     4.4191197166197185,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bcdl-legacy-open-5-sunday-legacy": [
+     94.45296598240078,
+     136.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/446656": [
+     13.532597522207947,
+     20.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2512852772": [
+     4.614639098061627,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2612853166": [
+     5.249787566934355,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/445564": [
+     16.13414656431031,
+     23.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2812853185": [
+     3.1156857811130414,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0512853185": [
+     3.1156857811130414,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-summer-league-tappa-9": [
+     0.6618830976310507,
+     1.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2912853189": [
+     4.462023444639892,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/mensual-legacy": [
+     11.193160875126148,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/453616": [
+     18.542938899791935,
+     27.5
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/455683": [
+     47.059183574882596,
+     69.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/438450": [
+     3.6951380412099124,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/456988": [
+     9.974151393640021,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853199": [
+     4.361153500901667,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853204": [
+     4.368359785203154,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/459270": [
+     20.384140829749892,
+     30.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/449904": [
+     33.00295989565745,
+     48.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-10k": [
+     11.74347721631475,
+     18.5
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/459918": [
+     10.657192569273017,
+     14.5
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0112853222": [
+     5.043585084620887,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-1012853222": [
+     5.043585084620887,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0212853731": [
+     5.076436659898443,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/451386": [
+     10.387519271172412,
+     16.0
+    ]
+   },
+   "2": {
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/446655": [
+     13.70150572195433,
+     20.5
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-1912852716": [
+     5.0279107348192955,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/445562": [
+     14.254907625395871,
+     22.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2112852735": [
+     4.731237160684175,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2212852739": [
+     4.646052193526439,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/buffalo-chicken-dip-legacy-open-5": [
+     225.96986570623523,
+     327.5
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/curio-cavern-presents-dmv-league-bcq-legacy-1k-6": [
+     18.127381147082833,
+     26.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-3k-open": [
+     153.77201423421496,
+     221.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-win-a-box": [
+     2.678914687399775,
+     4.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2312852754": [
+     3.3812213531847486,
+     5.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-07-2212852808": [
+     4.6046527515941715,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-08-2312852808": [
+     4.6046527515941715,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bcdl-legacy-open-5-sunday-legacy": [
+     93.8918189981315,
+     136.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/446656": [
+     13.669908089950221,
+     20.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2512852772": [
+     4.732167764630484,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2612853166": [
+     5.144838598159792,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/445564": [
+     16.00034239612544,
+     23.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2812853185": [
+     3.1583670988313584,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0512853185": [
+     3.1583670988313584,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-summer-league-tappa-9": [
+     0.6854534966551293,
+     1.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2912853189": [
+     4.474526551010178,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/mensual-legacy": [
+     11.016163013274818,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/453616": [
+     18.496936954661834,
+     27.5
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/455683": [
+     47.352278200650545,
+     69.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/438450": [
+     3.596300635231716,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/456988": [
+     10.121342746077028,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853199": [
+     4.260210721605624,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853204": [
+     4.307484416474528,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/459270": [
+     20.471147091255787,
+     30.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/449904": [
+     32.98206662049311,
+     48.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-10k": [
+     11.929526601391048,
+     18.5
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/459918": [
+     10.553152227899483,
+     14.5
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0112853222": [
+     5.009033834558867,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-1012853222": [
+     5.009033834558867,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0212853731": [
+     5.066904355725429,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/451386": [
+     10.504669332348692,
+     16.0
+    ]
+   },
+   "opponent-plan-prior-v1": {
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/446655": [
+     14.13434220806819,
+     20.5
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-1912852716": [
+     5.5655218044017385,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/445562": [
+     14.27551121733012,
+     22.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2112852735": [
+     4.513146671342495,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2212852739": [
+     4.629717895078071,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/buffalo-chicken-dip-legacy-open-5": [
+     226.115738656931,
+     327.5
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/curio-cavern-presents-dmv-league-bcq-legacy-1k-6": [
+     18.559774475534223,
+     26.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-3k-open": [
+     160.6780198945508,
+     221.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-win-a-box": [
+     2.5774177260873,
+     4.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2312852754": [
+     3.4634282614257588,
+     5.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-07-2212852808": [
+     4.286473779443955,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-08-2312852808": [
+     4.286473779443955,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bcdl-legacy-open-5-sunday-legacy": [
+     95.74794864751176,
+     136.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/446656": [
+     13.999035232048438,
+     20.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2512852772": [
+     4.6374395908955055,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2612853166": [
+     5.002826742079111,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/445564": [
+     16.41892926731889,
+     23.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2812853185": [
+     3.4516894116894843,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0512853185": [
+     3.4516894116894843,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-summer-league-tappa-9": [
+     0.5977494379564516,
+     1.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2912853189": [
+     4.580818415717421,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/mensual-legacy": [
+     11.704533025037438,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/453616": [
+     20.160517926183708,
+     27.5
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/455683": [
+     46.34311253304199,
+     69.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/438450": [
+     3.644867160162435,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/456988": [
+     9.796033143128382,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853199": [
+     5.232227529957735,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853204": [
+     4.637840942554528,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/459270": [
+     20.211139574753616,
+     30.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/449904": [
+     34.25526555685307,
+     48.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-10k": [
+     12.435755017772834,
+     18.5
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/459918": [
+     10.7077172603119,
+     14.5
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0112853222": [
+     5.109707220192341,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-1012853222": [
+     5.109707220192341,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0212853731": [
+     4.497555860123067,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/451386": [
+     10.372553574875337,
+     16.0
+    ]
+   },
+   "constant-0.5": {
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/446655": [
+     14.209517201478864,
+     20.5
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-1912852716": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/445562": [
+     15.24923797231878,
+     22.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2112852735": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2212852739": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/buffalo-chicken-dip-legacy-open-5": [
+     227.0057016333826,
+     327.5
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/curio-cavern-presents-dmv-league-bcq-legacy-1k-6": [
+     18.021826694558563,
+     26.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-3k-open": [
+     153.18552690374824,
+     221.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-win-a-box": [
+     2.772588722239781,
+     4.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2312852754": [
+     3.4657359027997265,
+     5.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-07-2212852808": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-08-2312852808": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bcdl-legacy-open-5-sunday-legacy": [
+     94.26801655615274,
+     136.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/446656": [
+     13.862943611198892,
+     20.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2512852772": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2612853166": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/445564": [
+     15.942385152878723,
+     23.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2812853185": [
+     3.4657359027997265,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0512853185": [
+     3.4657359027997265,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-summer-league-tappa-9": [
+     0.6931471805599453,
+     1.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2912853189": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/mensual-legacy": [
+     10.397207708399174,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/453616": [
+     19.061547465398483,
+     27.5
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/455683": [
+     47.82715545863629,
+     69.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/438450": [
+     3.4657359027997265,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/456988": [
+     10.397207708399174,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853199": [
+     4.1588830833596715,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853204": [
+     4.1588830833596715,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/459270": [
+     20.79441541679835,
+     30.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/449904": [
+     33.2710646668774,
+     48.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-10k": [
+     12.823222840358977,
+     18.5
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/459918": [
+     10.050634118119202,
+     14.5
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0112853222": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-1012853222": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0212853731": [
+     4.852030263919617,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/451386": [
+     11.090354888959117,
+     16.0
+    ]
+   },
+   "row-marginal": {
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/446655": [
+     13.857428973621413,
+     20.5
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-1912852716": [
+     4.928234814526678,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/445562": [
+     14.885168707157305,
+     22.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2112852735": [
+     4.8502330467043295,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2212852739": [
+     4.643602341164636,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/buffalo-chicken-dip-legacy-open-5": [
+     226.47236193245246,
+     327.5
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/curio-cavern-presents-dmv-league-bcq-legacy-1k-6": [
+     17.786997571153684,
+     26.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-3k-open": [
+     151.7009689063207,
+     221.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-win-a-box": [
+     2.762584957761572,
+     4.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2312852754": [
+     3.3762266933825424,
+     5.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-07-2212852808": [
+     5.135578785708353,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-08-2312852808": [
+     5.135578785708353,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bcdl-legacy-open-5-sunday-legacy": [
+     93.90887953528204,
+     136.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/446656": [
+     13.974518874050744,
+     20.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2512852772": [
+     4.815836549931865,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2612853166": [
+     4.998062335639799,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/445564": [
+     15.693246589642532,
+     23.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2812853185": [
+     3.2585899967689422,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0512853185": [
+     3.2585899967689422,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-summer-league-tappa-9": [
+     0.7177706167460902,
+     1.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2912853189": [
+     4.51842084049935,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/mensual-legacy": [
+     10.721737275158235,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/453616": [
+     18.730232186993153,
+     27.5
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/455683": [
+     48.20049810348436,
+     69.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/438450": [
+     3.578343775041317,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/456988": [
+     10.565977485834287,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853199": [
+     4.14139196296989,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853204": [
+     4.1199322443244775,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/459270": [
+     21.00378493108217,
+     30.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/449904": [
+     33.092503456152976,
+     48.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-10k": [
+     12.867193914844094,
+     18.5
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/459918": [
+     10.07197187512687,
+     14.5
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0112853222": [
+     4.947180547516398,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-1012853222": [
+     4.947180547516398,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0212853731": [
+     5.069442824685057,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/451386": [
+     10.978761813000647,
+     16.0
+    ]
+   },
+   "row-pooled": {
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/446655": [
+     13.896344952632674,
+     20.5
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-1912852716": [
+     4.788655266340696,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://melee.gg/Tournament/View/445562": [
+     14.877271298708099,
+     22.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2112852735": [
+     4.8627522499286675,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2212852739": [
+     4.833191382304594,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/buffalo-chicken-dip-legacy-open-5": [
+     226.02170639956702,
+     327.5
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/curio-cavern-presents-dmv-league-bcq-legacy-1k-6": [
+     17.804382554078785,
+     26.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-3k-open": [
+     153.48303911344775,
+     221.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bay-area-eternal-legacy-win-a-box": [
+     2.835550566030774,
+     4.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2312852754": [
+     3.406223242501038,
+     5.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-07-2212852808": [
+     4.95716141680989,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://www.mtgo.com/decklist/legacy-showcase-challenge-2026-08-2312852808": [
+     4.95716141680989,
+     7.0
+    ],
+    "2026-08-17--2026-08-24|https://topdeck.gg/event/bcdl-legacy-open-5-sunday-legacy": [
+     93.24082357318227,
+     136.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/446656": [
+     13.758555209304555,
+     20.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2512852772": [
+     4.793862690749062,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2612853166": [
+     4.978004680475626,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/445564": [
+     15.802721546429563,
+     23.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2812853185": [
+     3.3900643984485397,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0512853185": [
+     3.3900643984485397,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-summer-league-tappa-9": [
+     0.7118951527795037,
+     1.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-2912853189": [
+     4.664690148286969,
+     7.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/mensual-legacy": [
+     10.594117708437725,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/453616": [
+     18.94536485759588,
+     27.5
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/455683": [
+     47.49678612327325,
+     69.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/438450": [
+     3.578505414844299,
+     5.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/456988": [
+     10.352522107624695,
+     15.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853199": [
+     4.1512219397375985,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://www.mtgo.com/decklist/legacy-challenge-32-2026-08-3012853204": [
+     4.118603887616869,
+     6.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/459270": [
+     20.808422503055944,
+     30.0
+    ],
+    "2026-08-24--2026-08-31|https://melee.gg/Tournament/View/449904": [
+     33.24517699750443,
+     48.0
+    ],
+    "2026-08-24--2026-08-31|https://topdeck.gg/event/legacy-10k": [
+     12.499925814006664,
+     18.5
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/459918": [
+     10.13987596707922,
+     14.5
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0112853222": [
+     5.001326288985878,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-1012853222": [
+     5.001326288985878,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://www.mtgo.com/decklist/legacy-challenge-32-2026-09-0212853731": [
+     5.042748979235309,
+     7.0
+    ],
+    "2026-08-31--2026-09-04|https://melee.gg/Tournament/View/451386": [
+     10.982013014915408,
+     16.0
+    ]
+   }
+  }
+ },
+ "summary": {
+  "development": {
+   "events": 43,
+   "methods": {
+    "0.5": {
+     "weight": 599.5,
+     "log_loss": 0.7046995880608566,
+     "brier": 0.2552454859640237,
+     "event_mean_diff_vs_scale1": 0.010260161593463539,
+     "interval_vs_scale1": [
+      0.004032045480505565,
+      0.016759469778150748
+     ],
+     "event_mean_diff_vs_constant": 0.0219483102072568,
+     "interval_vs_constant": [
+      0.0020760001277596043,
+      0.042689723194713855
+     ],
+     "events_better_than_constant": 16,
+     "events_worse_than_constant": 27
+    },
+    "1": {
+     "weight": 599.5,
+     "log_loss": 0.6967302850714093,
+     "brier": 0.25166303866685485,
+     "event_mean_diff_vs_scale1": 0.0,
+     "interval_vs_scale1": null,
+     "event_mean_diff_vs_constant": 0.011688148613793262,
+     "interval_vs_constant": [
+      -0.004479120745661638,
+      0.028051672925382184
+     ],
+     "events_better_than_constant": 21,
+     "events_worse_than_constant": 22
+    },
+    "2": {
+     "weight": 599.5,
+     "log_loss": 0.6926914391119094,
+     "brier": 0.2497532914740359,
+     "event_mean_diff_vs_scale1": -0.006188221752784894,
+     "interval_vs_scale1": [
+      -0.011135782783019008,
+      -0.0015525353143039495
+     ],
+     "event_mean_diff_vs_constant": 0.0054999268610083675,
+     "interval_vs_constant": [
+      -0.007899569127162333,
+      0.019044112339241567
+     ],
+     "events_better_than_constant": 22,
+     "events_worse_than_constant": 21
+    },
+    "opponent-plan-prior-v1": {
+     "weight": 599.5,
+     "log_loss": 0.7022092891660354,
+     "brier": 0.2540504050001553,
+     "event_mean_diff_vs_scale1": 0.0029351663282192807,
+     "interval_vs_scale1": [
+      -0.006398182298733269,
+      0.01149915452401642
+     ],
+     "event_mean_diff_vs_constant": 0.014623314942012543,
+     "interval_vs_constant": [
+      -0.002410198510390668,
+      0.033063120351580995
+     ],
+     "events_better_than_constant": 19,
+     "events_worse_than_constant": 24
+    },
+    "constant-0.5": {
+     "weight": 599.5,
+     "log_loss": 0.6931471805599252,
+     "brier": 0.25,
+     "event_mean_diff_vs_scale1": -0.011688148613793262,
+     "interval_vs_scale1": [
+      -0.028204160297693015,
+      0.0043600792754686125
+     ],
+     "event_mean_diff_vs_constant": 0.0,
+     "interval_vs_constant": null,
+     "events_better_than_constant": 0,
+     "events_worse_than_constant": 0
+    },
+    "row-marginal": {
+     "weight": 599.5,
+     "log_loss": 0.6901115676491425,
+     "brier": 0.24850880284582014,
+     "event_mean_diff_vs_scale1": -0.015056226348809426,
+     "interval_vs_scale1": [
+      -0.031459687957404815,
+      0.0007250452751868724
+     ],
+     "event_mean_diff_vs_constant": -0.0033680777350161644,
+     "interval_vs_constant": [
+      -0.012689609579836903,
+      0.008270587332237882
+     ],
+     "events_better_than_constant": 29,
+     "events_worse_than_constant": 14
+    },
+    "row-pooled": {
+     "weight": 599.5,
+     "log_loss": 0.6894070314246613,
+     "brier": 0.24813986755484457,
+     "event_mean_diff_vs_scale1": -0.01918241448785317,
+     "interval_vs_scale1": [
+      -0.03792541313639511,
+      -0.0014511942040913593
+     ],
+     "event_mean_diff_vs_constant": -0.007494265874059906,
+     "interval_vs_constant": [
+      -0.013588936529701015,
+      -0.0021476128625048173
+     ],
+     "events_better_than_constant": 28,
+     "events_worse_than_constant": 15
+    }
+   },
+   "pooled_match_weighted_event_cluster_bootstrap": {
+    "1 minus constant-0.5": {
+     "point": 0.0035831045114655957,
+     "interval": [
+      -0.007580607608499101,
+      0.015225713085200265
+     ]
+    },
+    "2 minus 1": {
+     "point": -0.0040388459594997705,
+     "interval": [
+      -0.008357619370943592,
+      -0.00038710246849527064
+     ]
+    },
+    "row-marginal minus 1": {
+     "point": -0.006618717422267606,
+     "interval": [
+      -0.02064670400406976,
+      0.006441802584189693
+     ]
+    },
+    "row-marginal minus constant-0.5": {
+     "point": -0.0030356129108020102,
+     "interval": [
+      -0.008288509025078494,
+      0.0012052174266279359
+     ]
+    },
+    "2 minus constant-0.5": {
+     "point": -0.0004557414480341748,
+     "interval": [
+      -0.009187325792246237,
+      0.008571756402776076
+     ]
+    }
+   },
+   "deck_rank_check": {
+    "decks_with_20_plus_followup_matches": 17,
+    "spearman_estimated_performance_vs_realised_win_rate": 0.28431372549019607,
+    "matches": 898
+   },
+   "by_provenance": {
+    "paper": {
+     "0.5": {
+      "weight": 499.0,
+      "log_loss": 0.7040395814081901
+     },
+     "1": {
+      "weight": 499.0,
+      "log_loss": 0.6954792759422955
+     },
+     "2": {
+      "weight": 499.0,
+      "log_loss": 0.6913368485117117
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 499.0,
+      "log_loss": 0.7017718317140361
+     },
+     "constant-0.5": {
+      "weight": 499.0,
+      "log_loss": 0.6931471805599323
+     },
+     "row-marginal": {
+      "weight": 499.0,
+      "log_loss": 0.6899408768343664
+     },
+     "row-pooled": {
+      "weight": 499.0,
+      "log_loss": 0.6885799337931073
+     }
+    },
+    "online": {
+     "0.5": {
+      "weight": 100.5,
+      "log_loss": 0.7079766360178784
+     },
+     "1": {
+      "weight": 100.5,
+      "log_loss": 0.7029417632348687
+     },
+     "2": {
+      "weight": 100.5,
+      "log_loss": 0.6994172173158776
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 100.5,
+      "log_loss": 0.7043813415893977
+     },
+     "constant-0.5": {
+      "weight": 100.5,
+      "log_loss": 0.6931471805599465
+     },
+     "row-marginal": {
+      "weight": 100.5,
+      "log_loss": 0.6909590772667874
+     },
+     "row-pooled": {
+      "weight": 100.5,
+      "log_loss": 0.6935137151873072
+     }
+    }
+   },
+   "by_support_stratum": {
+    "n=0": {
+     "0.5": {
+      "weight": 93.0,
+      "log_loss": 0.6924792388882257
+     },
+     "1": {
+      "weight": 93.0,
+      "log_loss": 0.6924792388882257
+     },
+     "2": {
+      "weight": 93.0,
+      "log_loss": 0.6924792388882257
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 93.0,
+      "log_loss": 0.7222794757630501
+     },
+     "constant-0.5": {
+      "weight": 93.0,
+      "log_loss": 0.6931471805599464
+     },
+     "row-marginal": {
+      "weight": 93.0,
+      "log_loss": 0.6871832563653101
+     },
+     "row-pooled": {
+      "weight": 93.0,
+      "log_loss": 0.6853043300548138
+     }
+    },
+    "n>=8": {
+     "0.5": {
+      "weight": 297.5,
+      "log_loss": 0.7049998110067563
+     },
+     "1": {
+      "weight": 297.5,
+      "log_loss": 0.6977189370986806
+     },
+     "2": {
+      "weight": 297.5,
+      "log_loss": 0.6933603691640963
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 297.5,
+      "log_loss": 0.697143409687208
+     },
+     "constant-0.5": {
+      "weight": 297.5,
+      "log_loss": 0.6931471805599468
+     },
+     "row-marginal": {
+      "weight": 297.5,
+      "log_loss": 0.6924638170858739
+     },
+     "row-pooled": {
+      "weight": 297.5,
+      "log_loss": 0.6919922806610317
+     }
+    },
+    "n=1-7": {
+     "0.5": {
+      "weight": 209.0,
+      "log_loss": 0.7097100002457891
+     },
+     "1": {
+      "weight": 209.0,
+      "log_loss": 0.6972146071619522
+     },
+     "2": {
+      "weight": 209.0,
+      "log_loss": 0.6918336780127616
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 209.0,
+      "log_loss": 0.7004895369719178
+     },
+     "constant-0.5": {
+      "weight": 209.0,
+      "log_loss": 0.6931471805599467
+     },
+     "row-marginal": {
+      "weight": 209.0,
+      "log_loss": 0.6880662984719628
+     },
+     "row-pooled": {
+      "weight": 209.0,
+      "log_loss": 0.6875526753460821
+     }
+    }
+   },
+   "top8_pool": {
+    "top8_vs_rest": [
+     224,
+     124,
+     116.95263590093249
+    ],
+    "top8_vs_rest_predcases": [
+     214,
+     0,
+     0.0
+    ],
+    "other_eligible_vs_ineligible": [
+     115,
+     65,
+     0.0
+    ]
+   }
+  },
+  "confirmation": {
+   "events": 36,
+   "methods": {
+    "0.5": {
+     "weight": 1163.5,
+     "log_loss": 0.6931546351626617,
+     "brier": 0.24995005549499438,
+     "event_mean_diff_vs_scale1": 0.0017405602290551073,
+     "interval_vs_scale1": [
+      -0.0027648492357925567,
+      0.006659158417261313
+     ],
+     "event_mean_diff_vs_constant": -0.007200572540074788,
+     "interval_vs_constant": [
+      -0.022742865159769463,
+      0.009213805367653113
+     ],
+     "events_better_than_constant": 20,
+     "events_worse_than_constant": 16
+    },
+    "1": {
+     "weight": 1163.5,
+     "log_loss": 0.6896496900753942,
+     "brier": 0.2482862977095249,
+     "event_mean_diff_vs_scale1": 0.0,
+     "interval_vs_scale1": null,
+     "event_mean_diff_vs_constant": -0.008941132769129896,
+     "interval_vs_constant": [
+      -0.020700448262978982,
+      0.003347073216331329
+     ],
+     "events_better_than_constant": 22,
+     "events_worse_than_constant": 14
+    },
+    "2": {
+     "weight": 1163.5,
+     "log_loss": 0.6885194299494765,
+     "brier": 0.24773625926981024,
+     "event_mean_diff_vs_scale1": 0.0006906500266278074,
+     "interval_vs_scale1": [
+      -0.0029186121807528997,
+      0.004271895841261876
+     ],
+     "event_mean_diff_vs_constant": -0.008250482742502088,
+     "interval_vs_constant": [
+      -0.01751449052747768,
+      0.0009993053405764679
+     ],
+     "events_better_than_constant": 23,
+     "events_worse_than_constant": 13
+    },
+    "opponent-plan-prior-v1": {
+     "weight": 1163.5,
+     "log_loss": 0.7006379252872245,
+     "brier": 0.2529624082969113,
+     "event_mean_diff_vs_scale1": 0.010830651413399981,
+     "interval_vs_scale1": [
+      -0.0013368548818647062,
+      0.024531822725081677
+     ],
+     "event_mean_diff_vs_constant": 0.0018895186442700854,
+     "interval_vs_constant": [
+      -0.014898593689076974,
+      0.021472133519030406
+     ],
+     "events_better_than_constant": 20,
+     "events_worse_than_constant": 16
+    },
+    "constant-0.5": {
+     "weight": 1163.5,
+     "log_loss": 0.6931471805599083,
+     "brier": 0.25,
+     "event_mean_diff_vs_scale1": 0.008941132769129896,
+     "interval_vs_scale1": [
+      -0.0033528625974119006,
+      0.020651533912321343
+     ],
+     "event_mean_diff_vs_constant": 0.0,
+     "interval_vs_constant": null,
+     "events_better_than_constant": 0,
+     "events_worse_than_constant": 0
+    },
+    "row-marginal": {
+     "weight": 1163.5,
+     "log_loss": 0.6907735400040572,
+     "brier": 0.2488500756384437,
+     "event_mean_diff_vs_scale1": 0.008663608960181444,
+     "interval_vs_scale1": [
+      -0.0023107131162083804,
+      0.02034254606296286
+     ],
+     "event_mean_diff_vs_constant": -0.0002775238089484501,
+     "interval_vs_constant": [
+      -0.00709501401427433,
+      0.006284683545095494
+     ],
+     "events_better_than_constant": 20,
+     "events_worse_than_constant": 16
+    },
+    "row-pooled": {
+     "weight": 1163.5,
+     "log_loss": 0.6905131581866509,
+     "brier": 0.2486929509709201,
+     "event_mean_diff_vs_scale1": 0.008981442665614717,
+     "interval_vs_scale1": [
+      -0.001832936245467305,
+      0.01972099398157253
+     ],
+     "event_mean_diff_vs_constant": 4.030989648482228e-05,
+     "interval_vs_constant": [
+      -0.004227685086575965,
+      0.0042211933969659755
+     ],
+     "events_better_than_constant": 22,
+     "events_worse_than_constant": 14
+    }
+   },
+   "pooled_match_weighted_event_cluster_bootstrap": {
+    "1 minus constant-0.5": {
+     "point": -0.003497490484551391,
+     "interval": [
+      -0.012714792575373557,
+      0.0019154677385657681
+     ]
+    },
+    "2 minus 1": {
+     "point": -0.0011302601259157719,
+     "interval": [
+      -0.0028225188488355535,
+      0.0013533367671588747
+     ]
+    },
+    "row-marginal minus 1": {
+     "point": 0.0011238499286642112,
+     "interval": [
+      -0.005353552888058055,
+      0.0114661618551114
+     ]
+    },
+    "row-marginal minus constant-0.5": {
+     "point": -0.00237364055588718,
+     "interval": [
+      -0.005087411212081339,
+      0.0007882183634806417
+     ]
+    },
+    "2 minus constant-0.5": {
+     "point": -0.004627750610467163,
+     "interval": [
+      -0.011147873307087552,
+      -0.0006468828321906095
+     ]
+    }
+   },
+   "deck_rank_check": {
+    "decks_with_20_plus_followup_matches": 30,
+    "spearman_estimated_performance_vs_realised_win_rate": 0.43092324805339266,
+    "matches": 2220
+   },
+   "by_provenance": {
+    "paper": {
+     "0.5": {
+      "weight": 1059.5,
+      "log_loss": 0.6937520738206322
+     },
+     "1": {
+      "weight": 1059.5,
+      "log_loss": 0.6901227141969744
+     },
+     "2": {
+      "weight": 1059.5,
+      "log_loss": 0.6887925394303228
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 1059.5,
+      "log_loss": 0.7010249754935896
+     },
+     "constant-0.5": {
+      "weight": 1059.5,
+      "log_loss": 0.6931471805599101
+     },
+     "row-marginal": {
+      "weight": 1059.5,
+      "log_loss": 0.6904869575091133
+     },
+     "row-pooled": {
+      "weight": 1059.5,
+      "log_loss": 0.6900188776540843
+     }
+    },
+    "online": {
+     "0.5": {
+      "weight": 104.0,
+      "log_loss": 0.6870682288345898
+     },
+     "1": {
+      "weight": 104.0,
+      "log_loss": 0.6848307568367893
+     },
+     "2": {
+      "weight": 104.0,
+      "log_loss": 0.68573712711336
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 104.0,
+      "log_loss": 0.696694851309875
+     },
+     "constant-0.5": {
+      "weight": 104.0,
+      "log_loss": 0.6931471805599465
+     },
+     "row-marginal": {
+      "weight": 104.0,
+      "log_loss": 0.6936930991713081
+     },
+     "row-pooled": {
+      "weight": 104.0,
+      "log_loss": 0.6955486411121634
+     }
+    }
+   },
+   "by_support_stratum": {
+    "n>=8": {
+     "0.5": {
+      "weight": 460.0,
+      "log_loss": 0.6940160707928532
+     },
+     "1": {
+      "weight": 460.0,
+      "log_loss": 0.6904973954289506
+     },
+     "2": {
+      "weight": 460.0,
+      "log_loss": 0.6884507810210697
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 460.0,
+      "log_loss": 0.6889156708217453
+     },
+     "constant-0.5": {
+      "weight": 460.0,
+      "log_loss": 0.6931471805599358
+     },
+     "row-marginal": {
+      "weight": 460.0,
+      "log_loss": 0.692488467940348
+     },
+     "row-pooled": {
+      "weight": 460.0,
+      "log_loss": 0.6911117216273387
+     }
+    },
+    "n=1-7": {
+     "0.5": {
+      "weight": 482.0,
+      "log_loss": 0.6968582063642751
+     },
+     "1": {
+      "weight": 482.0,
+      "log_loss": 0.6917556898878342
+     },
+     "2": {
+      "weight": 482.0,
+      "log_loss": 0.6909805549731531
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 482.0,
+      "log_loss": 0.7106536470732904
+     },
+     "constant-0.5": {
+      "weight": 482.0,
+      "log_loss": 0.6931471805599337
+     },
+     "row-marginal": {
+      "weight": 482.0,
+      "log_loss": 0.6930455321651023
+     },
+     "row-pooled": {
+      "weight": 482.0,
+      "log_loss": 0.6923371529745229
+     }
+    },
+    "n=0": {
+     "0.5": {
+      "weight": 221.5,
+      "log_loss": 0.6833064107425176
+     },
+     "1": {
+      "weight": 221.5,
+      "log_loss": 0.6833064107425176
+     },
+     "2": {
+      "weight": 221.5,
+      "log_loss": 0.6833064107425176
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 221.5,
+      "log_loss": 0.7031871765433662
+     },
+     "constant-0.5": {
+      "weight": 221.5,
+      "log_loss": 0.6931471805599468
+     },
+     "row-marginal": {
+      "weight": 221.5,
+      "log_loss": 0.682268045320915
+     },
+     "row-pooled": {
+      "weight": 221.5,
+      "log_loss": 0.6853009474847247
+     }
+    }
+   },
+   "top8_pool": {
+    "top8_vs_rest": [
+     469,
+     251,
+     238.31728612628478
+    ],
+    "top8_vs_rest_predcases": [
+     430,
+     0,
+     0.0
+    ],
+    "other_eligible_vs_ineligible": [
+     211,
+     112,
+     0.0
+    ]
+   }
+  }
+ },
+ "calls": [
+  {
+   "fold_id": "2026-07-13--2026-07-20",
+   "phase": "development",
+   "performance_leader": "ReaShow",
+   "performance_estimate": 0.5677456459877223,
+   "performance_leader_followup": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "floor_leader": "ReaShow",
+   "floor_estimate": 0.47964285714285715,
+   "floor_leader_worst_opponent": "Painter",
+   "floor_leader_followup_all": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 1,
+   "top8_floor_pairs_matches": 1
+  },
+  {
+   "fold_id": "2026-07-20--2026-07-27",
+   "phase": "development",
+   "performance_leader": "Oops! All Spells",
+   "performance_estimate": 0.5720057415893545,
+   "performance_leader_followup": {
+    "matches": 3,
+    "wins": 1,
+    "predicted_mean_same_matches": 0.5529812137923351,
+    "predicted_cases": 2
+   },
+   "floor_leader": "ReaShow",
+   "floor_estimate": 0.47964285714285715,
+   "floor_leader_worst_opponent": "Painter",
+   "floor_leader_followup_all": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 1,
+   "top8_floor_pairs_matches": 1
+  },
+  {
+   "fold_id": "2026-07-27--2026-08-03",
+   "phase": "development",
+   "performance_leader": "Oops! All Spells",
+   "performance_estimate": 0.5744500565569473,
+   "performance_leader_followup": {
+    "matches": 3,
+    "wins": 3,
+    "predicted_mean_same_matches": 0.5447916666666667,
+    "predicted_cases": 3
+   },
+   "floor_leader": "ReaShow",
+   "floor_estimate": 0.47964285714285715,
+   "floor_leader_worst_opponent": "Painter",
+   "floor_leader_followup_all": {
+    "matches": 2,
+    "wins": 2,
+    "predicted_mean_same_matches": 0.6116071428571429,
+    "predicted_cases": 1
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 0,
+   "top8_floor_pairs_matches": 0
+  },
+  {
+   "fold_id": "2026-08-17--2026-08-24",
+   "phase": "confirmation",
+   "performance_leader": "Aluren",
+   "performance_estimate": 0.545838680847796,
+   "performance_leader_followup": {
+    "matches": 137,
+    "wins": 80,
+    "predicted_mean_same_matches": 0.5703266714506167,
+    "predicted_cases": 127
+   },
+   "floor_leader": "Oops! All Spells",
+   "floor_estimate": 0.5,
+   "floor_leader_worst_opponent": "4c (no Blue) Reanimator",
+   "floor_leader_followup_all": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 4,
+   "top8_floor_pairs_matches": 7
+  },
+  {
+   "fold_id": "2026-08-24--2026-08-31",
+   "phase": "confirmation",
+   "performance_leader": "Dimir Delver",
+   "performance_estimate": 0.5509103812882279,
+   "performance_leader_followup": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "floor_leader": "Oops! All Spells",
+   "floor_estimate": 0.5,
+   "floor_leader_worst_opponent": "4c (no Blue) Reanimator",
+   "floor_leader_followup_all": {
+    "matches": 6,
+    "wins": 3,
+    "predicted_mean_same_matches": 0.528071965880354,
+    "predicted_cases": 6
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 0,
+   "top8_floor_pairs_matches": 0
+  },
+  {
+   "fold_id": "2026-08-31--2026-09-04",
+   "phase": "confirmation",
+   "performance_leader": "Tron",
+   "performance_estimate": 0.5663034438153051,
+   "performance_leader_followup": {
+    "matches": 5,
+    "wins": 2,
+    "predicted_mean_same_matches": 0.5667514746462115,
+    "predicted_cases": 5
+   },
+   "floor_leader": "Oops! All Spells",
+   "floor_estimate": 0.5,
+   "floor_leader_worst_opponent": "4c (no Blue) Reanimator",
+   "floor_leader_followup_all": {
+    "matches": 3,
+    "wins": 2,
+    "predicted_mean_same_matches": 0.5,
+    "predicted_cases": 3
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 0,
+   "top8_floor_pairs_matches": 0
+  }
+ ]
+}

@@ -109,24 +109,29 @@ class TestDefaultBuildGolden:
         # newer), which is not drift this test exists to catch. The full-output sha golden
         # above already pins exact canonicalized output; this test's job is a *readable*
         # field-for-field diff, so it asserts the values to well beyond display precision.
-        assert got == pytest.approx(
-            {
-                "archetype_a": "Doomsday [Murktide]",
-                "archetype_b": "Control",
-                "wins": 7,
-                "n": 16,
-                "p_raw": 0.4375,
-                "p_shrunk": 0.5657388986053412,
-                "ci_low": 0.22160595580094844,
-                "ci_high": 0.6738576259048334,
-                "tier": "speculative",
-                "is_mirror": False,
-                "display": False,
-                "prior_mean": 0.7025270571177049,
-                "prior_source": "pre-disturbance value (window < 2026-03-01); hierarchy: "
-                "parent cell (leave-camp-out)",
-            },
-            rel=1e-12,
+        expected = {
+            "archetype_a": "Doomsday [Murktide]",
+            "archetype_b": "Control",
+            "wins": 7,
+            "n": 16,
+            "p_raw": 0.4375,
+            "p_shrunk": 0.5657388986053412,
+            "ci_low": 0.22160595580094844,
+            "ci_high": 0.6738576259048334,
+            "tier": "speculative",
+            "is_mirror": False,
+            "display": False,
+            "prior_mean": 0.7025270571177049,
+            "prior_source": "pre-disturbance value (window < 2026-03-01); hierarchy: "
+            "parent cell (leave-camp-out)",
+        }
+        # pytest.approx only accepts numbers; exact fields (names, counts, flags) compare exactly.
+        floats = {f for f, v in expected.items() if isinstance(v, float)}
+        assert {f: got[f] for f in got if f not in floats} == {
+            f: v for f, v in expected.items() if f not in floats
+        }
+        assert {f: got[f] for f in floats} == pytest.approx(
+            {f: expected[f] for f in floats}, rel=1e-12
         )
         assert ams.cell_windows[("Doomsday [Murktide]", "Control")] == "2026-03-01"
 

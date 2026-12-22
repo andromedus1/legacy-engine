@@ -1,0 +1,2434 @@
+{
+ "info": {
+  "candidates": 85,
+  "opponents": 260,
+  "opponents_share_ge_1pct": 23,
+  "mass_share_ge_1pct": 0.7843317725346772,
+  "cells_n0_fraction": 0.8034841628959276,
+  "row_matches_quantiles": [
+   9.0,
+   106.0,
+   236.0,
+   687.0,
+   4000.0
+  ]
+ },
+ "results": [
+  {
+   "scenario": "A calibrated to data (cell sd ~0.09, deck sd ~0.03)",
+   "sigma_a": 0.11,
+   "tau": 0.36,
+   "popularity_corr": 0.0,
+   "reps": 2000,
+   "floor": {
+    "current: min over all cells": {
+     "selected_deck_median_matches": 30.0,
+     "share_selected_under_100_matches": 0.8175,
+     "deciding_cell_has_no_matches": 0.999,
+     "optimism_vs_own_target": 0.23109430463835087,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.07196525242449925,
+       "selected_in_true_top8": 0.1605,
+       "rank_correlation": 0.21283162740484904
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.09978540602866623,
+       "selected_in_true_top8": 0.1665,
+       "rank_correlation": 0.2511502224960708
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.0743443630802336,
+       "selected_in_true_top8": 0.1905,
+       "rank_correlation": 0.32489165877840503
+      }
+     }
+    },
+    "min over cells with n>=5": {
+     "selected_deck_median_matches": 184.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.2004413988394698,
+     "eligible_decks": 40.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06330515809480852,
+       "selected_in_true_top8": 0.2425,
+       "rank_correlation": 0.2914725148204524
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0806397874767133,
+       "selected_in_true_top8": 0.2825,
+       "rank_correlation": 0.3867495027000702
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.05719305277217161,
+       "selected_in_true_top8": 0.342,
+       "rank_correlation": 0.47252902601330915
+      }
+     }
+    },
+    "min over cells with n>=10": {
+     "selected_deck_median_matches": 734.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.1608088837191586,
+     "eligible_decks": 27.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0590385087425597,
+       "selected_in_true_top8": 0.2855,
+       "rank_correlation": 0.32130067155067155
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.06896601818421191,
+       "selected_in_true_top8": 0.373,
+       "rank_correlation": 0.46112148962148963
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.04728278294180036,
+       "selected_in_true_top8": 0.44,
+       "rank_correlation": 0.5469917582417583
+      }
+     }
+    },
+    "min over opponents with share>=1%": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.9245,
+     "deciding_cell_has_no_matches": 0.084,
+     "optimism_vs_own_target": 0.23837438873421798,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.07070795263974614,
+       "selected_in_true_top8": 0.186,
+       "rank_correlation": 0.21737250615086032
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.09883136252245703,
+       "selected_in_true_top8": 0.173,
+       "rank_correlation": 0.281676905226755
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.0736280032928482,
+       "selected_in_true_top8": 0.192,
+       "rank_correlation": 0.3532757665031891
+      }
+     }
+    },
+    "min over share>=1% and n>=5": {
+     "selected_deck_median_matches": 236.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.11441523823052588,
+     "eligible_decks": 38.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0616385476455374,
+       "selected_in_true_top8": 0.263,
+       "rank_correlation": 0.29252679741561066
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07466624696300897,
+       "selected_in_true_top8": 0.329,
+       "rank_correlation": 0.4453807353173335
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.05243485118914939,
+       "selected_in_true_top8": 0.3875,
+       "rank_correlation": 0.5208872080162686
+      }
+     }
+    },
+    "worst-10%-of-field average": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.929,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": 0.17532667018407536,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.07090849442589803,
+       "selected_in_true_top8": 0.1835,
+       "rank_correlation": 0.24325504471114037
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.09950048474574366,
+       "selected_in_true_top8": 0.1715,
+       "rank_correlation": 0.29585018255154116
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.07388272395205475,
+       "selected_in_true_top8": 0.1945,
+       "rank_correlation": 0.3877192931291971
+      }
+     }
+    },
+    "lower bound: min 10th percentile, share>=1%": {
+     "selected_deck_median_matches": 30.0,
+     "share_selected_under_100_matches": 0.849,
+     "deciding_cell_has_no_matches": 0.0825,
+     "optimism_vs_own_target": 0.08003788966329847,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06903527952458757,
+       "selected_in_true_top8": 0.2025,
+       "rank_correlation": 0.26205398806717284
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0946362696171957,
+       "selected_in_true_top8": 0.2005,
+       "rank_correlation": 0.334124946398434
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06974764591161145,
+       "selected_in_true_top8": 0.225,
+       "rank_correlation": 0.4104115361238977
+      }
+     }
+    },
+    "reference: performance leader": {
+     "selected_deck_median_matches": 53.0,
+     "share_selected_under_100_matches": 0.642,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0630792479099021,
+       "selected_in_true_top8": 0.251,
+       "rank_correlation": 0.31746993355481734
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08617468460301504,
+       "selected_in_true_top8": 0.254,
+       "rank_correlation": 0.3421855774868086
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06106379564705466,
+       "selected_in_true_top8": 0.3065,
+       "rank_correlation": 0.45409241743208917
+      }
+     }
+    },
+    "reference: random deck": {
+     "selected_deck_median_matches": 236.0,
+     "share_selected_under_100_matches": 0.225,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.082651015714701,
+       "selected_in_true_top8": 0.09,
+       "rank_correlation": 0.0012077584522180967
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.11458948653215703,
+       "selected_in_true_top8": 0.084,
+       "rank_correlation": -0.003079480164158687
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.08994250504342657,
+       "selected_in_true_top8": 0.083,
+       "rank_correlation": -0.0005740277506351368
+      }
+     }
+    }
+   },
+   "performance": {
+    "current: highest estimate": {
+     "mean_optimism": 0.08726207417292918,
+     "optimism_5_50_95": [
+      0.023099164788336242,
+      0.08511893752873645,
+      0.1559970334022706
+     ],
+     "mean_regret": 0.04437642634921164,
+     "selected_is_true_best": 0.1155,
+     "selected_in_true_top8": 0.3775,
+     "selected_deck_median_matches": 53.0,
+     "share_selected_under_200_matches": 0.8735,
+     "interval_covers_truth_for_selected": 0.103,
+     "mean_optimism_when_selected_under_200_matches": 0.09387542912377594,
+     "mean_optimism_when_selected_200_plus_matches": 0.041595943346331155,
+     "mean_optimism_when_selected_100_to_199_matches": 0.07194103588412396,
+     "selected_true_performance": 0.5306024454259511
+    },
+    "require 200+ matches": {
+     "mean_optimism": 0.02911570768940825,
+     "optimism_5_50_95": [
+      -0.007126284235460472,
+      0.027073250774403146,
+      0.07286331461342693
+     ],
+     "mean_regret": 0.023406052315467194,
+     "selected_is_true_best": 0.2325,
+     "selected_in_true_top8": 0.697,
+     "selected_deck_median_matches": 481.0,
+     "share_selected_under_200_matches": 0.0,
+     "interval_covers_truth_for_selected": 0.578,
+     "mean_optimism_when_selected_under_200_matches": null,
+     "mean_optimism_when_selected_200_plus_matches": 0.02911570768940825,
+     "mean_optimism_when_selected_100_to_199_matches": null,
+     "selected_true_performance": 0.5515728194596954
+    },
+    "highest 10th-percentile bound": {
+     "mean_optimism": 0.08431574259618503,
+     "optimism_5_50_95": [
+      0.014601219132841127,
+      0.08297171145859744,
+      0.15585833779954136
+     ],
+     "mean_regret": 0.04170186934970814,
+     "selected_is_true_best": 0.1325,
+     "selected_in_true_top8": 0.413,
+     "selected_deck_median_matches": 65.0,
+     "share_selected_under_200_matches": 0.8255,
+     "interval_covers_truth_for_selected": 0.125,
+     "mean_optimism_when_selected_under_200_matches": 0.09439907576248036,
+     "mean_optimism_when_selected_200_plus_matches": 0.036614931543022956,
+     "mean_optimism_when_selected_100_to_199_matches": 0.07112746781894452,
+     "selected_true_performance": 0.5332770024254545
+    }
+   },
+   "perf_rank_correlation": 0.5916620578463945,
+   "realism": {
+    "leader_estimate": 0.6178645195988802,
+    "sd_est_perf": 0.04448713686189406,
+    "floor_leader_estimate": 0.49999695086367885,
+    "pooled_rate_decks_under_50_matches": 0.49975396825396823,
+    "pooled_rate_decks_1000_plus_matches": 0.49999514458737954
+   },
+   "leader_estimate_quantiles_5_25_50_75_95": [
+    0.5829997334203959,
+    0.6003864879952563,
+    0.6145840353382994,
+    0.633683933831651,
+    0.6627550373124294
+   ],
+   "share_of_runs_leader_estimate_at_or_below_0.575": 0.0145,
+   "leader_matches_quantiles_5_50_95": [
+    9.0,
+    53.0,
+    481.0
+   ]
+  },
+  {
+   "scenario": "B model's own prior (cell sd ~0.125)",
+   "sigma_a": 0.11,
+   "tau": 0.5,
+   "popularity_corr": 0.0,
+   "reps": 2000,
+   "floor": {
+    "current: min over all cells": {
+     "selected_deck_median_matches": 30.0,
+     "share_selected_under_100_matches": 0.843,
+     "deciding_cell_has_no_matches": 0.999,
+     "optimism_vs_own_target": 0.2999878686337856,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0760549660025234,
+       "selected_in_true_top8": 0.1545,
+       "rank_correlation": 0.15321503361422567
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.11651692920922291,
+       "selected_in_true_top8": 0.169,
+       "rank_correlation": 0.22977508256571066
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.08212697162542232,
+       "selected_in_true_top8": 0.188,
+       "rank_correlation": 0.3042671065067468
+      }
+     }
+    },
+    "min over cells with n>=5": {
+     "selected_deck_median_matches": 184.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.2652413880393029,
+     "eligible_decks": 40.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06786297026495385,
+       "selected_in_true_top8": 0.192,
+       "rank_correlation": 0.20688778699617055
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.09712678826271869,
+       "selected_in_true_top8": 0.2665,
+       "rank_correlation": 0.3670938622221247
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06350991067771561,
+       "selected_in_true_top8": 0.3315,
+       "rank_correlation": 0.45403655376921837
+      }
+     }
+    },
+    "min over cells with n>=10": {
+     "selected_deck_median_matches": 687.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.21698257347709024,
+     "eligible_decks": 27.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06589948526646376,
+       "selected_in_true_top8": 0.2145,
+       "rank_correlation": 0.23855799755799756
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08286569794294356,
+       "selected_in_true_top8": 0.3665,
+       "rank_correlation": 0.46397893772893767
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.05276650260145227,
+       "selected_in_true_top8": 0.4355,
+       "rank_correlation": 0.5488821733821734
+      }
+     }
+    },
+    "min over opponents with share>=1%": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.9375,
+     "deciding_cell_has_no_matches": 0.063,
+     "optimism_vs_own_target": 0.2893762425809124,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.07435753207261561,
+       "selected_in_true_top8": 0.154,
+       "rank_correlation": 0.15516635506475931
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.11518376659071469,
+       "selected_in_true_top8": 0.1785,
+       "rank_correlation": 0.2593147451753047
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.08024298151917267,
+       "selected_in_true_top8": 0.197,
+       "rank_correlation": 0.33224073903633755
+      }
+     }
+    },
+    "min over share>=1% and n>=5": {
+     "selected_deck_median_matches": 224.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.15761757631576248,
+     "eligible_decks": 38.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06722368146922039,
+       "selected_in_true_top8": 0.199,
+       "rank_correlation": 0.2089290114457924
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.09090771556481744,
+       "selected_in_true_top8": 0.307,
+       "rank_correlation": 0.42926622669389203
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.059108642728603215,
+       "selected_in_true_top8": 0.372,
+       "rank_correlation": 0.5077192375909532
+      }
+     }
+    },
+    "worst-10%-of-field average": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.9415,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": 0.22167470289515223,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.07432481843475579,
+       "selected_in_true_top8": 0.1575,
+       "rank_correlation": 0.17394980069541832
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.11616634342579957,
+       "selected_in_true_top8": 0.1715,
+       "rank_correlation": 0.2665388966403902
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.0806259723208635,
+       "selected_in_true_top8": 0.1925,
+       "rank_correlation": 0.36291800040911154
+      }
+     }
+    },
+    "lower bound: min 10th percentile, share>=1%": {
+     "selected_deck_median_matches": 30.0,
+     "share_selected_under_100_matches": 0.8885,
+     "deciding_cell_has_no_matches": 0.072,
+     "optimism_vs_own_target": 0.13299835402329133,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.07261151316581746,
+       "selected_in_true_top8": 0.1665,
+       "rank_correlation": 0.1978942239521237
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.1130444618426756,
+       "selected_in_true_top8": 0.1905,
+       "rank_correlation": 0.32589845775284787
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.07805137953840233,
+       "selected_in_true_top8": 0.217,
+       "rank_correlation": 0.4038684797861667
+      }
+     }
+    },
+    "reference: performance leader": {
+     "selected_deck_median_matches": 60.5,
+     "share_selected_under_100_matches": 0.6095,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06677288087991812,
+       "selected_in_true_top8": 0.2135,
+       "rank_correlation": 0.24894556380691812
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.10183578280205549,
+       "selected_in_true_top8": 0.244,
+       "rank_correlation": 0.3082218487394958
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06670613018067678,
+       "selected_in_true_top8": 0.3095,
+       "rank_correlation": 0.4285926421731483
+      }
+     }
+    },
+    "reference: random deck": {
+     "selected_deck_median_matches": 236.0,
+     "share_selected_under_100_matches": 0.2345,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.08482687799867412,
+       "selected_in_true_top8": 0.0845,
+       "rank_correlation": -0.0016218487394957985
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.1346155975238056,
+       "selected_in_true_top8": 0.087,
+       "rank_correlation": -0.004905598983779558
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.09877493328178048,
+       "selected_in_true_top8": 0.0835,
+       "rank_correlation": -0.004897478991596639
+      }
+     }
+    }
+   },
+   "performance": {
+    "current: highest estimate": {
+     "mean_optimism": 0.08460805842494555,
+     "optimism_5_50_95": [
+      0.017484596697679468,
+      0.08254613744812028,
+      0.156856293252227
+     ],
+     "mean_regret": 0.04530644709206119,
+     "selected_is_true_best": 0.1315,
+     "selected_in_true_top8": 0.4125,
+     "selected_deck_median_matches": 60.5,
+     "share_selected_under_200_matches": 0.8515,
+     "interval_covers_truth_for_selected": 0.1405,
+     "mean_optimism_when_selected_under_200_matches": 0.09247487101139835,
+     "mean_optimism_when_selected_200_plus_matches": 0.0394997020790562,
+     "mean_optimism_when_selected_100_to_199_matches": 0.06686683954423914,
+     "selected_true_performance": 0.5360838304224834
+    },
+    "require 200+ matches": {
+     "mean_optimism": 0.028614723978470417,
+     "optimism_5_50_95": [
+      -0.007786425445868611,
+      0.02604478681544664,
+      0.07387504170226632
+     ],
+     "mean_regret": 0.02436392474937729,
+     "selected_is_true_best": 0.242,
+     "selected_in_true_top8": 0.714,
+     "selected_deck_median_matches": 489.0,
+     "share_selected_under_200_matches": 0.0,
+     "interval_covers_truth_for_selected": 0.5775,
+     "mean_optimism_when_selected_under_200_matches": null,
+     "mean_optimism_when_selected_200_plus_matches": 0.028614723978470417,
+     "mean_optimism_when_selected_100_to_199_matches": null,
+     "selected_true_performance": 0.5570263527651673
+    },
+    "highest 10th-percentile bound": {
+     "mean_optimism": 0.08111016774359937,
+     "optimism_5_50_95": [
+      0.009368209422895185,
+      0.07923668814901041,
+      0.1563222448360339
+     ],
+     "mean_regret": 0.04217050862180014,
+     "selected_is_true_best": 0.16,
+     "selected_in_true_top8": 0.4535,
+     "selected_deck_median_matches": 77.0,
+     "share_selected_under_200_matches": 0.7885,
+     "interval_covers_truth_for_selected": 0.17,
+     "mean_optimism_when_selected_under_200_matches": 0.09393510796629587,
+     "mean_optimism_when_selected_200_plus_matches": 0.03329709272896022,
+     "mean_optimism_when_selected_100_to_199_matches": 0.06784314276510711,
+     "selected_true_performance": 0.5392197688927445
+    }
+   },
+   "perf_rank_correlation": 0.6102439710768028,
+   "realism": {
+    "leader_estimate": 0.620691888847429,
+    "sd_est_perf": 0.04624431010049646,
+    "floor_leader_estimate": 0.4999946900668697,
+    "pooled_rate_decks_under_50_matches": 0.5006888888888889,
+    "pooled_rate_decks_1000_plus_matches": 0.5001326190561508
+   },
+   "leader_estimate_quantiles_5_25_50_75_95": [
+    0.5850189383354696,
+    0.6016851211208082,
+    0.6182902865347818,
+    0.6359575287108719,
+    0.6717372925084881
+   ],
+   "share_of_runs_leader_estimate_at_or_below_0.575": 0.0125,
+   "leader_matches_quantiles_5_50_95": [
+    9.0,
+    60.5,
+    491.59999999999854
+   ]
+  },
+  {
+   "scenario": "C weak matchup structure (cell sd ~0.045)",
+   "sigma_a": 0.11,
+   "tau": 0.18,
+   "popularity_corr": 0.0,
+   "reps": 2000,
+   "floor": {
+    "current: min over all cells": {
+     "selected_deck_median_matches": 30.0,
+     "share_selected_under_100_matches": 0.83,
+     "deciding_cell_has_no_matches": 0.9965,
+     "optimism_vs_own_target": 0.13221754918978426,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06455412735566946,
+       "selected_in_true_top8": 0.18,
+       "rank_correlation": 0.3202623517690736
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07411860571493861,
+       "selected_in_true_top8": 0.17,
+       "rank_correlation": 0.318719862591117
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06259225962160324,
+       "selected_in_true_top8": 0.194,
+       "rank_correlation": 0.373517590707224
+      }
+     }
+    },
+    "min over cells with n>=5": {
+     "selected_deck_median_matches": 184.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.10173233575841578,
+     "eligible_decks": 40.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.04942025158411711,
+       "selected_in_true_top8": 0.332,
+       "rank_correlation": 0.43714771778389605
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.05677835215453137,
+       "selected_in_true_top8": 0.3265,
+       "rank_correlation": 0.44178692450219303
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.045702498337850714,
+       "selected_in_true_top8": 0.367,
+       "rank_correlation": 0.5126143772490409
+      }
+     }
+    },
+    "min over cells with n>=10": {
+     "selected_deck_median_matches": 744.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.06848288302245964,
+     "eligible_decks": 27.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.04346375984587512,
+       "selected_in_true_top8": 0.422,
+       "rank_correlation": 0.46690262515262515
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.04647487418401717,
+       "selected_in_true_top8": 0.4345,
+       "rank_correlation": 0.48195757020757013
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.037428340073466106,
+       "selected_in_true_top8": 0.4855,
+       "rank_correlation": 0.5532967032967033
+      }
+     }
+    },
+    "min over opponents with share>=1%": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.933,
+     "deciding_cell_has_no_matches": 0.072,
+     "optimism_vs_own_target": 0.16536076307764977,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06221912930237776,
+       "selected_in_true_top8": 0.2105,
+       "rank_correlation": 0.32996979433504087
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07313736307170018,
+       "selected_in_true_top8": 0.1945,
+       "rank_correlation": 0.34172272462816294
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.061497262019212115,
+       "selected_in_true_top8": 0.2225,
+       "rank_correlation": 0.3941386806375136
+      }
+     }
+    },
+    "min over share>=1% and n>=5": {
+     "selected_deck_median_matches": 251.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.05220983998982656,
+     "eligible_decks": 38.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.047509369163972,
+       "selected_in_true_top8": 0.359,
+       "rank_correlation": 0.4436156380924267
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.05239176147786497,
+       "selected_in_true_top8": 0.3815,
+       "rank_correlation": 0.4742877066475433
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.042267807025735876,
+       "selected_in_true_top8": 0.4205,
+       "rank_correlation": 0.537214291681387
+      }
+     }
+    },
+    "worst-10%-of-field average": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.936,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": 0.11097166696518332,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.062368879638642606,
+       "selected_in_true_top8": 0.208,
+       "rank_correlation": 0.3689750569604649
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07315627194654774,
+       "selected_in_true_top8": 0.193,
+       "rank_correlation": 0.37493257171395883
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06133838397477246,
+       "selected_in_true_top8": 0.222,
+       "rank_correlation": 0.43818928740460217
+      }
+     }
+    },
+    "lower bound: min 10th percentile, share>=1%": {
+     "selected_deck_median_matches": 30.0,
+     "share_selected_under_100_matches": 0.848,
+     "deciding_cell_has_no_matches": 0.0845,
+     "optimism_vs_own_target": 0.007499351203001346,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.05906579601521336,
+       "selected_in_true_top8": 0.2465,
+       "rank_correlation": 0.36471393361734405
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.06937465815902741,
+       "selected_in_true_top8": 0.23,
+       "rank_correlation": 0.3720087207596666
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.05782366596443642,
+       "selected_in_true_top8": 0.2655,
+       "rank_correlation": 0.42699823487739774
+      }
+     }
+    },
+    "reference: performance leader": {
+     "selected_deck_median_matches": 53.0,
+     "share_selected_under_100_matches": 0.692,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.05311981775909884,
+       "selected_in_true_top8": 0.3115,
+       "rank_correlation": 0.44296787179988273
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.06224022197475742,
+       "selected_in_true_top8": 0.2915,
+       "rank_correlation": 0.4347808872386164
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.05078501186499165,
+       "selected_in_true_top8": 0.3425,
+       "rank_correlation": 0.5102848348641782
+      }
+     }
+    },
+    "reference: random deck": {
+     "selected_deck_median_matches": 236.0,
+     "share_selected_under_100_matches": 0.2425,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0762635404195482,
+       "selected_in_true_top8": 0.0875,
+       "rank_correlation": -0.0027525210084033613
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08831515591570752,
+       "selected_in_true_top8": 0.0915,
+       "rank_correlation": -0.00514970685948798
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.07725344560467272,
+       "selected_in_true_top8": 0.092,
+       "rank_correlation": -0.004601846785225718
+      }
+     }
+    }
+   },
+   "performance": {
+    "current: highest estimate": {
+     "mean_optimism": 0.08884279080399118,
+     "optimism_5_50_95": [
+      0.02892239968731833,
+      0.08664531786221996,
+      0.15605132190503024
+     ],
+     "mean_regret": 0.042744844361453926,
+     "selected_is_true_best": 0.094,
+     "selected_in_true_top8": 0.374,
+     "selected_deck_median_matches": 53.0,
+     "share_selected_under_200_matches": 0.9045,
+     "interval_covers_truth_for_selected": 0.085,
+     "mean_optimism_when_selected_under_200_matches": 0.09366283147190159,
+     "mean_optimism_when_selected_200_plus_matches": 0.04319120144142618,
+     "mean_optimism_when_selected_100_to_199_matches": 0.06901432711821154,
+     "selected_true_performance": 0.5264998014604757
+    },
+    "require 200+ matches": {
+     "mean_optimism": 0.02843985644204829,
+     "optimism_5_50_95": [
+      -0.0055618029461281466,
+      0.025872296671628214,
+      0.07121549808850135
+     ],
+     "mean_regret": 0.0224716962636344,
+     "selected_is_true_best": 0.216,
+     "selected_in_true_top8": 0.6765,
+     "selected_deck_median_matches": 456.0,
+     "share_selected_under_200_matches": 0.0,
+     "interval_covers_truth_for_selected": 0.592,
+     "mean_optimism_when_selected_under_200_matches": null,
+     "mean_optimism_when_selected_200_plus_matches": 0.02843985644204829,
+     "mean_optimism_when_selected_100_to_199_matches": null,
+     "selected_true_performance": 0.5467729495582953
+    },
+    "highest 10th-percentile bound": {
+     "mean_optimism": 0.0868259688506331,
+     "optimism_5_50_95": [
+      0.02159639199969841,
+      0.08536001354662076,
+      0.15605132190503024
+     ],
+     "mean_regret": 0.04091869278201519,
+     "selected_is_true_best": 0.105,
+     "selected_in_true_top8": 0.4015,
+     "selected_deck_median_matches": 56.0,
+     "share_selected_under_200_matches": 0.8665,
+     "interval_covers_truth_for_selected": 0.101,
+     "mean_optimism_when_selected_under_200_matches": 0.0942461444290349,
+     "mean_optimism_when_selected_200_plus_matches": 0.03866430489044454,
+     "mean_optimism_when_selected_100_to_199_matches": 0.06938183460799945,
+     "selected_true_performance": 0.5283259530399144
+    }
+   },
+   "perf_rank_correlation": 0.5716291674809458,
+   "realism": {
+    "leader_estimate": 0.6153425922644669,
+    "sd_est_perf": 0.04279248996269079,
+    "floor_leader_estimate": 0.4999700418827173,
+    "pooled_rate_decks_under_50_matches": 0.5003206349206349,
+    "pooled_rate_decks_1000_plus_matches": 0.5000948507542909
+   },
+   "leader_estimate_quantiles_5_25_50_75_95": [
+    0.5788213961891309,
+    0.5985057719759128,
+    0.610719591750288,
+    0.6308183984186428,
+    0.6644229576976102
+   ],
+   "share_of_runs_leader_estimate_at_or_below_0.575": 0.028,
+   "leader_matches_quantiles_5_50_95": [
+    9.0,
+    53.0,
+    312.0
+   ]
+  },
+  {
+   "scenario": "D calibrated, popular decks stronger (corr 0.5)",
+   "sigma_a": 0.11,
+   "tau": 0.36,
+   "popularity_corr": 0.5,
+   "reps": 2000,
+   "floor": {
+    "current: min over all cells": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.8995,
+     "deciding_cell_has_no_matches": 0.972,
+     "optimism_vs_own_target": 0.2482176968749065,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.09040544830766169,
+       "selected_in_true_top8": 0.055,
+       "rank_correlation": 0.03005126143886293
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.1164474209015276,
+       "selected_in_true_top8": 0.076,
+       "rank_correlation": 0.11433925214726084
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.09562274448815133,
+       "selected_in_true_top8": 0.067,
+       "rank_correlation": 0.13229174669658716
+      }
+     }
+    },
+    "min over cells with n>=5": {
+     "selected_deck_median_matches": 224.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.18231526324192845,
+     "eligible_decks": 40.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06316346466339447,
+       "selected_in_true_top8": 0.231,
+       "rank_correlation": 0.20575538571810967
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07751281197300676,
+       "selected_in_true_top8": 0.291,
+       "rank_correlation": 0.33286750582967944
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.05760248367677993,
+       "selected_in_true_top8": 0.3175,
+       "rank_correlation": 0.3878184049608809
+      }
+     }
+    },
+    "min over cells with n>=10": {
+     "selected_deck_median_matches": 849.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.14382053060667063,
+     "eligible_decks": 27.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0513137632057999,
+       "selected_in_true_top8": 0.362,
+       "rank_correlation": 0.2872057387057387
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0577700104544855,
+       "selected_in_true_top8": 0.4645,
+       "rank_correlation": 0.4426501831501831
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.03882535456091712,
+       "selected_in_true_top8": 0.539,
+       "rank_correlation": 0.5086108058608059
+      }
+     }
+    },
+    "min over opponents with share>=1%": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.915,
+     "deciding_cell_has_no_matches": 0.054,
+     "optimism_vs_own_target": 0.2487864766993798,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0888390031544545,
+       "selected_in_true_top8": 0.067,
+       "rank_correlation": 0.051423421494227455
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.11734308731391141,
+       "selected_in_true_top8": 0.0835,
+       "rank_correlation": 0.15829163160598114
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.0960182752504173,
+       "selected_in_true_top8": 0.081,
+       "rank_correlation": 0.1782433389062141
+      }
+     }
+    },
+    "min over share>=1% and n>=5": {
+     "selected_deck_median_matches": 251.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.10614059592625344,
+     "eligible_decks": 38.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.05962870995316371,
+       "selected_in_true_top8": 0.2635,
+       "rank_correlation": 0.2286383494285438
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.06867773128182866,
+       "selected_in_true_top8": 0.376,
+       "rank_correlation": 0.4063292115674079
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.050309626441124695,
+       "selected_in_true_top8": 0.4075,
+       "rank_correlation": 0.45846358993844627
+      }
+     }
+    },
+    "worst-10%-of-field average": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.922,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": 0.19688269868314134,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0893123515999096,
+       "selected_in_true_top8": 0.064,
+       "rank_correlation": 0.09115214116643722
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.1177159633364856,
+       "selected_in_true_top8": 0.0785,
+       "rank_correlation": 0.18579905081032635
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.09649192046004453,
+       "selected_in_true_top8": 0.0775,
+       "rank_correlation": 0.22972168855763198
+      }
+     }
+    },
+    "lower bound: min 10th percentile, share>=1%": {
+     "selected_deck_median_matches": 30.0,
+     "share_selected_under_100_matches": 0.814,
+     "deciding_cell_has_no_matches": 0.061,
+     "optimism_vs_own_target": 0.08594763893510692,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.08342625954969282,
+       "selected_in_true_top8": 0.1135,
+       "rank_correlation": 0.18452471077018218
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.10781473551572159,
+       "selected_in_true_top8": 0.146,
+       "rank_correlation": 0.2748269522552909
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.08748204102336744,
+       "selected_in_true_top8": 0.154,
+       "rank_correlation": 0.31895978485273496
+      }
+     }
+    },
+    "reference: performance leader": {
+     "selected_deck_median_matches": 71.0,
+     "share_selected_under_100_matches": 0.5685,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.07290692037130558,
+       "selected_in_true_top8": 0.1725,
+       "rank_correlation": 0.31516927887434043
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.09348227354069379,
+       "selected_in_true_top8": 0.215,
+       "rank_correlation": 0.3437541919093219
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.07230286110515306,
+       "selected_in_true_top8": 0.251,
+       "rank_correlation": 0.4406318839163572
+      }
+     }
+    },
+    "reference: random deck": {
+     "selected_deck_median_matches": 236.0,
+     "share_selected_under_100_matches": 0.2355,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.08362563687171576,
+       "selected_in_true_top8": 0.091,
+       "rank_correlation": 0.0038103185460230597
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.1135890366492041,
+       "selected_in_true_top8": 0.085,
+       "rank_correlation": 0.00452609927692007
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.09183374198382488,
+       "selected_in_true_top8": 0.089,
+       "rank_correlation": 0.004945348837209302
+      }
+     }
+    }
+   },
+   "performance": {
+    "current: highest estimate": {
+     "mean_optimism": 0.09317927777311354,
+     "optimism_5_50_95": [
+      0.008258268676814801,
+      0.09393164277060012,
+      0.1759305496350769
+     ],
+     "mean_regret": 0.05617983398051342,
+     "selected_is_true_best": 0.107,
+     "selected_in_true_top8": 0.2895,
+     "selected_deck_median_matches": 71.0,
+     "share_selected_under_200_matches": 0.794,
+     "interval_covers_truth_for_selected": 0.13,
+     "mean_optimism_when_selected_under_200_matches": 0.10925698999973361,
+     "mean_optimism_when_selected_200_plus_matches": 0.03120984326856817,
+     "mean_optimism_when_selected_100_to_199_matches": 0.07489576219193039,
+     "selected_true_performance": 0.5055687580938729
+    },
+    "require 200+ matches": {
+     "mean_optimism": 0.02451878249017763,
+     "optimism_5_50_95": [
+      -0.008546370723338803,
+      0.021120153305397127,
+      0.0694109971815763
+     ],
+     "mean_regret": 0.01624828818515945,
+     "selected_is_true_best": 0.331,
+     "selected_in_true_top8": 0.7885,
+     "selected_deck_median_matches": 734.0,
+     "share_selected_under_200_matches": 0.0,
+     "interval_covers_truth_for_selected": 0.635,
+     "mean_optimism_when_selected_under_200_matches": null,
+     "mean_optimism_when_selected_200_plus_matches": 0.02451878249017763,
+     "mean_optimism_when_selected_100_to_199_matches": null,
+     "selected_true_performance": 0.5455003038892269
+    },
+    "highest 10th-percentile bound": {
+     "mean_optimism": 0.08521383347037287,
+     "optimism_5_50_95": [
+      0.00040547598677886937,
+      0.08548452125155481,
+      0.1759305496350769
+     ],
+     "mean_regret": 0.04889090804369002,
+     "selected_is_true_best": 0.1605,
+     "selected_in_true_top8": 0.382,
+     "selected_deck_median_matches": 104.0,
+     "share_selected_under_200_matches": 0.6945,
+     "interval_covers_truth_for_selected": 0.2025,
+     "mean_optimism_when_selected_under_200_matches": 0.1117204825528542,
+     "mean_optimism_when_selected_200_plus_matches": 0.02495567377222787,
+     "mean_optimism_when_selected_100_to_199_matches": 0.07617468713180764,
+     "selected_true_performance": 0.5128576840306964
+    }
+   },
+   "perf_rank_correlation": 0.5713022962673442,
+   "realism": {
+    "leader_estimate": 0.5987480358669863,
+    "sd_est_perf": 0.04409244714916555,
+    "floor_leader_estimate": 0.49969817679703954,
+    "pooled_rate_decks_under_50_matches": 0.46377619047619056,
+    "pooled_rate_decks_1000_plus_matches": 0.5070733149389042
+   },
+   "leader_estimate_quantiles_5_25_50_75_95": [
+    0.5642096891462609,
+    0.5798444054475902,
+    0.5948717666715462,
+    0.610877741902236,
+    0.6466826871179253
+   ],
+   "share_of_runs_leader_estimate_at_or_below_0.575": 0.163,
+   "leader_matches_quantiles_5_50_95": [
+    9.0,
+    71.0,
+    1228.0
+   ]
+  },
+  {
+   "scenario": "E calibrated, popular decks weaker (corr -0.5)",
+   "sigma_a": 0.11,
+   "tau": 0.36,
+   "popularity_corr": -0.5,
+   "reps": 2000,
+   "floor": {
+    "current: min over all cells": {
+     "selected_deck_median_matches": 30.0,
+     "share_selected_under_100_matches": 0.761,
+     "deciding_cell_has_no_matches": 1.0,
+     "optimism_vs_own_target": 0.22061767008553373,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06323504557096421,
+       "selected_in_true_top8": 0.2345,
+       "rank_correlation": 0.36745205127243213
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08809139047419069,
+       "selected_in_true_top8": 0.2235,
+       "rank_correlation": 0.36938349634676054
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06052540883317583,
+       "selected_in_true_top8": 0.276,
+       "rank_correlation": 0.49850895258680944
+      }
+     }
+    },
+    "min over cells with n>=5": {
+     "selected_deck_median_matches": 159.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.21860153632773163,
+     "eligible_decks": 40.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06947423902734559,
+       "selected_in_true_top8": 0.169,
+       "rank_correlation": 0.335843240020768
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08812499854691484,
+       "selected_in_true_top8": 0.2225,
+       "rank_correlation": 0.4034569500254803
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06173598339047521,
+       "selected_in_true_top8": 0.253,
+       "rank_correlation": 0.5265143951023169
+      }
+     }
+    },
+    "min over cells with n>=10": {
+     "selected_deck_median_matches": 666.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.1753267845825735,
+     "eligible_decks": 27.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.07381643346931502,
+       "selected_in_true_top8": 0.127,
+       "rank_correlation": 0.3117148962148962
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0856252664149118,
+       "selected_in_true_top8": 0.234,
+       "rank_correlation": 0.43840689865689864
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06290508801482544,
+       "selected_in_true_top8": 0.2195,
+       "rank_correlation": 0.5444578754578754
+      }
+     }
+    },
+    "min over opponents with share>=1%": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.9425,
+     "deciding_cell_has_no_matches": 0.0835,
+     "optimism_vs_own_target": 0.22492699928969667,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.05587378606357109,
+       "selected_in_true_top8": 0.3075,
+       "rank_correlation": 0.3554426504350674
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07992062508791271,
+       "selected_in_true_top8": 0.2715,
+       "rank_correlation": 0.38362044472345913
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.052401634453105035,
+       "selected_in_true_top8": 0.3655,
+       "rank_correlation": 0.5046667218453462
+      }
+     }
+    },
+    "min over share>=1% and n>=5": {
+     "selected_deck_median_matches": 224.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.12191144737753348,
+     "eligible_decks": 38.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0702125426096661,
+       "selected_in_true_top8": 0.1655,
+       "rank_correlation": 0.3170669981183231
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08573312913066314,
+       "selected_in_true_top8": 0.2355,
+       "rank_correlation": 0.44511304701888676
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.060508089960081606,
+       "selected_in_true_top8": 0.2545,
+       "rank_correlation": 0.5506331069146773
+      }
+     }
+    },
+    "worst-10%-of-field average": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.941,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": 0.15392114171258953,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.056408270289574416,
+       "selected_in_true_top8": 0.302,
+       "rank_correlation": 0.36796393051989296
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0806943200759252,
+       "selected_in_true_top8": 0.2665,
+       "rank_correlation": 0.3866105981491661
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.052777120957930794,
+       "selected_in_true_top8": 0.3585,
+       "rank_correlation": 0.5226645908522836
+      }
+     }
+    },
+    "lower bound: min 10th percentile, share>=1%": {
+     "selected_deck_median_matches": 30.0,
+     "share_selected_under_100_matches": 0.9025,
+     "deciding_cell_has_no_matches": 0.099,
+     "optimism_vs_own_target": 0.07047838674289943,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.05582620961382622,
+       "selected_in_true_top8": 0.307,
+       "rank_correlation": 0.3277709160754463
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07970379050560829,
+       "selected_in_true_top8": 0.2715,
+       "rank_correlation": 0.380311832312997
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.05229084839297366,
+       "selected_in_true_top8": 0.3665,
+       "rank_correlation": 0.48483579119091286
+      }
+     }
+    },
+    "reference: performance leader": {
+     "selected_deck_median_matches": 42.0,
+     "share_selected_under_100_matches": 0.7235,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.056619556183830085,
+       "selected_in_true_top8": 0.2925,
+       "rank_correlation": 0.30271237052960714
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07823783590412214,
+       "selected_in_true_top8": 0.295,
+       "rank_correlation": 0.3283096736368966
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.05083481463090544,
+       "selected_in_true_top8": 0.381,
+       "rank_correlation": 0.44450989837795585
+      }
+     }
+    },
+    "reference: random deck": {
+     "selected_deck_median_matches": 245.0,
+     "share_selected_under_100_matches": 0.223,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.08345878456239898,
+       "selected_in_true_top8": 0.098,
+       "rank_correlation": 0.0020479675591166696
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.1147059789100178,
+       "selected_in_true_top8": 0.093,
+       "rank_correlation": -0.00043556771545827556
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.08739353977482543,
+       "selected_in_true_top8": 0.1,
+       "rank_correlation": -0.00012093023255813961
+      }
+     }
+    }
+   },
+   "performance": {
+    "current: highest estimate": {
+     "mean_optimism": 0.08283513053491771,
+     "optimism_5_50_95": [
+      0.028427667061157326,
+      0.080233186246299,
+      0.1427565158109416
+     ],
+     "mean_regret": 0.036835487124912976,
+     "selected_is_true_best": 0.109,
+     "selected_in_true_top8": 0.4575,
+     "selected_deck_median_matches": 42.0,
+     "share_selected_under_200_matches": 0.9505,
+     "interval_covers_truth_for_selected": 0.0955,
+     "mean_optimism_when_selected_under_200_matches": 0.08447126002463713,
+     "mean_optimism_when_selected_200_plus_matches": 0.051418139020204284,
+     "mean_optimism_when_selected_100_to_199_matches": 0.07185321792556136,
+     "selected_true_performance": 0.5517177495899007
+    },
+    "require 200+ matches": {
+     "mean_optimism": 0.03656269235947515,
+     "optimism_5_50_95": [
+      0.0007461638000776095,
+      0.03537406364833795,
+      0.07523142543841783
+     ],
+     "mean_regret": 0.04035496405965628,
+     "selected_is_true_best": 0.059,
+     "selected_in_true_top8": 0.4075,
+     "selected_deck_median_matches": 319.0,
+     "share_selected_under_200_matches": 0.0,
+     "interval_covers_truth_for_selected": 0.456,
+     "mean_optimism_when_selected_under_200_matches": null,
+     "mean_optimism_when_selected_200_plus_matches": 0.03656269235947515,
+     "mean_optimism_when_selected_100_to_199_matches": null,
+     "selected_true_performance": 0.5481982726551574
+    },
+    "highest 10th-percentile bound": {
+     "mean_optimism": 0.08243297435029207,
+     "optimism_5_50_95": [
+      0.028319483786773837,
+      0.07998752753665578,
+      0.1427565158109416
+     ],
+     "mean_regret": 0.03651442941858102,
+     "selected_is_true_best": 0.1115,
+     "selected_in_true_top8": 0.468,
+     "selected_deck_median_matches": 53.0,
+     "share_selected_under_200_matches": 0.9365,
+     "interval_covers_truth_for_selected": 0.0945,
+     "mean_optimism_when_selected_under_200_matches": 0.08479019156449184,
+     "mean_optimism_when_selected_200_plus_matches": 0.04766866063221168,
+     "mean_optimism_when_selected_100_to_199_matches": 0.07126792099136778,
+     "selected_true_performance": 0.5520388072962326
+    }
+   },
+   "perf_rank_correlation": 0.5772101817471175,
+   "realism": {
+    "leader_estimate": 0.6345528801248185,
+    "sd_est_perf": 0.04384500604022212,
+    "floor_leader_estimate": 0.5,
+    "pooled_rate_decks_under_50_matches": 0.5357031746031746,
+    "pooled_rate_decks_1000_plus_matches": 0.49264734654387793
+   },
+   "leader_estimate_quantiles_5_25_50_75_95": [
+    0.5986551330273359,
+    0.6159068787497249,
+    0.6314937963974289,
+    0.6490624337764705,
+    0.6818663523836642
+   ],
+   "share_of_runs_leader_estimate_at_or_below_0.575": 0.001,
+   "leader_matches_quantiles_5_50_95": [
+    9.0,
+    42.0,
+    184.0
+   ]
+  },
+  {
+   "scenario": "F small deck spread (deck sd ~0.015), calibrated cells",
+   "sigma_a": 0.05,
+   "tau": 0.36,
+   "popularity_corr": 0.0,
+   "reps": 2000,
+   "floor": {
+    "current: min over all cells": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.887,
+     "deciding_cell_has_no_matches": 0.998,
+     "optimism_vs_own_target": 0.23283418972892758,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.059461313912312845,
+       "selected_in_true_top8": 0.121,
+       "rank_correlation": 0.0762363284399548
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08832429348063003,
+       "selected_in_true_top8": 0.125,
+       "rank_correlation": 0.15267173485052143
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.05868146565347576,
+       "selected_in_true_top8": 0.1305,
+       "rank_correlation": 0.2083986748911051
+      }
+     }
+    },
+    "min over cells with n>=5": {
+     "selected_deck_median_matches": 159.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.19924299385269478,
+     "eligible_decks": 40.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.05677362787744114,
+       "selected_in_true_top8": 0.137,
+       "rank_correlation": 0.11731591884516096
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07894626018355481,
+       "selected_in_true_top8": 0.182,
+       "rank_correlation": 0.2641366277862234
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.049014502141976425,
+       "selected_in_true_top8": 0.22,
+       "rank_correlation": 0.33183214931024035
+      }
+     }
+    },
+    "min over cells with n>=10": {
+     "selected_deck_median_matches": 687.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.16148130065294675,
+     "eligible_decks": 27.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.055927808237291717,
+       "selected_in_true_top8": 0.134,
+       "rank_correlation": 0.13212898961985878
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.06708992270081808,
+       "selected_in_true_top8": 0.2705,
+       "rank_correlation": 0.3410809429631851
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.04154920011548839,
+       "selected_in_true_top8": 0.3015,
+       "rank_correlation": 0.4097922127550596
+      }
+     }
+    },
+    "min over opponents with share>=1%": {
+     "selected_deck_median_matches": 21.0,
+     "share_selected_under_100_matches": 0.951,
+     "deciding_cell_has_no_matches": 0.0735,
+     "optimism_vs_own_target": 0.23671207447610854,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.05982133176163205,
+       "selected_in_true_top8": 0.1235,
+       "rank_correlation": 0.07863896431440502
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08741619425385382,
+       "selected_in_true_top8": 0.132,
+       "rank_correlation": 0.18456948316475671
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.057734574363880534,
+       "selected_in_true_top8": 0.1435,
+       "rank_correlation": 0.2398546779357268
+      }
+     }
+    },
+    "min over share>=1% and n>=5": {
+     "selected_deck_median_matches": 224.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.12022766789126302,
+     "eligible_decks": 38.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0556062662847986,
+       "selected_in_true_top8": 0.1415,
+       "rank_correlation": 0.11676670318768459
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07597603155008704,
+       "selected_in_true_top8": 0.211,
+       "rank_correlation": 0.3341491058852986
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.0468840810900049,
+       "selected_in_true_top8": 0.251,
+       "rank_correlation": 0.3964917127037754
+      }
+     }
+    },
+    "worst-10%-of-field average": {
+     "selected_deck_median_matches": 21.0,
+     "share_selected_under_100_matches": 0.956,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": 0.17749688477224315,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.059937813337153374,
+       "selected_in_true_top8": 0.1215,
+       "rank_correlation": 0.08670479748118384
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08753604057142121,
+       "selected_in_true_top8": 0.128,
+       "rank_correlation": 0.18731439720313656
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.05775012324171108,
+       "selected_in_true_top8": 0.141,
+       "rank_correlation": 0.2612869302166293
+      }
+     }
+    },
+    "lower bound: min 10th percentile, share>=1%": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.909,
+     "deciding_cell_has_no_matches": 0.086,
+     "optimism_vs_own_target": 0.08044050290459297,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.05938423432283913,
+       "selected_in_true_top8": 0.1275,
+       "rank_correlation": 0.09665682454860133
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08630914587657901,
+       "selected_in_true_top8": 0.1395,
+       "rank_correlation": 0.21947321042993861
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.056945570419894405,
+       "selected_in_true_top8": 0.1455,
+       "rank_correlation": 0.271964224864437
+      }
+     }
+    },
+    "reference: performance leader": {
+     "selected_deck_median_matches": 41.5,
+     "share_selected_under_100_matches": 0.7275,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.058707237938514255,
+       "selected_in_true_top8": 0.128,
+       "rank_correlation": 0.11301060191518468
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.08421078501196852,
+       "selected_in_true_top8": 0.156,
+       "rank_correlation": 0.19533013484463552
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.054156170356365066,
+       "selected_in_true_top8": 0.173,
+       "rank_correlation": 0.2764645495407465
+      }
+     }
+    },
+    "reference: random deck": {
+     "selected_deck_median_matches": 184.0,
+     "share_selected_under_100_matches": 0.2525,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.061522608665089504,
+       "selected_in_true_top8": 0.0935,
+       "rank_correlation": -0.0009524916943521591
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.09251454342998185,
+       "selected_in_true_top8": 0.0905,
+       "rank_correlation": -0.0008906097322649989
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06338578945221204,
+       "selected_in_true_top8": 0.094,
+       "rank_correlation": 0.0013175493453195233
+      }
+     }
+    }
+   },
+   "performance": {
+    "current: highest estimate": {
+     "mean_optimism": 0.09765888195754008,
+     "optimism_5_50_95": [
+      0.04687639204470918,
+      0.09581348834310355,
+      0.15229013492353047
+     ],
+     "mean_regret": 0.03652617623416937,
+     "selected_is_true_best": 0.051,
+     "selected_in_true_top8": 0.2435,
+     "selected_deck_median_matches": 41.5,
+     "share_selected_under_200_matches": 0.94,
+     "interval_covers_truth_for_selected": 0.0205,
+     "mean_optimism_when_selected_under_200_matches": 0.09999503134410807,
+     "mean_optimism_when_selected_200_plus_matches": 0.06105920823464157,
+     "mean_optimism_when_selected_100_to_199_matches": 0.08067024845919481,
+     "selected_true_performance": 0.5120873691071942
+    },
+    "require 200+ matches": {
+     "mean_optimism": 0.04000639796042442,
+     "optimism_5_50_95": [
+      0.006811820478451648,
+      0.03907971116368192,
+      0.07759692587761147
+     ],
+     "mean_regret": 0.023450309557780095,
+     "selected_is_true_best": 0.1085,
+     "selected_in_true_top8": 0.4885,
+     "selected_deck_median_matches": 365.0,
+     "share_selected_under_200_matches": 0.0,
+     "interval_covers_truth_for_selected": 0.3675,
+     "mean_optimism_when_selected_under_200_matches": null,
+     "mean_optimism_when_selected_200_plus_matches": 0.04000639796042442,
+     "mean_optimism_when_selected_100_to_199_matches": null,
+     "selected_true_performance": 0.5251632357835835
+    },
+    "highest 10th-percentile bound": {
+     "mean_optimism": 0.09662064042315321,
+     "optimism_5_50_95": [
+      0.04247420161669454,
+      0.09551621234564783,
+      0.15229013492353047
+     ],
+     "mean_regret": 0.035637894950551856,
+     "selected_is_true_best": 0.0585,
+     "selected_in_true_top8": 0.2615,
+     "selected_deck_median_matches": 42.0,
+     "share_selected_under_200_matches": 0.9115,
+     "interval_covers_truth_for_selected": 0.028,
+     "mean_optimism_when_selected_under_200_matches": 0.1008627896126122,
+     "mean_optimism_when_selected_200_plus_matches": 0.05292890046618303,
+     "mean_optimism_when_selected_100_to_199_matches": 0.08065166333287968,
+     "selected_true_performance": 0.5129756503908116
+    }
+   },
+   "perf_rank_correlation": 0.44759333593902684,
+   "realism": {
+    "leader_estimate": 0.6097462510647342,
+    "sd_est_perf": 0.039602436026808914,
+    "floor_leader_estimate": 0.4999794138885411,
+    "pooled_rate_decks_under_50_matches": 0.49873333333333336,
+    "pooled_rate_decks_1000_plus_matches": 0.49998400042999963
+   },
+   "leader_estimate_quantiles_5_25_50_75_95": [
+    0.5731242753062606,
+    0.5927910709416133,
+    0.605055530920702,
+    0.6246906545585396,
+    0.6560911119455636
+   ],
+   "share_of_runs_leader_estimate_at_or_below_0.575": 0.06,
+   "leader_matches_quantiles_5_50_95": [
+    9.0,
+    41.5,
+    245.0999999999999
+   ]
+  },
+  {
+   "scenario": "G no real differences at all (every matchup 50%)",
+   "sigma_a": 0.0,
+   "tau": 0.0,
+   "popularity_corr": 0.0,
+   "reps": 2000,
+   "floor": {
+    "current: min over all cells": {
+     "selected_deck_median_matches": 30.0,
+     "share_selected_under_100_matches": 0.8835,
+     "deciding_cell_has_no_matches": 0.9965,
+     "optimism_vs_own_target": -1.3684208104649793e-05,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 2.656208586415687e-16,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": -0.019827414985516705
+      }
+     }
+    },
+    "min over cells with n>=5": {
+     "selected_deck_median_matches": 184.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": -0.028297157416099814,
+     "eligible_decks": 40.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 2.202960036612467e-16,
+       "selected_in_true_top8": 0.003,
+       "rank_correlation": -0.006567008581460604
+      }
+     }
+    },
+    "min over cells with n>=10": {
+     "selected_deck_median_matches": 687.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": -0.054751842125994446,
+     "eligible_decks": 27.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 2.233491169789659e-16,
+       "selected_in_true_top8": 0.031,
+       "rank_correlation": -0.014209897530062195
+      }
+     }
+    },
+    "min over opponents with share>=1%": {
+     "selected_deck_median_matches": 21.0,
+     "share_selected_under_100_matches": 0.9605,
+     "deciding_cell_has_no_matches": 0.0775,
+     "optimism_vs_own_target": 0.0765195951614165,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 2.1865842469992458e-16,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": -0.01987233111210049
+      }
+     }
+    },
+    "min over share>=1% and n>=5": {
+     "selected_deck_median_matches": 236.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": -0.025230995189834824,
+     "eligible_decks": 38.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 2.249311847890567e-16,
+       "selected_in_true_top8": 0.0085,
+       "rank_correlation": -0.002736016345384506
+      }
+     }
+    },
+    "worst-10%-of-field average": {
+     "selected_deck_median_matches": 21.0,
+     "share_selected_under_100_matches": 0.9625,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": 0.037812016299865615,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 2.1851964682184644e-16,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": -0.01873580626579909
+      }
+     }
+    },
+    "lower bound: min 10th percentile, share>=1%": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.918,
+     "deciding_cell_has_no_matches": 0.0845,
+     "optimism_vs_own_target": -0.07882521689677637,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 2.2049029269055609e-16,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": -0.0015858233990808598
+      }
+     }
+    },
+    "reference: performance leader": {
+     "selected_deck_median_matches": 40.0,
+     "share_selected_under_100_matches": 0.818,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 2.2792878695554463e-16,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": 6.039536606411033e-05
+      }
+     }
+    },
+    "reference: random deck": {
+     "selected_deck_median_matches": 245.0,
+     "share_selected_under_100_matches": 0.234,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.0,
+       "selected_in_true_top8": 0.0,
+       "rank_correlation": NaN
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 2.2254420528611265e-16,
+       "selected_in_true_top8": 0.012,
+       "rank_correlation": 0.0018612271678808993
+      }
+     }
+    }
+   },
+   "performance": {
+    "current: highest estimate": {
+     "mean_optimism": 0.10643311109856211,
+     "optimism_5_50_95": [
+      0.06780293948429902,
+      0.10227885271636056,
+      0.15527033098560591
+     ],
+     "mean_regret": 0.0,
+     "selected_is_true_best": 0.0175,
+     "selected_in_true_top8": 0.0,
+     "selected_deck_median_matches": 40.0,
+     "share_selected_under_200_matches": 0.9815,
+     "interval_covers_truth_for_selected": 0.0005,
+     "mean_optimism_when_selected_under_200_matches": 0.10701521682496769,
+     "mean_optimism_when_selected_200_plus_matches": 0.07555004242466556,
+     "mean_optimism_when_selected_100_to_199_matches": 0.09224684181499726,
+     "selected_true_performance": 0.49999999999999994
+    },
+    "require 200+ matches": {
+     "mean_optimism": 0.049863365321692936,
+     "optimism_5_50_95": [
+      0.030940296931799845,
+      0.04839381041817781,
+      0.07386202425987996
+     ],
+     "mean_regret": 0.0,
+     "selected_is_true_best": 0.0,
+     "selected_in_true_top8": 0.0,
+     "selected_deck_median_matches": 300.0,
+     "share_selected_under_200_matches": 0.0,
+     "interval_covers_truth_for_selected": 0.1055,
+     "mean_optimism_when_selected_under_200_matches": null,
+     "mean_optimism_when_selected_200_plus_matches": 0.049863365321692936,
+     "mean_optimism_when_selected_100_to_199_matches": null,
+     "selected_true_performance": 0.49999999999999994
+    },
+    "highest 10th-percentile bound": {
+     "mean_optimism": 0.10637807490321091,
+     "optimism_5_50_95": [
+      0.06776100343322983,
+      0.10227885271636056,
+      0.15527033098560591
+     ],
+     "mean_regret": 0.0,
+     "selected_is_true_best": 0.0175,
+     "selected_in_true_top8": 0.0,
+     "selected_deck_median_matches": 40.0,
+     "share_selected_under_200_matches": 0.9715,
+     "interval_covers_truth_for_selected": 0.0,
+     "mean_optimism_when_selected_under_200_matches": 0.10740893389972388,
+     "mean_optimism_when_selected_200_plus_matches": 0.07123844279400626,
+     "mean_optimism_when_selected_100_to_199_matches": 0.09177545085497309,
+     "selected_true_performance": 0.49999999999999994
+    }
+   },
+   "perf_rank_correlation": NaN,
+   "realism": {
+    "leader_estimate": 0.606433111098562,
+    "sd_est_perf": 0.03519155333592759,
+    "floor_leader_estimate": 0.49998631579189534,
+    "pooled_rate_decks_under_50_matches": 0.5005746031746031,
+    "pooled_rate_decks_1000_plus_matches": 0.5000013437488803
+   },
+   "leader_estimate_quantiles_5_25_50_75_95": [
+    0.5678029394842989,
+    0.5872087986134711,
+    0.6022788527163605,
+    0.6242782551260252,
+    0.6552703309856058
+   ],
+   "share_of_runs_leader_estimate_at_or_below_0.575": 0.104,
+   "leader_matches_quantiles_5_50_95": [
+    9.0,
+    40.0,
+    159.0
+   ]
+  },
+  {
+   "scenario": "H matched to the real sample-size gradient (thin decks weaker), calibrated cells",
+   "sigma_a": 0.178,
+   "tau": 0.36,
+   "popularity_corr": 0.786,
+   "reps": 2000,
+   "floor": {
+    "current: min over all cells": {
+     "selected_deck_median_matches": 22.0,
+     "share_selected_under_100_matches": 0.911,
+     "deciding_cell_has_no_matches": 0.773,
+     "optimism_vs_own_target": 0.2704775670437052,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.13952827832743692,
+       "selected_in_true_top8": 0.028,
+       "rank_correlation": 0.009713239016585497
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.1646555899702181,
+       "selected_in_true_top8": 0.0335,
+       "rank_correlation": 0.09651852373491711
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.15152257842742567,
+       "selected_in_true_top8": 0.0325,
+       "rank_correlation": 0.09157364456604679
+      }
+     }
+    },
+    "min over cells with n>=5": {
+     "selected_deck_median_matches": 319.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.14796295099460038,
+     "eligible_decks": 40.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.0678420248909266,
+       "selected_in_true_top8": 0.3545,
+       "rank_correlation": 0.29913982810339096
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07488752805188525,
+       "selected_in_true_top8": 0.437,
+       "rank_correlation": 0.40573154276309015
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.06166344560790691,
+       "selected_in_true_top8": 0.4625,
+       "rank_correlation": 0.44113769638328654
+      }
+     }
+    },
+    "min over cells with n>=10": {
+     "selected_deck_median_matches": 1000.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.11393482708407159,
+     "eligible_decks": 27.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.04579250599507628,
+       "selected_in_true_top8": 0.5565,
+       "rank_correlation": 0.3954411144644143
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.047299327637936615,
+       "selected_in_true_top8": 0.6605,
+       "rank_correlation": 0.5161958629694778
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.035292754661560344,
+       "selected_in_true_top8": 0.72,
+       "rank_correlation": 0.567219682838386
+      }
+     }
+    },
+    "min over opponents with share>=1%": {
+     "selected_deck_median_matches": 21.0,
+     "share_selected_under_100_matches": 0.8795,
+     "deciding_cell_has_no_matches": 0.0325,
+     "optimism_vs_own_target": 0.25652843930463914,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.136768618057776,
+       "selected_in_true_top8": 0.0425,
+       "rank_correlation": 0.043549048977144095
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.15967871601248387,
+       "selected_in_true_top8": 0.0515,
+       "rank_correlation": 0.14399224405522312
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.14755716361346827,
+       "selected_in_true_top8": 0.05,
+       "rank_correlation": 0.14062977496844628
+      }
+     }
+    },
+    "min over share>=1% and n>=5": {
+     "selected_deck_median_matches": 849.0,
+     "share_selected_under_100_matches": 0.0,
+     "deciding_cell_has_no_matches": 0.0,
+     "optimism_vs_own_target": 0.08217963268966341,
+     "eligible_decks": 38.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.05840374296955807,
+       "selected_in_true_top8": 0.4365,
+       "rank_correlation": 0.3292185617769032
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.057266768393304975,
+       "selected_in_true_top8": 0.572,
+       "rank_correlation": 0.4705948106065707
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.04581537128280548,
+       "selected_in_true_top8": 0.613,
+       "rank_correlation": 0.5040915337401708
+      }
+     }
+    },
+    "worst-10%-of-field average": {
+     "selected_deck_median_matches": 21.0,
+     "share_selected_under_100_matches": 0.868,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": 0.22033081703957094,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.13573255277744478,
+       "selected_in_true_top8": 0.0455,
+       "rank_correlation": 0.11439378274467633
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.1585722794286953,
+       "selected_in_true_top8": 0.055,
+       "rank_correlation": 0.20264318637217985
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.14618893300749078,
+       "selected_in_true_top8": 0.053,
+       "rank_correlation": 0.22296372484275273
+      }
+     }
+    },
+    "lower bound: min 10th percentile, share>=1%": {
+     "selected_deck_median_matches": 71.0,
+     "share_selected_under_100_matches": 0.526,
+     "deciding_cell_has_no_matches": 0.0345,
+     "optimism_vs_own_target": 0.05807749192355857,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.09415058139897103,
+       "selected_in_true_top8": 0.31,
+       "rank_correlation": 0.2847523628951824
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.10487373076156688,
+       "selected_in_true_top8": 0.3715,
+       "rank_correlation": 0.34846790543797135
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.09410266414579763,
+       "selected_in_true_top8": 0.3855,
+       "rank_correlation": 0.3783177672899419
+      }
+     }
+    },
+    "reference: performance leader": {
+     "selected_deck_median_matches": 734.0,
+     "share_selected_under_100_matches": 0.2775,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.06610337414733221,
+       "selected_in_true_top8": 0.461,
+       "rank_correlation": 0.48998230408442445
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.07777557416738282,
+       "selected_in_true_top8": 0.471,
+       "rank_correlation": 0.4931402481923002
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.062024569734473005,
+       "selected_in_true_top8": 0.5425,
+       "rank_correlation": 0.5763535763142466
+      }
+     }
+    },
+    "reference: random deck": {
+     "selected_deck_median_matches": 236.0,
+     "share_selected_under_100_matches": 0.2245,
+     "deciding_cell_has_no_matches": null,
+     "optimism_vs_own_target": null,
+     "eligible_decks": 85.0,
+     "targets": {
+      "true min, all opponents": {
+       "mean_regret": 0.10873009901562988,
+       "selected_in_true_top8": 0.098,
+       "rank_correlation": 0.0010131229235880409
+      },
+      "true min, share>=1%": {
+       "mean_regret": 0.13607502143640365,
+       "selected_in_true_top8": 0.093,
+       "rank_correlation": 0.002960171975767052
+      },
+      "true worst-10%-of-field average": {
+       "mean_regret": 0.12118088914283218,
+       "selected_in_true_top8": 0.1035,
+       "rank_correlation": 0.0011223079929646277
+      }
+     }
+    }
+   },
+   "performance": {
+    "current: highest estimate": {
+     "mean_optimism": 0.05529234757408196,
+     "optimism_5_50_95": [
+      -0.014683207287588328,
+      0.022350172897498466,
+      0.19447891714689605
+     ],
+     "mean_regret": 0.04780124606324057,
+     "selected_is_true_best": 0.3665,
+     "selected_in_true_top8": 0.6015,
+     "selected_deck_median_matches": 734.0,
+     "share_selected_under_200_matches": 0.3845,
+     "interval_covers_truth_for_selected": 0.5125,
+     "mean_optimism_when_selected_under_200_matches": 0.1310128396775847,
+     "mean_optimism_when_selected_200_plus_matches": 0.007990106771812567,
+     "mean_optimism_when_selected_100_to_199_matches": 0.07818001878496,
+     "selected_true_performance": 0.5269395493883546
+    },
+    "require 200+ matches": {
+     "mean_optimism": 0.007860869851492237,
+     "optimism_5_50_95": [
+      -0.017891067065998967,
+      0.0029296730734207355,
+      0.05126817731484559
+     ],
+     "mean_regret": 0.009679195125188141,
+     "selected_is_true_best": 0.5405,
+     "selected_in_true_top8": 0.9235,
+     "selected_deck_median_matches": 2012.0,
+     "share_selected_under_200_matches": 0.0,
+     "interval_covers_truth_for_selected": 0.8155,
+     "mean_optimism_when_selected_under_200_matches": null,
+     "mean_optimism_when_selected_200_plus_matches": 0.007860869851492237,
+     "mean_optimism_when_selected_100_to_199_matches": null,
+     "selected_true_performance": 0.5650616003264071
+    },
+    "highest 10th-percentile bound": {
+     "mean_optimism": 0.03858964883347183,
+     "optimism_5_50_95": [
+      -0.016399479747830664,
+      0.007903523470285834,
+      0.18484980343415447
+     ],
+     "mean_regret": 0.03216984757754281,
+     "selected_is_true_best": 0.4595,
+     "selected_in_true_top8": 0.734,
+     "selected_deck_median_matches": 1294.0,
+     "share_selected_under_200_matches": 0.257,
+     "interval_covers_truth_for_selected": 0.6345,
+     "mean_optimism_when_selected_under_200_matches": 0.13559685674525335,
+     "mean_optimism_when_selected_200_plus_matches": 0.0050353386944034,
+     "mean_optimism_when_selected_100_to_199_matches": 0.07905127691920481,
+     "selected_true_performance": 0.5425709478740525
+    }
+   },
+   "perf_rank_correlation": 0.6650697381278092,
+   "realism": {
+    "leader_estimate": 0.5822318969624366,
+    "sd_est_perf": 0.04944235254849684,
+    "floor_leader_estimate": 0.4956275241367772,
+    "pooled_rate_decks_under_50_matches": 0.41231746031746036,
+    "pooled_rate_decks_1000_plus_matches": 0.518337513885405
+   },
+   "leader_estimate_quantiles_5_25_50_75_95": [
+    0.5566807896430022,
+    0.5682653991335505,
+    0.5791786955342242,
+    0.59390863603448,
+    0.6181044310574455
+   ],
+   "share_of_runs_leader_estimate_at_or_below_0.575": 0.4105,
+   "leader_matches_quantiles_5_50_95": [
+    16.0,
+    734.0,
+    4000.0
+   ]
+  }
+ ]
+}

@@ -12,7 +12,7 @@ dependencies = [
     "numpy>=1.26",
     "scipy>=1.11",
     "statsmodels>=0.14",
-    "pulp>=2.8",
+    "pulp>=2.8,<4",  # PuLP 4 removed the LpVariable(name=...) and PULP_CBC_CMD APIs used in advisory/sideboard.py
     "vl-convert-python>=1.9,<2",
     "ijson>=3.2",
     "scikit-learn>=1.3",

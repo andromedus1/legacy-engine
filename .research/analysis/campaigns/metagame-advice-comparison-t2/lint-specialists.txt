@@ -1,0 +1,11 @@
+  [warn] L154 version-number: No pair layer (P8): documented as practice [msa-practice-seemeta-tft]{113}, measured as a baseline within about 0.4 to 1
+1 file(s) · 241 resolved/non-broken citation(s) · 0 broken · 0 thin · 35 pattern flag(s)
+    7110 .research/analysis/campaigns/metagame-advice-comparison-t2/specialists/unit-strength.md
+1 file(s) · 223 resolved/non-broken citation(s) · 0 broken · 0 thin · 15 pattern flag(s)
+    6379 .research/analysis/campaigns/metagame-advice-comparison-t2/specialists/pair-structure.md
+  [warn] L170 comparative-superlative: - Hero pick rates follow win rates weakly: correlations 0.26 to 0.38 with the highest (0.43) in the lowest bracket, fall
+  [warn] L186 version-number: | Corrected vs uncorrected effect of team diversity (Dota 2) | within 0.2 to 0.6 points for three of six metrics, 0.9 to
+1 file(s) · 187 resolved/non-broken citation(s) · 0 broken · 0 thin · 11 pattern flag(s)
+    5544 .research/analysis/campaigns/metagame-advice-comparison-t2/specialists/pilot-and-selection.md
+1 file(s) · 179 resolved/non-broken citation(s) · 0 broken · 0 thin · 21 pattern flag(s)
+    7258 .research/analysis/campaigns/metagame-advice-comparison-t2/specialists/cell-priors-and-intervals.md

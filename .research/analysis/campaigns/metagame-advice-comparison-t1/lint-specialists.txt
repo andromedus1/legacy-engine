@@ -1,0 +1,238 @@
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/choice-under-estimate-error.md
+  [info] L61 [msa-choice-sadler-minimax-regret]{308} → reduced-substrate-attestation
+  [info] L67 [msa-gapchoice-sandorf-satisficing]{815} → reduced-substrate-attestation
+  [info] L75 [msa-choice-rand-rdm]{315} → reduced-substrate-attestation
+  [info] L100 [msa-choice-sadler-minimax-regret]{308} → reduced-substrate-attestation
+  [info] L103 [msa-choice-rand-rdm]{315} → reduced-substrate-attestation
+  [info] L111 [mac1-choice-demiguel-naive]{1217} → reduced-substrate-attestation
+  [info] L122 [mac1-choice-demiguel-naive]{1217} → reduced-substrate-attestation
+  [warn] L19 decimal-with-attribution: **Size as a function of the number of options, noise and separation.** With identical true values and independent unbias
+  [warn] L19 version-number: **Size as a function of the number of options, noise and separation.** With identical true values and independent unbias
+  [warn] L19 comparative-superlative: **Size as a function of the number of options, noise and separation.** With identical true values and independent unbias
+  [warn] L21 comparative-superlative: **Remedy 1: Bayesian shrinkage and its prior requirements.** Put a prior on the true values, update, and rank by posteri
+  [warn] L23 decimal-with-attribution: **Prior misspecification.** Andrews, Kitagawa and McCloskey state that common empirical-Bayes corrections (a normal prio
+  [warn] L25 comparative-superlative: **Remedy 2: conditional and hybrid inference for the selected option.** Andrews, Kitagawa and McCloskey build median-unb
+  [warn] L29 decimal-with-attribution: **Failure and correction paths.** The shrinkage prior can be wrong (above). Conditional intervals can be uselessly wide 
+  [warn] L29 comparative-superlative: **Failure and correction paths.** The shrinkage prior can be wrong (above). Conditional intervals can be uselessly wide 
+  [warn] L31 comparative-superlative: **Applied to tournament, game, sport or betting data?** Brown's field test on 2005 baseball batting averages predicts ev
+  [warn] L37 decimal-with-attribution: **What the sources say about linear utility.** (a) The Bayes treatment of a choice with welfare "linear in the target po
+  [warn] L47 comparative-superlative: **Native description.** From posterior draws, the probability that an option has the highest value; in A/B practice the 
+  [warn] L49 comparative-superlative: **Known pathologies.** (a) Magnitude blindness: two comparisons can both show 95% chance to beat while the wider one car
+  [warn] L51 comparative-superlative: **Remedies.** Expected loss (the shortfall averaged over draws where the chosen option is worse) is added to report magn
+  [warn] L53 comparative-superlative: **Operating burden and correction.** Posterior draws for every option (and, in simulation-optimisation, nested sampling)
+  [warn] L59 decimal-with-attribution: **CVaR.** For a loss that depends on the decision and an uncertain vector, beta-VaR is the loss level exceeded with prob
+  [warn] L69 decimal-with-attribution: **Abstention (reject option, selective prediction).** The formal object is the risk–coverage trade-off: answer on a subs
+  [warn] L81 version-number: **A. Many candidate options, small samples.** With n options of equal true value and unit-noise estimates, picking the t
+  [warn] L81 comparative-superlative: **A. Many candidate options, small samples.** With n options of equal true value and unit-noise estimates, picking the t
+  [warn] L83 comparative-superlative: **B. One option with a thin but favourable record.** A high estimate on a small sample has a large variance ratio, so un
+  [warn] L93 decimal-with-attribution: | Top-estimate optimism exists | Proof, no normality needed [mac1-choice-smith-winkler]{1200} | Platform papers describe
+  [warn] L119 decimal-with-attribution: - **Does a Bayesian need a selection correction?** Position A: no, the posterior conditions on the data, so Bayesian est
+  [warn] L149 comparative-superlative: **What retaining a rule that reports the best expected performance and the best worst pairing from point estimates would
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/choice-under-estimate-error.refs.md
+  [warn] L5 decimal-with-attribution: 1202. **mac1-choice-akm-winners** — Andrews, Kitagawa, McCloskey, Inference on Winners (working-paper draft 22 Dec 2021)
+  [warn] L6 decimal-with-attribution: 1203. **mac1-choice-cms-plugin** — Christensen, Moon, Schorfheide, Optimal Decision Rules when Payoffs are Partially Ide
+  [warn] L7 decimal-with-attribution: 1204. **mac1-choice-kamalbasha-bayes-ab** — Kamalbasha & Eugster, Bayesian A/B Testing for Business Decisions (arXiv 200
+  [warn] L8 decimal-with-attribution: 1205. **mac1-choice-hayden-dirichlet-ab** — Hayden & Armitage, Straightforward Bayesian A/B testing with Dirichlet poste
+  [warn] L10 decimal-with-attribution: 1207. **mac1-choice-mbuagbaw-sucra** — Mbuagbaw et al., Approaches to interpreting and choosing the best treatments in n
+  [warn] L10 comparative-superlative: 1207. **mac1-choice-mbuagbaw-sucra** — Mbuagbaw et al., Approaches to interpreting and choosing the best treatments in n
+  [warn] L11 decimal-with-attribution: 1208. **mac1-choice-eckman-pgs** — Eckman & Henderson, Guarantees on the Probability of Good Selection (WSC 2018 tutoria
+  [warn] L12 decimal-with-attribution: 1209. **mac1-choice-kim-mpb** — Kim, Kim, Song, Selection of the Most Probable Best (arXiv 2207.07533v2), fetched 2026-1
+  [warn] L12 comparative-superlative: 1209. **mac1-choice-kim-mpb** — Kim, Kim, Song, Selection of the Most Probable Best (arXiv 2207.07533v2), fetched 2026-1
+  [warn] L14 decimal-with-attribution: 1211. **mac1-choice-elyaniv-wiener** — El-Yaniv & Wiener, On the Foundations of Noise-free Selective Classification (JML
+  [warn] L15 decimal-with-attribution: 1212. **mac1-choice-hall-enpvsi** — Hall et al., Expected Net Present Value of Sample Information: From burden to invest
+  [warn] L16 decimal-with-attribution: 1213. **mac1-choice-mudd-hybrid-shrinkage** — Mudd et al., Breaking the Winner's Curse with Bayesian Hybrid Shrinkage (a
+  [warn] L18 decimal-with-attribution: 1215. **mac1-choice-feldman-reuse** — Feldman, Frostig, Hardt, The advantages of multiple classes for reducing overfitti
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/decision-level-validation.md
+  [warn] L15 version-number: ### 1. Decision-value scoring by betting return (V5, sports-betting form)
+  [warn] L23 comparative-superlative: *Failure and correction.* The authors name the single season as the most obvious critique and call their 80%-non-empty-b
+  [warn] L27 version-number: ### 2. Off-policy evaluation from logged choices (V5, bandit form)
+  [warn] L37 version-number: ### 3. Bounds on policy value under unobserved confounding (V11)
+  [warn] L39 comparative-superlative: *Native description.* When past choices were not random and the unobserved drivers of choice cannot be ruled out, policy
+  [warn] L51 comparative-superlative: *Burden and failure.* The authors state these guarantees need more data; concentration-inequality bounds are conservativ
+  [warn] L53 version-number: ### 5. Forward validation of orderings (V10)
+  [warn] L61 version-number: ### 6. Risk-coverage evaluation when advice may be withheld (V12)
+  [warn] L71 version-number: ### 8. Within-sample resampling (V9, baseline)
+  [warn] L79 version-number: **Six past decision dates with later results.** TRPS scores each date's pre-event ordering against that event's finish c
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/decision-level-validation.refs.md
+  [warn] L1 decimal-with-attribution: 1401. **mac1-dval-walsh-betting** — Walsh & Joshi, Machine learning for sports betting: should model selection be based 
+  [warn] L2 decimal-with-attribution: 1402. **mac1-dval-dudik-dr** — Dudik, Langford, Li, Doubly Robust Policy Evaluation and Learning (ICML 2011; arXiv 1103.
+  [warn] L3 decimal-with-attribution: 1403. **mac1-dval-kz18-robust** — Kallus & Zhou, Confounding-Robust Policy Improvement (arXiv 1805.08593 v3), fetched 20
+  [warn] L4 decimal-with-attribution: 1404. **mac1-dval-trps** — Ekstrom, Van Eetvelde, Ley, Brefeld, Evaluating one-shot tournament predictions (arXiv 1912.0
+  [warn] L5 decimal-with-attribution: 1405. **mac1-dval-battleroyale-rank** — Dehpanah et al., The Evaluation of Rating Systems in Team-based Battle Royale Ga
+  [warn] L6 decimal-with-attribution: 1406. **mac1-dval-augrc-full** — Traub et al., Overcoming Common Flaws in the Evaluation of Selective Classification Sys
+  [warn] L7 decimal-with-attribution: 1407. **mac1-dval-choe-sequential** — Choe & Ramdas, Comparing Sequential Forecasters (Operations Research; arXiv 2110.0
+  [warn] L8 decimal-with-attribution: 1408. **mac1-dval-huwu-cdl** — Hu & Wu, Calibration Error for Decision Making (arXiv 2404.13503 v5), fetched 2026-12-20.
+  [warn] L10 decimal-with-attribution: 1410. **mac1-dval-pokemon-nash** — Ramos & Soria, From Rules to Nash Equilibria (arXiv 2607.08692), fetched 2026-12-20. 
+  [warn] L11 decimal-with-attribution: 1411. **mac1-dval-vigna-weighted-tau** — Vigna, A Weighted Correlation Index for Rankings with Ties (arXiv 1404.3325 v3)
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/encounter-and-dynamics.md
+  [info] L29 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L51 [msa-practice-magicgg-big-data]{109} → reduced-substrate-attestation
+  [info] L73 [msa-estimation-hier-variant-nowcast]{203} → reduced-substrate-attestation
+  [info] L87 [msa-estimation-nonprob-elliott-valliant]{215} → reduced-substrate-attestation
+  [info] L99 [msa-practice-smogon-weighted-stats]{103} → reduced-substrate-attestation
+  [info] L109 [msa-practice-vs-drr-faq]{101} → reduced-substrate-attestation
+  [info] L109 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L109 [msa-practice-smogon-weighted-stats]{103} → reduced-substrate-attestation
+  [info] L113 [mac1-field-marketshare-naive-snippet]{1119} → reduced-substrate-attestation
+  [info] L129 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L146 [mac1-field-marketshare-naive-snippet]{1119} → reduced-substrate-attestation
+  [info] L152 [mac1-field-marketshare-naive-snippet]{1119} → reduced-substrate-attestation
+  [info] L182 [msa-practice-vs-drr-faq]{101} → reduced-substrate-attestation
+  [info] L198 [mac1-field-marketshare-naive-snippet]{1119} → reduced-substrate-attestation
+  [info] L211 [mac1-field-marketshare-naive-snippet]{1119} → reduced-substrate-attestation
+  [warn] L37 version-number: **Computed illustration from the published tables.** Summing the positive share changes between Day 1 and Day 2 in the f
+  [warn] L63 decimal-with-attribution: **Native description.** Each period's share vector is treated as the stationary distribution of a Markov chain; a matrix
+  [warn] L75 comparative-superlative: **Evidence on forecast skill.** The variant-share evaluation reconstructs the data "actually available on particular 'an
+  [warn] L109 comparative-superlative: **Native description.** Count appearances in the most recent window and report shares. In practice: a weekly snapshot re
+  [warn] L137 decimal-with-attribution: | Swiss pairing mechanics and player-level simulation | Pairing rule [mac1-field-sauer-swiss-pairing]{1105} | Rule text 
+  [warn] L141 decimal-with-attribution: | Switching-transition | Method paper [mac1-field-chiba-brand-transitions]{1121} | — | Narrative validation on sales dat
+  [warn] L143 decimal-with-attribution: | Compositional time series (Dirichlet ARMA) | Method paper [mac1-field-bdarma-compositional]{1101} | Code released | Si
+  [warn] L222 comparative-superlative: 3. Which window length or decay gives the lowest held-out log loss for next-event shares, and does the chosen value diff
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/encounter-and-dynamics.refs.md
+  [warn] L5 decimal-with-attribution: 1100. **mac1-field-abousamra-variant-forecast** — Abousamra, Figgins, Bedford, Fitness models provide accurate short-ter
+  [warn] L6 decimal-with-attribution: 1101. **mac1-field-bdarma-compositional** — Katz, Brusch, Weiss, A Bayesian Dirichlet Auto-Regressive Moving Average Mod
+  [warn] L7 decimal-with-attribution: 1102. **mac1-field-zuparic-hearthstone-choice** — Zuparic, Khuu, Zach, Information theory and player archetype choice in
+  [warn] L8 decimal-with-attribution: 1103. **mac1-field-ramos-pokemon-replicator** — Ramos and Soria, From Rules to Nash Equilibria: A Lean 4 Case Study in G
+  [warn] L9 decimal-with-attribution: 1104. **mac1-field-cseh-swiss-gambit** — Cseh, Führlich, Lenzner, The Swiss Gambit (arXiv:2302.10595v1), fetched 2026-12
+  [warn] L10 decimal-with-attribution: 1105. **mac1-field-sauer-swiss-pairing** — Sauer, Cseh, Lenzner, Improving Ranking Quality and Fairness in Swiss-System 
+  [warn] L18 decimal-with-attribution: 1113. **mac1-field-wang-xbox-mrp** — Wang, Rothschild, Goel, Gelman, Forecasting elections with non-representative polls
+  [warn] L19 decimal-with-attribution: 1114. **mac1-field-arletti-online-polls** — Arletti, Tanturri, Paccagnella, Making Online Polls More Accurate: Statistic
+  [warn] L21 decimal-with-attribution: 1116. **mac1-field-zhang-patch-disruptions** — Zhang and Keegan, Characterizing disruptions in online gaming behavior fo
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/objective-and-strategic-response.md
+  [info] L19 [msa-choice-seel-strack]{316} → reduced-substrate-attestation
+  [info] L22 [msa-choice-cornell-nash-blog]{301} → reduced-substrate-attestation
+  [info] L65 [msa-choice-chong-cognitive-hierarchy]{314} → reduced-substrate-attestation
+  [info] L71 [mac1-strat-palacios-minimax]{1314} → reduced-substrate-attestation
+  [info] L71 [mac1-strat-wooders-experience]{1316} → reduced-substrate-attestation
+  [info] L71 [mac1-strat-levitt-list-reiley]{1315} → reduced-substrate-attestation
+  [info] L94 [msa-choice-cornell-nash-blog]{301} → reduced-substrate-attestation
+  [info] L98 [mac1-strat-palacios-minimax]{1314} → reduced-substrate-attestation
+  [info] L98 [mac1-strat-wooders-experience]{1316} → reduced-substrate-attestation
+  [info] L98 [mac1-strat-levitt-list-reiley]{1315} → reduced-substrate-attestation
+  [info] L115 [mac1-strat-palacios-minimax]{1314} → reduced-substrate-attestation
+  [info] L115 [mac1-strat-wooders-experience]{1316} → reduced-substrate-attestation
+  [info] L115 [mac1-strat-levitt-list-reiley]{1315} → reduced-substrate-attestation
+  [info] L121 [mac1-strat-palacios-minimax]{1314} → reduced-substrate-attestation
+  [info] L121 [mac1-strat-wooders-experience]{1316} → reduced-substrate-attestation
+  [info] L121 [mac1-strat-levitt-list-reiley]{1315} → reduced-substrate-attestation
+  [info] L150 [msa-choice-cornell-nash-blog]{301} → reduced-substrate-attestation
+  [warn] L19 decimal-with-attribution: - *Contest theory.* In a winner-take-all contest of n players who each choose when to stop a privately observed random w
+  [warn] L34 comparative-superlative: **Native description.** Treat the archetype win-rate crosstable as the payoff matrix of a symmetric game; the mixed equi
+  [warn] L36 comparative-superlative: **Documented applications to card games.** (a) Hearthstone ladder: a 15 by 15 crosstable plus an "Other" column for abou
+  [warn] L41 version-number: - *Theory.* If every cell of the estimated payoff table is within ε of the true one, an equilibrium of the estimate is a
+  [warn] L42 decimal-with-attribution: - *What the guarantee looks like at game-sized samples.* In the same paper's AlphaGo-variant examples, 63 games per pair
+  [warn] L44 comparative-superlative: - *On a card-game table.* The Pokemon paper resampled each cell from its Wilson interval 10,000 times: the exact support
+  [warn] L45 decimal-with-attribution: - *Catch-all bucket.* HSReplay's first run left out the "Other" column and the top recommendation became Egg Warrior, wh
+  [warn] L45 comparative-superlative: - *Catch-all bucket.* HSReplay's first run left out the "Other" column and the top recommendation became Egg Warrior, wh
+  [warn] L47 comparative-superlative: **Interpretation for one competitor.** The equilibrium is a statement about a population or a randomising player; for a 
+  [warn] L57 comparative-superlative: **Behaviour under sparse or noisy payoffs.** The original method assumes noise-free payoffs; the follow-up derives sampl
+  [warn] L59 comparative-superlative: **Applications.** AI-agent evaluation; the Pokemon paper applies single-step replicator dynamics to its table and finds 
+  [warn] L72 comparative-superlative: - *Card-game fields.* The Pokemon paper's own reading is that the most-played deck has negative replicator pressure, but
+  [warn] L73 comparative-superlative: - *Response speed.* The only measured response rule found is the Hearthstone one above [msa-gapobs-zuparic-hearthstone]{
+  [warn] L79 comparative-superlative: **A. Large open event with a cut.** Objective approach: simulate the rounds and cut; the second-day field must be modell
+  [warn] L81 version-number: **B. Small local event.** Rounds are few and no published cut structure carries over; the finish simulation needs the lo
+  [warn] L85 comparative-superlative: **D. A noisy matchup table with a catch-all bucket.** Removing the catch-all changed HSReplay's top recommendation [mac1
+  [warn] L114 decimal-with-attribution: - *"Equilibrium is stable enough to advise."* Supporting: a three-deck core appears in 96.5% to 98.3% of resampled equil
+  [warn] L115 comparative-superlative: - *"Fields move toward equilibrium."* Supporting: penalty-kick consistency [mac1-strat-palacios-minimax]{1314}. Against:
+  [warn] L123 decimal-with-attribution: - **Is the symmetric equilibrium robust?** The Pokemon paper says the symmetric equilibrium is "the noise-robust object"
+  [warn] L137 decimal-with-attribution: | Inclusion rate, support | Pokemon equilibrium paper [mac1-strat-pokemon-nash-lean]{1310} | fraction of resampled equil
+  [warn] L147 comparative-superlative: *Non-recommending. This section concerns the decision rule (expected performance against the estimated field and the bes
+  [warn] L152 decimal-with-attribution: - *Expected performance plus worst pairing (the retained alternative).* The sources read do not evaluate a worst-pairing
+  [warn] L156 comparative-superlative: **What would have to hold for adopting a strategic-response method:** the field must move in a way the method predicts b
+  [warn] L158 comparative-superlative: **What retaining a rule based on expected performance against the estimated field and the worst pairing would need:** th
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/objective-and-strategic-response.refs.md
+  [warn] L3 decimal-with-attribution: 1300. **mac1-strat-tuyls-bounds** — Tuyls et al., Bounds and dynamics for empirical game theoretic analysis (Autonomous 
+  [warn] L5 decimal-with-attribution: 1302. **mac1-strat-alpharank** — Omidshafiei et al., alpha-Rank: Multi-Agent Evaluation by Evolution (arXiv:1903.01373),
+  [warn] L6 decimal-with-attribution: 1303. **mac1-strat-rowland-incomplete** — Rowland et al., Multiagent Evaluation under Incomplete Information (NeurIPS 20
+  [warn] L7 decimal-with-attribution: 1304. **mac1-strat-seel-strack-wp** — Seel and Strack, Gambling in Contests (SFB/TR 15 discussion paper 375, 2012), fetc
+  [warn] L11 decimal-with-attribution: 1308. **mac1-strat-icm-validation** — Kim, Empirical Validation of the Independent Chip Model (arXiv:2506.00180), fetche
+  [warn] L12 decimal-with-attribution: 1309. **mac1-strat-icm-gamblers-ruin** — Diaconis and Ethier, Gambler's Ruin and the ICM (arXiv:2011.07610), fetched 202
+  [warn] L13 decimal-with-attribution: 1310. **mac1-strat-pokemon-nash-lean** — Ramos and Soria, From Rules to Nash Equilibria (arXiv:2607.08692), fetched 2026
+  [warn] L17 decimal-with-attribution: 1314. **mac1-strat-palacios-minimax** — Palacios-Huerta, Professionals Play Minimax (REStud 70(2), 2003; abstract record
+  [warn] L19 decimal-with-attribution: 1316. **mac1-strat-wooders-experience** — Wooders, Does Experience Teach? (Econometrica 78(3), 2010; abstract record), f
+  [warn] L20 decimal-with-attribution: 1317. **mac1-strat-balduzzi-nontransitive** — Balduzzi et al., Open-ended Learning in Symmetric Zero-sum Games (arXiv:19
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/observation-process.md
+  [info] L22 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L22 [msa-practice-vs-drr-faq]{101} → reduced-substrate-attestation
+  [info] L22 [msa-practice-magicgg-big-data]{109} → reduced-substrate-attestation
+  [info] L32 [mac1-obs-cochrane-missing-results]{1016} → reduced-substrate-attestation
+  [info] L36 [mac1-obs-kvarven-rrr]{1018} → reduced-substrate-attestation
+  [info] L38 [mac1-obs-cochrane-missing-results]{1016} → reduced-substrate-attestation
+  [info] L42 [mac1-obs-kvarven-rrr]{1018} → reduced-substrate-attestation
+  [info] L90 [msa-gap2-pbl-scenario-pitfalls]{904} → reduced-substrate-attestation
+  [info] L102 [msa-practice-magicgg-big-data]{109} → reduced-substrate-attestation
+  [info] L103 [mac1-obs-cochrane-missing-results]{1016} → reduced-substrate-attestation
+  [info] L111 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L112 [mac1-obs-kvarven-rrr]{1018} → reduced-substrate-attestation
+  [info] L131 [mac1-obs-kvarven-rrr]{1018} → reduced-substrate-attestation
+  [info] L146 [mac1-obs-kvarven-rrr]{1018} → reduced-substrate-attestation
+  [info] L147 [mac1-obs-kvarven-rrr]{1018} → reduced-substrate-attestation
+  [info] L152 [mac1-obs-kvarven-rrr]{1018} → reduced-substrate-attestation
+  [info] L159 [mac1-obs-cochrane-missing-results]{1016} → reduced-substrate-attestation
+  [info] L167 [mac1-obs-cochrane-missing-results]{1016} → reduced-substrate-attestation
+  [warn] L24 comparative-superlative: Failure and correction. Failure is stated rather than modelled: sources are excluded, unmatched decks dropped, thin cell
+  [warn] L50 version-number: Worked widths. Employment in a national youth panel: 6,812 sampled, 5,556 responded, 78.0% of responders employed; bound
+  [warn] L52 version-number: An illustration `extends` the formula to a generic top-finisher-only case: if a fraction f = 0.25 of entrants has a publ
+  [warn] L56 comparative-superlative: How decisions are made with bounds. Reported uses: (a) a check on point estimates, since an estimate outside the bound h
+  [warn] L80 comparative-superlative: Behaviour when delays change. In the 2011 outbreak, a time-homogeneous truncation-adjusted model "only provided small im
+  [warn] L88 comparative-superlative: Built from data as a confidence region. A set of possible realisations is the confidence region of a hypothesis test on 
+  [warn] L102 comparative-superlative: 5. **Field shifts before the event.** A nowcast estimates the present composition from incomplete records, not the later
+  [warn] L155 comparative-superlative: - Set-based robustness [mac1-obs-bgk-datadriven-sets]{1009} (optimise against the worst case in a data-based set) and mi
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/observation-process.refs.md
+  [warn] L10 decimal-with-attribution: 1001. **mac1-obs-almalik-copas** — Almalik, Zhan, van den Heuvel, Copas' method is sensitive to different mechanisms of 
+  [warn] L11 decimal-with-attribution: 1002. **mac1-obs-horowitz-manski-bounds** — Horowitz & Manski, Censoring of Outcomes and Regressors due to Survey Nonres
+  [warn] L13 decimal-with-attribution: 1004. **mac1-obs-wolffram-nowcast-hub** — Wolffram et al., Collaborative nowcasting of COVID-19 hospitalization incidenc
+  [warn] L17 decimal-with-attribution: 1008. **mac1-obs-bryant-efron-petrosian** — Bryant, Osborne, Shahmoradi, How unbiased statistical methods lead to biased
+  [warn] L18 decimal-with-attribution: 1009. **mac1-obs-bgk-datadriven-sets** — Bertsimas, Gupta, Kallus, Data-Driven Robust Optimization (arXiv:1401.0212v2), 
+  [warn] L20 decimal-with-attribution: 1011. **mac1-obs-sangari-cyber-delay** — Sangari & Dallal, Correcting for Reporting Delays in Cyber Incidents (arXiv:220
+  [warn] L21 decimal-with-attribution: 1012. **mac1-obs-ramos-pokemon-provenance** — Ramos & Soria, From Rules to Nash Equilibria (arXiv:2607.08692), full-text
+  [warn] L22 decimal-with-attribution: 1013. **mac1-obs-manski-molinari-covid** — Manski & Molinari, Estimating the COVID-19 Infection Rate: Anatomy of an Infe
+  [warn] L24 decimal-with-attribution: 1015. **mac1-obs-efron-petrosian** — Efron & Petrosian, Nonparametric Methods for Doubly Truncated Data (arXiv:astro-ph/
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/validation-hygiene.md
+  [info] L13 [msa-temporal-nosek-prereg]{414} → reduced-substrate-attestation
+  [info] L13 [msa-gapchoice-lipsitch-negctrl]{814} → reduced-substrate-attestation
+  [info] L61 [mac1-hyg-arnold-calibration]{1512} → reduced-substrate-attestation
+  [info] L77 [msa-gapchoice-lipsitch-negctrl]{814} → reduced-substrate-attestation
+  [info] L85 [msa-temporal-nosek-prereg]{414} → reduced-substrate-attestation
+  [info] L101 [msa-gapchoice-lipsitch-negctrl]{814} → reduced-substrate-attestation
+  [info] L117 [mac1-hyg-arnold-calibration]{1512} → reduced-substrate-attestation
+  [info] L120 [msa-gapchoice-lipsitch-negctrl]{814} → reduced-substrate-attestation
+  [info] L123 [msa-temporal-nosek-prereg]{414} → reduced-substrate-attestation
+  [info] L143 [msa-temporal-nosek-prereg]{414} → reduced-substrate-attestation
+  [info] L162 [msa-gapchoice-lipsitch-negctrl]{814} → reduced-substrate-attestation
+  [info] L182 [mac1-hyg-arnold-calibration]{1512} → reduced-substrate-attestation
+  [warn] L33 comparative-superlative: Stated limits in the primary paper: hidden trials bias the estimate toward too little overfitting ("Hiding trials will l
+  [warn] L45 decimal-with-attribution: Diebold-Mariano style tests. The standard test works on the series of loss differences between two forecasts and uses a 
+  [warn] L47 decimal-with-attribution: Conditional predictive ability. The Giacomini-White test evaluates a forecasting method (model plus estimation window) a
+  [warn] L63 version-number: Contrast with ordinary predicted-versus-actual tracking. The map row V8 describes a rule-maker's post-release check of p
+  [warn] L69 decimal-with-attribution: Simulation-based calibration draws parameters from the prior, simulates data from them, fits the algorithm, and checks t
+  [warn] L79 decimal-with-attribution: Leakage audits. A survey found errors in 17 fields affecting 329 papers (described as "a lower bound"), a taxonomy of le
+  [warn] L121 decimal-with-attribution: | Leakage audits | advocated | survey of 329 papers | civil-war reproduction | third-party re-analysis of published pape
+  [warn] L130 decimal-with-attribution: - Holdout reuse. Absence produced failure in the synthetic experiment (63% apparent accuracy at no signal) [mac1-hyg-dwo
+  [warn] L133 decimal-with-attribution: - Leakage. Absence of audit produced failure: 329 papers in 17 fields, and civil-war ML superiority vanished after corre
+  [warn] L189 version-number: - Anytime-valid, assumption-light forecaster comparison applied to sport (MLB) is a family with a sports application not
+  [warn] L213 decimal-with-attribution: - The Giacomini-White 2006 published version or the Harvey-Leybourne-Newbold 1997 paper is read and differs from the wor
+
+## .research/analysis/campaigns/metagame-advice-comparison-t1/specialists/validation-hygiene.refs.md
+  [warn] L3 decimal-with-attribution: 1502. **mac1-hyg-dwork-holdout** — Generalization in Adaptive Data Analysis and Holdout Reuse (Dwork et al.), full text,
+  [warn] L5 decimal-with-attribution: 1504. **mac1-hyg-roelofs-meta** — A Meta-Analysis of Overfitting in Machine Learning (Roelofs et al., NeurIPS 2019), fet
+  [warn] L8 decimal-with-attribution: 1507. **mac1-hyg-croushore-vintage** — A Real-Time Data Set for Macroeconomists: Does Data Vintage Matter for Forecastin
+  [warn] L9 decimal-with-attribution: 1508. **mac1-hyg-coroneo-iacone** — Comparing predictive accuracy in small samples (Coroneo and Iacone, York DP 15/15), 
+  [warn] L10 decimal-with-attribution: 1509. **mac1-hyg-giacomini-white** — Tests of conditional predictive ability (Giacomini and White, April 2003 working pa
+  [warn] L15 decimal-with-attribution: 1514. **mac1-hyg-talts-sbc** — Validating Bayesian Inference Algorithms with Simulation-Based Calibration (Talts et al.)
+  [warn] L16 decimal-with-attribution: 1515. **mac1-hyg-shaw-plasmode** — A cautionary note for plasmode simulation studies in the setting of causal inference 
+  [warn] L18 decimal-with-attribution: 1517. **mac1-hyg-ojala-permutation** — Permutation Tests for Studying Classifier Performance (Ojala and Garriga, JMLR 20
+  [warn] L20 decimal-with-attribution: 1519. **mac1-hyg-claesen-prereg** — Comparing dream to reality: adherence of the first generation of preregistered studi
+
+12 file(s) · 1082 resolved/non-broken citation(s) · 0 broken · 0 thin · 143 pattern flag(s)
