@@ -1,0 +1,590 @@
+{
+ "null": {
+  "replicates": 33,
+  "rules": {
+   "perf:current": {
+    "optimism": 0.08536817907416167,
+    "regret": 0.0,
+    "top8": 0.12121212121212122,
+    "matches": 42.0,
+    "covered": 0.0,
+    "est": 0.5853681790741616,
+    "true": 0.4999999999999999,
+    "regret_se": 0.0,
+    "optimism_se": 0.0035994268854475458,
+    "est_quantiles_5_50_95": [
+     0.5584115361722093,
+     0.5836740684314066,
+     0.6276225257287343
+    ]
+   },
+   "perf:200+ matches": {
+    "optimism": 0.04592524957346493,
+    "regret": 0.0,
+    "top8": 0.06060606060606061,
+    "matches": 300.0,
+    "covered": 0.15151515151515152,
+    "est": 0.5459252495734649,
+    "true": 0.4999999999999999,
+    "regret_se": 0.0,
+    "optimism_se": 0.0020887927558676856,
+    "est_quantiles_5_50_95": [
+     0.5298719106507112,
+     0.544514168628018,
+     0.5671991660096208
+    ]
+   },
+   "perf:500+ matches": {
+    "optimism": 0.03149503730633243,
+    "regret": 0.0,
+    "top8": 0.12121212121212122,
+    "matches": 849.0,
+    "covered": 0.3333333333333333,
+    "est": 0.5314950373063323,
+    "true": 0.4999999999999999,
+    "regret_se": 0.0,
+    "optimism_se": 0.0013821713980214864,
+    "est_quantiles_5_50_95": [
+     0.5201610371223373,
+     0.5292003612048455,
+     0.5456599982636259
+    ]
+   },
+   "perf:lower interval bound": {
+    "optimism": 0.08516555103373138,
+    "regret": 0.0,
+    "top8": 0.12121212121212122,
+    "matches": 42.0,
+    "covered": 0.0,
+    "est": 0.5851655510337314,
+    "true": 0.4999999999999999,
+    "regret_se": 0.0,
+    "optimism_se": 0.0036155314169031326,
+    "est_quantiles_5_50_95": [
+     0.5584115361722093,
+     0.5836740684314066,
+     0.6276225257287343
+    ]
+   },
+   "perf:random": {
+    "regret": 0.0,
+    "top8": 0.12121212121212122,
+    "regret_se": 0.0
+   },
+   "floor:current: all cells": {
+    "regret_t_all": 0.0,
+    "top8_t_all": 0.12121212121212122,
+    "matches": 56.0,
+    "eligible": 85.0,
+    "decide_n0": 0.6363636363636364,
+    "regret_t_1pct": 0.0,
+    "top8_t_1pct": 0.12121212121212122,
+    "regret_t_1pct_se": 0.0,
+    "regret_t_all_se": 0.0
+   },
+   "floor:coverage only: 50%+ of field has 5+ match cells": {
+    "regret_t_all": 0.0,
+    "top8_t_all": 0.42424242424242425,
+    "matches": 224.0,
+    "eligible": 40.0,
+    "decide_n0": 0.24242424242424243,
+    "regret_t_1pct": 0.0,
+    "top8_t_1pct": 0.42424242424242425,
+    "regret_t_1pct_se": 0.0,
+    "regret_t_all_se": 0.0
+   },
+   "floor:coverage only: served coverage >= 0.5": {
+    "regret_t_all": 0.0,
+    "top8_t_all": 0.09090909090909091,
+    "matches": 71.0,
+    "eligible": 80.0,
+    "decide_n0": 0.6363636363636364,
+    "regret_t_1pct": 0.0,
+    "top8_t_1pct": 0.09090909090909091,
+    "regret_t_1pct_se": 0.0,
+    "regret_t_all_se": 0.0
+   },
+   "floor:cell threshold only: cells with 5+ matches": {
+    "regret_t_all": 0.0,
+    "top8_t_all": 0.18181818181818182,
+    "matches": 42.0,
+    "eligible": 77.0,
+    "decide_n0": 0.0,
+    "regret_t_1pct": 0.0,
+    "top8_t_1pct": 0.18181818181818182,
+    "regret_t_1pct_se": 0.0,
+    "regret_t_all_se": 0.0
+   },
+   "floor:cell threshold only: cells with 10+ matches": {
+    "regret_t_all": 0.0,
+    "top8_t_all": 0.24242424242424243,
+    "matches": 117.0,
+    "eligible": 67.0,
+    "decide_n0": 0.0,
+    "regret_t_1pct": 0.0,
+    "top8_t_1pct": 0.24242424242424243,
+    "regret_t_1pct_se": 0.0,
+    "regret_t_all_se": 0.0
+   },
+   "floor:both: 5+ match cells and 50% coverage": {
+    "regret_t_all": 0.0,
+    "top8_t_all": 0.3333333333333333,
+    "matches": 184.0,
+    "eligible": 40.0,
+    "decide_n0": 0.7575757575757576,
+    "regret_t_1pct": 0.0,
+    "top8_t_1pct": 0.3333333333333333,
+    "regret_t_1pct_se": 0.0,
+    "regret_t_all_se": 0.0
+   },
+   "floor:deck threshold only: 200+ matches": {
+    "regret_t_all": 0.0,
+    "top8_t_all": 0.09090909090909091,
+    "matches": 272.0,
+    "eligible": 44.0,
+    "decide_n0": 0.15151515151515152,
+    "regret_t_1pct": 0.0,
+    "top8_t_1pct": 0.09090909090909091,
+    "regret_t_1pct_se": 0.0,
+    "regret_t_all_se": 0.0
+   },
+   "floor:reference: performance leader": {
+    "regret_t_all": 0.0,
+    "top8_t_all": 0.12121212121212122,
+    "matches": 42.0,
+    "eligible": 85.0,
+    "decide_n0": 0.0,
+    "regret_t_1pct": 0.0,
+    "top8_t_1pct": 0.12121212121212122,
+    "regret_t_1pct_se": 0.0,
+    "regret_t_all_se": 0.0
+   },
+   "floor:reference: random deck": {
+    "regret_t_all": 0.0,
+    "top8_t_all": 0.09090909090909091,
+    "regret_t_1pct": 0.0,
+    "top8_t_1pct": 0.15151515151515152,
+    "regret_t_1pct_se": 0.0,
+    "regret_t_all_se": 0.0
+   }
+  },
+  "fixed_deck": {
+   "100-199": {
+    "decks": 693,
+    "mean_bias": 2.4635409272234793e-05,
+    "mean_abs_error": 0.02525387403244603,
+    "published_interval_coverage": 0.7922077922077922
+   },
+   "<100": {
+    "decks": 660,
+    "mean_bias": 0.0006323627517427692,
+    "mean_abs_error": 0.03173922254929188,
+    "published_interval_coverage": 0.7166666666666667
+   },
+   "200-999": {
+    "decks": 990,
+    "mean_bias": -0.0007294632319757841,
+    "mean_abs_error": 0.01716312157501074,
+    "published_interval_coverage": 0.8838383838383839
+   },
+   "1000+": {
+    "decks": 462,
+    "mean_bias": -5.860052837247989e-05,
+    "mean_abs_error": 0.009304133427461366,
+    "published_interval_coverage": 0.935064935064935
+   }
+  }
+ },
+ "no-gradient": {
+  "replicates": 32,
+  "rules": {
+   "perf:current": {
+    "optimism": 0.05767290243675459,
+    "regret": 0.031139412525966536,
+    "top8": 0.5,
+    "matches": 150.5,
+    "covered": 0.125,
+    "est": 0.59704866483692,
+    "true": 0.5393757624001653,
+    "regret_se": 0.0037591576991106474,
+    "optimism_se": 0.00354226180499599,
+    "est_quantiles_5_50_95": [
+     0.5784491270406723,
+     0.5942636474966507,
+     0.6222265208804153
+    ]
+   },
+   "perf:200+ matches": {
+    "optimism": 0.0299790651216995,
+    "regret": 0.021875316386562402,
+    "top8": 0.71875,
+    "matches": 415.0,
+    "covered": 0.59375,
+    "est": 0.5786189236612689,
+    "true": 0.5486398585395694,
+    "regret_se": 0.003122700066065182,
+    "optimism_se": 0.00398178736034387,
+    "est_quantiles_5_50_95": [
+     0.5600103810260814,
+     0.5783112934348799,
+     0.6160985652850471
+    ]
+   },
+   "perf:500+ matches": {
+    "optimism": 0.012474312750646789,
+    "regret": 0.020208457761956126,
+    "top8": 0.75,
+    "matches": 990.5,
+    "covered": 0.875,
+    "est": 0.5627810299148224,
+    "true": 0.5503067171641757,
+    "regret_se": 0.0028922725035704713,
+    "optimism_se": 0.002386955779933598,
+    "est_quantiles_5_50_95": [
+     0.5453315920366177,
+     0.5621260510486843,
+     0.5806793990118537
+    ]
+   },
+   "perf:lower interval bound": {
+    "optimism": 0.05244347977761617,
+    "regret": 0.02751656886513269,
+    "top8": 0.5625,
+    "matches": 159.0,
+    "covered": 0.21875,
+    "est": 0.5954420858386154,
+    "true": 0.5429986060609991,
+    "regret_se": 0.003762971488320693,
+    "optimism_se": 0.004364691550178911,
+    "est_quantiles_5_50_95": [
+     0.5728292191103994,
+     0.592526537597595,
+     0.6222265208804153
+    ]
+   },
+   "perf:random": {
+    "regret": 0.07081950294045725,
+    "top8": 0.09375,
+    "regret_se": 0.00545626215157141
+   },
+   "floor:current: all cells": {
+    "regret_t_all": 0.053192100605594275,
+    "top8_t_all": 0.3125,
+    "matches": 119.0,
+    "eligible": 85.0,
+    "decide_n0": 0.84375,
+    "regret_t_1pct": 0.08445753972611102,
+    "top8_t_1pct": 0.15625,
+    "regret_t_1pct_se": 0.0068700759907199165,
+    "regret_t_all_se": 0.00570366209292692
+   },
+   "floor:coverage only: 50%+ of field has 5+ match cells": {
+    "regret_t_all": 0.0731355696714712,
+    "top8_t_all": 0.125,
+    "matches": 243.5,
+    "eligible": 40.0,
+    "decide_n0": 0.25,
+    "regret_t_1pct": 0.10170167123922673,
+    "top8_t_1pct": 0.15625,
+    "regret_t_1pct_se": 0.00863237310527488,
+    "regret_t_all_se": 0.007430425729348722
+   },
+   "floor:coverage only: served coverage >= 0.5": {
+    "regret_t_all": 0.0501701056024742,
+    "top8_t_all": 0.375,
+    "matches": 126.0,
+    "eligible": 80.0,
+    "decide_n0": 0.8125,
+    "regret_t_1pct": 0.08740562850622172,
+    "top8_t_1pct": 0.15625,
+    "regret_t_1pct_se": 0.0068358277023548245,
+    "regret_t_all_se": 0.005784080711942592
+   },
+   "floor:cell threshold only: cells with 5+ matches": {
+    "regret_t_all": 0.07868064053360269,
+    "top8_t_all": 0.0625,
+    "matches": 40.0,
+    "eligible": 77.0,
+    "decide_n0": 0.0,
+    "regret_t_1pct": 0.10651912479630439,
+    "top8_t_1pct": 0.09375,
+    "regret_t_1pct_se": 0.009387568206134386,
+    "regret_t_all_se": 0.005411588941162684
+   },
+   "floor:cell threshold only: cells with 10+ matches": {
+    "regret_t_all": 0.0864038354099059,
+    "top8_t_all": 0.09375,
+    "matches": 121.0,
+    "eligible": 67.0,
+    "decide_n0": 0.0,
+    "regret_t_1pct": 0.09643503362795203,
+    "top8_t_1pct": 0.25,
+    "regret_t_1pct_se": 0.011043667993257402,
+    "regret_t_all_se": 0.006951294298685709
+   },
+   "floor:both: 5+ match cells and 50% coverage": {
+    "regret_t_all": 0.08238639879901902,
+    "top8_t_all": 0.03125,
+    "matches": 171.5,
+    "eligible": 40.0,
+    "decide_n0": 0.75,
+    "regret_t_1pct": 0.1130135420033731,
+    "top8_t_1pct": 0.21875,
+    "regret_t_1pct_se": 0.010267653112972843,
+    "regret_t_all_se": 0.007640394407097891
+   },
+   "floor:deck threshold only: 200+ matches": {
+    "regret_t_all": 0.06794763446182622,
+    "top8_t_all": 0.28125,
+    "matches": 272.0,
+    "eligible": 44.0,
+    "decide_n0": 0.3125,
+    "regret_t_1pct": 0.09139215771817574,
+    "top8_t_1pct": 0.15625,
+    "regret_t_1pct_se": 0.007854584238615143,
+    "regret_t_all_se": 0.008432586188375764
+   },
+   "floor:reference: performance leader": {
+    "regret_t_all": 0.05827846835022088,
+    "top8_t_all": 0.3125,
+    "matches": 150.5,
+    "eligible": 85.0,
+    "decide_n0": 0.0,
+    "regret_t_1pct": 0.0849353138777161,
+    "top8_t_1pct": 0.21875,
+    "regret_t_1pct_se": 0.007598690510222113,
+    "regret_t_all_se": 0.006506042367361962
+   },
+   "floor:reference: random deck": {
+    "regret_t_all": 0.08771727150872685,
+    "top8_t_all": 0.09375,
+    "regret_t_1pct": 0.10597935553989829,
+    "top8_t_1pct": 0.15625,
+    "regret_t_1pct_se": 0.007511099959216863,
+    "regret_t_all_se": 0.006551726677012736
+   }
+  },
+  "fixed_deck": {
+   "100-199": {
+    "decks": 672,
+    "mean_bias": 0.00022524056609835608,
+    "mean_abs_error": 0.026957634568713234,
+    "published_interval_coverage": 0.7440476190476191
+   },
+   "<100": {
+    "decks": 640,
+    "mean_bias": 0.0012726733132757144,
+    "mean_abs_error": 0.030776202320828793,
+    "published_interval_coverage": 0.7140625
+   },
+   "200-999": {
+    "decks": 960,
+    "mean_bias": 0.0010918778202884773,
+    "mean_abs_error": 0.01783852165717942,
+    "published_interval_coverage": 0.8583333333333333
+   },
+   "1000+": {
+    "decks": 448,
+    "mean_bias": 0.0003404485590371564,
+    "mean_abs_error": 0.010466340428959855,
+    "published_interval_coverage": 0.9017857142857143
+   }
+  }
+ },
+ "gradient": {
+  "replicates": 32,
+  "rules": {
+   "perf:current": {
+    "optimism": 0.0497457015454964,
+    "regret": 0.0402947025171882,
+    "top8": 0.53125,
+    "matches": 158.5,
+    "covered": 0.34375,
+    "est": 0.582907096749759,
+    "true": 0.5331613952042626,
+    "regret_se": 0.006006290518376129,
+    "optimism_se": 0.007021065233791351,
+    "est_quantiles_5_50_95": [
+     0.5632597052132274,
+     0.5817638696953207,
+     0.6062958506121524
+    ]
+   },
+   "perf:200+ matches": {
+    "optimism": 0.015321504961429862,
+    "regret": 0.018704765869694967,
+    "top8": 0.84375,
+    "matches": 552.5,
+    "covered": 0.8125,
+    "est": 0.5700728368131857,
+    "true": 0.5547513318517558,
+    "regret_se": 0.003502847815439996,
+    "optimism_se": 0.003669428965362224,
+    "est_quantiles_5_50_95": [
+     0.5525637299431259,
+     0.5671365023272283,
+     0.5889785792193404
+    ]
+   },
+   "perf:500+ matches": {
+    "optimism": 0.007706317804776663,
+    "regret": 0.018161424149722105,
+    "top8": 0.90625,
+    "matches": 1166.0,
+    "covered": 0.9375,
+    "est": 0.5630009913765053,
+    "true": 0.5552946735717288,
+    "regret_se": 0.003232419143751113,
+    "optimism_se": 0.002267422161410483,
+    "est_quantiles_5_50_95": [
+     0.5487185707761517,
+     0.5620784941772081,
+     0.5801103324827596
+    ]
+   },
+   "perf:lower interval bound": {
+    "optimism": 0.03470183849061452,
+    "regret": 0.02770069592486811,
+    "top8": 0.75,
+    "matches": 301.5,
+    "covered": 0.5,
+    "est": 0.5804572402871973,
+    "true": 0.5457554017965827,
+    "regret_se": 0.005390350027209027,
+    "optimism_se": 0.007134906415164883,
+    "est_quantiles_5_50_95": [
+     0.5568914266599683,
+     0.5787689196932901,
+     0.6062958506121524
+    ]
+   },
+   "perf:random": {
+    "regret": 0.08968444208205056,
+    "top8": 0.03125,
+    "regret_se": 0.006225015242623923
+   },
+   "floor:current: all cells": {
+    "regret_t_all": 0.07246650750689262,
+    "top8_t_all": 0.21875,
+    "matches": 60.5,
+    "eligible": 85.0,
+    "decide_n0": 0.75,
+    "regret_t_1pct": 0.08805658510857914,
+    "top8_t_1pct": 0.21875,
+    "regret_t_1pct_se": 0.008511789036669822,
+    "regret_t_all_se": 0.0064560377300802016
+   },
+   "floor:coverage only: 50%+ of field has 5+ match cells": {
+    "regret_t_all": 0.07091813158835333,
+    "top8_t_all": 0.3125,
+    "matches": 300.0,
+    "eligible": 40.0,
+    "decide_n0": 0.25,
+    "regret_t_1pct": 0.08821951037324675,
+    "top8_t_1pct": 0.3125,
+    "regret_t_1pct_se": 0.009306928476769236,
+    "regret_t_all_se": 0.007989854965834844
+   },
+   "floor:coverage only: served coverage >= 0.5": {
+    "regret_t_all": 0.07440786345066028,
+    "top8_t_all": 0.21875,
+    "matches": 126.0,
+    "eligible": 80.0,
+    "decide_n0": 0.71875,
+    "regret_t_1pct": 0.09130502055641976,
+    "top8_t_1pct": 0.1875,
+    "regret_t_1pct_se": 0.009225306063709478,
+    "regret_t_all_se": 0.00826563957150097
+   },
+   "floor:cell threshold only: cells with 5+ matches": {
+    "regret_t_all": 0.10471021764361729,
+    "top8_t_all": 0.0625,
+    "matches": 42.0,
+    "eligible": 77.0,
+    "decide_n0": 0.0,
+    "regret_t_1pct": 0.12634324013391685,
+    "top8_t_1pct": 0.0625,
+    "regret_t_1pct_se": 0.009512407975643422,
+    "regret_t_all_se": 0.007177393811565078
+   },
+   "floor:cell threshold only: cells with 10+ matches": {
+    "regret_t_all": 0.11000647081312778,
+    "top8_t_all": 0.09375,
+    "matches": 125.0,
+    "eligible": 67.0,
+    "decide_n0": 0.0,
+    "regret_t_1pct": 0.11251876269597373,
+    "top8_t_1pct": 0.125,
+    "regret_t_1pct_se": 0.011771889937478632,
+    "regret_t_all_se": 0.007494816642627181
+   },
+   "floor:both: 5+ match cells and 50% coverage": {
+    "regret_t_all": 0.0931973405751649,
+    "top8_t_all": 0.15625,
+    "matches": 184.0,
+    "eligible": 40.0,
+    "decide_n0": 0.71875,
+    "regret_t_1pct": 0.10218990375953999,
+    "top8_t_1pct": 0.21875,
+    "regret_t_1pct_se": 0.009118145848409016,
+    "regret_t_all_se": 0.007159531991298591
+   },
+   "floor:deck threshold only: 200+ matches": {
+    "regret_t_all": 0.0677677888968901,
+    "top8_t_all": 0.34375,
+    "matches": 387.5,
+    "eligible": 44.0,
+    "decide_n0": 0.21875,
+    "regret_t_1pct": 0.08011740416533306,
+    "top8_t_1pct": 0.3125,
+    "regret_t_1pct_se": 0.008629635829570294,
+    "regret_t_all_se": 0.008756111138651544
+   },
+   "floor:reference: performance leader": {
+    "regret_t_all": 0.07969532694839018,
+    "top8_t_all": 0.1875,
+    "matches": 158.5,
+    "eligible": 85.0,
+    "decide_n0": 0.0,
+    "regret_t_1pct": 0.08325372332086076,
+    "top8_t_1pct": 0.3125,
+    "regret_t_1pct_se": 0.011328649185188968,
+    "regret_t_all_se": 0.008539427064194062
+   },
+   "floor:reference: random deck": {
+    "regret_t_all": 0.10693028959491332,
+    "top8_t_all": 0.15625,
+    "regret_t_1pct": 0.1290807432805909,
+    "top8_t_1pct": 0.0625,
+    "regret_t_1pct_se": 0.008861604662941457,
+    "regret_t_all_se": 0.007886228095320648
+   }
+  },
+  "fixed_deck": {
+   "100-199": {
+    "decks": 672,
+    "mean_bias": -0.001100769083363774,
+    "mean_abs_error": 0.02658150673686143,
+    "published_interval_coverage": 0.7678571428571429
+   },
+   "<100": {
+    "decks": 640,
+    "mean_bias": 0.005821656483633418,
+    "mean_abs_error": 0.03114651943404335,
+    "published_interval_coverage": 0.70625
+   },
+   "200-999": {
+    "decks": 960,
+    "mean_bias": -0.0030017344897353302,
+    "mean_abs_error": 0.017956719822499148,
+    "published_interval_coverage": 0.85
+   },
+   "1000+": {
+    "decks": 448,
+    "mean_bias": -0.005734102247191304,
+    "mean_abs_error": 0.011422425558088497,
+    "published_interval_coverage": 0.8816964285714286
+   }
+  }
+ }
+}

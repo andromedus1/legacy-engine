@@ -1,0 +1,19 @@
+{
+ "lists": 81024,
+ "relabel_agrees_with_stored": 81024,
+ "kinds_all": {
+  "unknown": 855,
+  "archetype": 57173,
+  "variant": 11591,
+  "fallback": 10174,
+  "conflict": 1231
+ },
+ "kinds_since_2026-08-10": {
+  "archetype": 6903,
+  "variant": 1163,
+  "fallback": 1883,
+  "unknown": 124,
+  "conflict": 91
+ },
+ "top_mismatches": []
+}

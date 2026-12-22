@@ -1,0 +1,1222 @@
+{
+ "db": "/private/tmp/claude-501/s/372237379020/scratchpad/legacy-ro.duckdb",
+ "origins": [
+  {
+   "phase": "development",
+   "fold_id": "2026-07-13--2026-07-20",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 103,
+   "sealed_scale1": {
+    "log_loss": 0.7040109424146004,
+    "brier": 0.2550685224273949,
+    "scored_directed_weight": 97.0
+   },
+   "expanded_decisive_matches": 278,
+   "expanded_events": 15,
+   "expanded_by_provenance": {
+    "paper": 245,
+    "online": 33
+   },
+   "exclusions": {
+    "bye-draw-invalid": 44,
+    "unclassified": 79
+   },
+   "mirrors_excluded": 16,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.7158130392852552,
+     "brier": 0.2602861424032132,
+     "weight": 261.5
+    },
+    "1": {
+     "log_loss": 0.70242551036664,
+     "brier": 0.2543913446517587,
+     "weight": 261.5
+    },
+    "2": {
+     "log_loss": 0.6951278146771531,
+     "brier": 0.2509417859839083,
+     "weight": 261.5
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.7046101407563536,
+     "brier": 0.25506900628732215,
+     "weight": 261.5
+    },
+    "constant-0.5": {
+     "log_loss": 0.6931471805599468,
+     "brier": 0.25,
+     "weight": 261.5
+    },
+    "row-marginal": {
+     "log_loss": 0.6890238192950371,
+     "brier": 0.24795665614551318,
+     "weight": 261.5
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.7158130392852552,
+     0.7158130392852552
+    ],
+    "1": [
+     0.70242551036664,
+     0.70242551036664
+    ],
+    "2": [
+     0.6951278146771531,
+     0.6951278146771531
+    ],
+    "opponent-plan-prior-v1": [
+     0.7046101407563536,
+     0.7046101407563536
+    ]
+   },
+   "scale1_scored_matches": 271,
+   "scale1_common_case_matches": 252
+  },
+  {
+   "phase": "development",
+   "fold_id": "2026-07-20--2026-07-27",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 142,
+   "sealed_scale1": {
+    "log_loss": 0.710301541648141,
+    "brier": 0.2582896582195865,
+    "scored_directed_weight": 113.0
+   },
+   "expanded_decisive_matches": 229,
+   "expanded_events": 15,
+   "expanded_by_provenance": {
+    "paper": 197,
+    "online": 32
+   },
+   "exclusions": {
+    "bye-draw-invalid": 31,
+    "unclassified": 76
+   },
+   "mirrors_excluded": 15,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.7062516586960256,
+     "brier": 0.2562745173344632,
+     "weight": 189.5
+    },
+    "1": {
+     "log_loss": 0.7012742075547145,
+     "brier": 0.2539359610413596,
+     "weight": 189.5
+    },
+    "2": {
+     "log_loss": 0.6979666875168059,
+     "brier": 0.25236187686545836,
+     "weight": 189.5
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.7071787735930892,
+     "brier": 0.2565727328449901,
+     "weight": 189.5
+    },
+    "constant-0.5": {
+     "log_loss": 0.6931471805599467,
+     "brier": 0.25,
+     "weight": 189.5
+    },
+    "row-marginal": {
+     "log_loss": 0.691246426934082,
+     "brier": 0.249081263522263,
+     "weight": 189.5
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.7062516586960256,
+     0.7062516586960256
+    ],
+    "1": [
+     0.7012742075547145,
+     0.7012742075547145
+    ],
+    "2": [
+     0.6979666875168059,
+     0.6979666875168059
+    ],
+    "opponent-plan-prior-v1": [
+     0.7071787735930892,
+     0.7071787735930892
+    ]
+   },
+   "scale1_scored_matches": 199,
+   "scale1_common_case_matches": 180
+  },
+  {
+   "phase": "development",
+   "fold_id": "2026-07-27--2026-08-03",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 175,
+   "sealed_scale1": {
+    "log_loss": 0.6810926503691267,
+    "brier": 0.24405810269808212,
+    "scored_directed_weight": 137.5
+   },
+   "expanded_decisive_matches": 186,
+   "expanded_events": 13,
+   "expanded_by_provenance": {
+    "paper": 145,
+    "online": 41
+   },
+   "exclusions": {
+    "bye-draw-invalid": 11,
+    "card-metadata-unresolved": 4,
+    "unclassified": 33
+   },
+   "mirrors_excluded": 5,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.6831488481245366,
+     "brier": 0.24505603745529508,
+     "weight": 148.5
+    },
+    "1": {
+     "log_loss": 0.6809028458438802,
+     "brier": 0.2439581847609897,
+     "weight": 148.5
+    },
+    "2": {
+     "log_loss": 0.6816694069029009,
+     "brier": 0.24433161978376036,
+     "weight": 148.5
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.6916399963054701,
+     "brier": 0.24903797831200553,
+     "weight": 148.5
+    },
+    "constant-0.5": {
+     "log_loss": 0.6931471805599467,
+     "brier": 0.25,
+     "weight": 148.5
+    },
+    "row-marginal": {
+     "log_loss": 0.6905788428013521,
+     "brier": 0.2487505877882071,
+     "weight": 148.5
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.6831488481245366,
+     0.6831488481245366
+    ],
+    "1": [
+     0.6809028458438802,
+     0.6809028458438802
+    ],
+    "2": [
+     0.6816694069029009,
+     0.6816694069029009
+    ],
+    "opponent-plan-prior-v1": [
+     0.6916399963054701,
+     0.6916399963054701
+    ]
+   },
+   "scale1_scored_matches": 161,
+   "scale1_common_case_matches": 136
+  },
+  {
+   "phase": "confirmation",
+   "fold_id": "2026-08-17--2026-08-24",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 42,
+   "sealed_scale1": {
+    "log_loss": 0.6692864230979784,
+    "brier": 0.2383343743247413,
+    "scored_directed_weight": 40.0
+   },
+   "expanded_decisive_matches": 900,
+   "expanded_events": 13,
+   "expanded_by_provenance": {
+    "paper": 858,
+    "online": 42
+   },
+   "exclusions": {
+    "bye-draw-invalid": 58,
+    "unclassified": 93
+   },
+   "mirrors_excluded": 39,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.6958149252326751,
+     "brier": 0.25126630443351344,
+     "weight": 797.0
+    },
+    "1": {
+     "log_loss": 0.6913274565428444,
+     "brier": 0.24912330211006886,
+     "weight": 797.0
+    },
+    "2": {
+     "log_loss": 0.6893251381001451,
+     "brier": 0.24815001174603146,
+     "weight": 797.0
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.7011712860942892,
+     "brier": 0.253412853535255,
+     "weight": 797.0
+    },
+    "constant-0.5": {
+     "log_loss": 0.6931471805599165,
+     "brier": 0.25,
+     "weight": 797.0
+    },
+    "row-marginal": {
+     "log_loss": 0.6893900188844945,
+     "brier": 0.24818535776074843,
+     "weight": 797.0
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.6958149252326751,
+     0.6958149252326751
+    ],
+    "1": [
+     0.6913274565428444,
+     0.6913274565428444
+    ],
+    "2": [
+     0.6893251381001451,
+     0.6893251381001451
+    ],
+    "opponent-plan-prior-v1": [
+     0.7011712860942892,
+     0.7011712860942892
+    ]
+   },
+   "scale1_scored_matches": 845,
+   "scale1_common_case_matches": 749
+  },
+  {
+   "phase": "confirmation",
+   "fold_id": "2026-08-24--2026-08-31",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 39,
+   "sealed_scale1": {
+    "log_loss": 0.6887276099172038,
+    "brier": 0.24779777007573187,
+    "scored_directed_weight": 38.0
+   },
+   "expanded_decisive_matches": 372,
+   "expanded_events": 18,
+   "expanded_by_provenance": {
+    "paper": 328,
+    "online": 44
+   },
+   "exclusions": {
+    "bye-draw-invalid": 70,
+    "unclassified": 134
+   },
+   "mirrors_excluded": 13,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.6848375098523859,
+     "brier": 0.24585157460242196,
+     "weight": 315.0
+    },
+    "1": {
+     "log_loss": 0.683209882122186,
+     "brier": 0.24509819469716745,
+     "weight": 315.0
+    },
+    "2": {
+     "log_loss": 0.6843092955406674,
+     "brier": 0.24562291642450967,
+     "weight": 315.0
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.7001951425994926,
+     "brier": 0.25211554265689584,
+     "weight": 315.0
+    },
+    "constant-0.5": {
+     "log_loss": 0.693147180559947,
+     "brier": 0.25,
+     "weight": 315.0
+    },
+    "row-marginal": {
+     "log_loss": 0.6928781940823281,
+     "brier": 0.2498438517777162,
+     "weight": 315.0
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.6848375098523859,
+     0.6848375098523859
+    ],
+    "1": [
+     0.683209882122186,
+     0.683209882122186
+    ],
+    "2": [
+     0.6843092955406674,
+     0.6843092955406674
+    ],
+    "opponent-plan-prior-v1": [
+     0.7001951425994926,
+     0.7001951425994926
+    ]
+   },
+   "scale1_scored_matches": 333,
+   "scale1_common_case_matches": 297
+  },
+  {
+   "phase": "confirmation",
+   "fold_id": "2026-08-31--2026-09-04",
+   "note": null,
+   "rules_hash_matches_frozen": false,
+   "sealed_decisive_matches": 14,
+   "sealed_scale1": {
+    "log_loss": 0.722858696037095,
+    "brier": 0.26474195123933075,
+    "scored_directed_weight": 14.0
+   },
+   "expanded_decisive_matches": 53,
+   "expanded_events": 5,
+   "expanded_by_provenance": {
+    "paper": 32,
+    "online": 21
+   },
+   "exclusions": {
+    "bye-draw-invalid": 4,
+    "unclassified": 5
+   },
+   "mirrors_excluded": 4,
+   "scores": {
+    "0.5": {
+     "log_loss": 0.7028564465595157,
+     "brier": 0.25464852301267604,
+     "weight": 51.5
+    },
+    "1": {
+     "log_loss": 0.7030741489239932,
+     "brier": 0.25483309269320514,
+     "weight": 51.5
+    },
+    "2": {
+     "log_loss": 0.7018018171862398,
+     "brier": 0.25425941019644643,
+     "weight": 51.5
+    },
+    "opponent-plan-prior-v1": {
+     "log_loss": 0.6950920608872807,
+     "brier": 0.2511712980375852,
+     "weight": 51.5
+    },
+    "constant-0.5": {
+     "log_loss": 0.693147180559946,
+     "brier": 0.25,
+     "weight": 51.5
+    },
+    "row-marginal": {
+     "log_loss": 0.6993114098610754,
+     "brier": 0.25305863223363056,
+     "weight": 51.5
+    }
+   },
+   "scorer_check_mine_vs_project": {
+    "0.5": [
+     0.7028564465595157,
+     0.7028564465595157
+    ],
+    "1": [
+     0.7030741489239932,
+     0.7030741489239932
+    ],
+    "2": [
+     0.7018018171862398,
+     0.7018018171862398
+    ],
+    "opponent-plan-prior-v1": [
+     0.6950920608872807,
+     0.6950920608872807
+    ]
+   },
+   "scale1_scored_matches": 53,
+   "scale1_common_case_matches": 50
+  }
+ ],
+ "summary": {
+  "development": {
+   "events": 43,
+   "methods": {
+    "0.5": {
+     "weight": 599.5,
+     "log_loss": 0.7046995880608566,
+     "brier": 0.2552454859640237,
+     "event_mean_diff_vs_scale1": 0.010260161593463539,
+     "interval_vs_scale1": [
+      0.004032045480505565,
+      0.016759469778150748
+     ],
+     "event_mean_diff_vs_constant": 0.0219483102072568,
+     "interval_vs_constant": [
+      0.0020760001277596043,
+      0.042689723194713855
+     ],
+     "events_better_than_constant": 16,
+     "events_worse_than_constant": 27
+    },
+    "1": {
+     "weight": 599.5,
+     "log_loss": 0.6967302850714093,
+     "brier": 0.25166303866685485,
+     "event_mean_diff_vs_scale1": 0.0,
+     "interval_vs_scale1": null,
+     "event_mean_diff_vs_constant": 0.011688148613793262,
+     "interval_vs_constant": [
+      -0.004479120745661638,
+      0.028051672925382184
+     ],
+     "events_better_than_constant": 21,
+     "events_worse_than_constant": 22
+    },
+    "2": {
+     "weight": 599.5,
+     "log_loss": 0.6926914391119094,
+     "brier": 0.2497532914740359,
+     "event_mean_diff_vs_scale1": -0.006188221752784894,
+     "interval_vs_scale1": [
+      -0.011135782783019008,
+      -0.0015525353143039495
+     ],
+     "event_mean_diff_vs_constant": 0.0054999268610083675,
+     "interval_vs_constant": [
+      -0.007899569127162333,
+      0.019044112339241567
+     ],
+     "events_better_than_constant": 22,
+     "events_worse_than_constant": 21
+    },
+    "opponent-plan-prior-v1": {
+     "weight": 599.5,
+     "log_loss": 0.7022092891660354,
+     "brier": 0.2540504050001553,
+     "event_mean_diff_vs_scale1": 0.0029351663282192807,
+     "interval_vs_scale1": [
+      -0.006398182298733269,
+      0.01149915452401642
+     ],
+     "event_mean_diff_vs_constant": 0.014623314942012543,
+     "interval_vs_constant": [
+      -0.002410198510390668,
+      0.033063120351580995
+     ],
+     "events_better_than_constant": 19,
+     "events_worse_than_constant": 24
+    },
+    "constant-0.5": {
+     "weight": 599.5,
+     "log_loss": 0.6931471805599252,
+     "brier": 0.25,
+     "event_mean_diff_vs_scale1": -0.011688148613793262,
+     "interval_vs_scale1": [
+      -0.028204160297693015,
+      0.0043600792754686125
+     ],
+     "event_mean_diff_vs_constant": 0.0,
+     "interval_vs_constant": null,
+     "events_better_than_constant": 0,
+     "events_worse_than_constant": 0
+    },
+    "row-marginal": {
+     "weight": 599.5,
+     "log_loss": 0.6901115676491425,
+     "brier": 0.24850880284582014,
+     "event_mean_diff_vs_scale1": -0.015056226348809426,
+     "interval_vs_scale1": [
+      -0.031459687957404815,
+      0.0007250452751868724
+     ],
+     "event_mean_diff_vs_constant": -0.0033680777350161644,
+     "interval_vs_constant": [
+      -0.012689609579836903,
+      0.008270587332237882
+     ],
+     "events_better_than_constant": 29,
+     "events_worse_than_constant": 14
+    }
+   },
+   "pooled_match_weighted_event_cluster_bootstrap": {
+    "1 minus constant-0.5": {
+     "point": 0.0035831045114655957,
+     "interval": [
+      -0.007580607608499101,
+      0.015225713085200265
+     ]
+    },
+    "2 minus 1": {
+     "point": -0.0040388459594997705,
+     "interval": [
+      -0.008357619370943592,
+      -0.00038710246849527064
+     ]
+    },
+    "row-marginal minus 1": {
+     "point": -0.006618717422267606,
+     "interval": [
+      -0.02064670400406976,
+      0.006441802584189693
+     ]
+    },
+    "row-marginal minus constant-0.5": {
+     "point": -0.0030356129108020102,
+     "interval": [
+      -0.008288509025078494,
+      0.0012052174266279359
+     ]
+    },
+    "2 minus constant-0.5": {
+     "point": -0.0004557414480341748,
+     "interval": [
+      -0.009187325792246237,
+      0.008571756402776076
+     ]
+    }
+   },
+   "deck_rank_check": {
+    "decks_with_20_plus_followup_matches": 17,
+    "spearman_estimated_performance_vs_realised_win_rate": 0.28431372549019607,
+    "matches": 898
+   },
+   "by_provenance": {
+    "paper": {
+     "0.5": {
+      "weight": 499.0,
+      "log_loss": 0.7040395814081901
+     },
+     "1": {
+      "weight": 499.0,
+      "log_loss": 0.6954792759422955
+     },
+     "2": {
+      "weight": 499.0,
+      "log_loss": 0.6913368485117117
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 499.0,
+      "log_loss": 0.7017718317140361
+     },
+     "constant-0.5": {
+      "weight": 499.0,
+      "log_loss": 0.6931471805599323
+     },
+     "row-marginal": {
+      "weight": 499.0,
+      "log_loss": 0.6899408768343664
+     }
+    },
+    "online": {
+     "0.5": {
+      "weight": 100.5,
+      "log_loss": 0.7079766360178784
+     },
+     "1": {
+      "weight": 100.5,
+      "log_loss": 0.7029417632348687
+     },
+     "2": {
+      "weight": 100.5,
+      "log_loss": 0.6994172173158776
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 100.5,
+      "log_loss": 0.7043813415893977
+     },
+     "constant-0.5": {
+      "weight": 100.5,
+      "log_loss": 0.6931471805599465
+     },
+     "row-marginal": {
+      "weight": 100.5,
+      "log_loss": 0.6909590772667874
+     }
+    }
+   },
+   "by_support_stratum": {
+    "n=0": {
+     "0.5": {
+      "weight": 93.0,
+      "log_loss": 0.6924792388882257
+     },
+     "1": {
+      "weight": 93.0,
+      "log_loss": 0.6924792388882257
+     },
+     "2": {
+      "weight": 93.0,
+      "log_loss": 0.6924792388882257
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 93.0,
+      "log_loss": 0.7222794757630501
+     },
+     "constant-0.5": {
+      "weight": 93.0,
+      "log_loss": 0.6931471805599464
+     },
+     "row-marginal": {
+      "weight": 93.0,
+      "log_loss": 0.6871832563653101
+     }
+    },
+    "n>=8": {
+     "0.5": {
+      "weight": 297.5,
+      "log_loss": 0.7049998110067563
+     },
+     "1": {
+      "weight": 297.5,
+      "log_loss": 0.6977189370986806
+     },
+     "2": {
+      "weight": 297.5,
+      "log_loss": 0.6933603691640963
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 297.5,
+      "log_loss": 0.697143409687208
+     },
+     "constant-0.5": {
+      "weight": 297.5,
+      "log_loss": 0.6931471805599468
+     },
+     "row-marginal": {
+      "weight": 297.5,
+      "log_loss": 0.6924638170858739
+     }
+    },
+    "n=1-7": {
+     "0.5": {
+      "weight": 209.0,
+      "log_loss": 0.7097100002457891
+     },
+     "1": {
+      "weight": 209.0,
+      "log_loss": 0.6972146071619522
+     },
+     "2": {
+      "weight": 209.0,
+      "log_loss": 0.6918336780127616
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 209.0,
+      "log_loss": 0.7004895369719178
+     },
+     "constant-0.5": {
+      "weight": 209.0,
+      "log_loss": 0.6931471805599467
+     },
+     "row-marginal": {
+      "weight": 209.0,
+      "log_loss": 0.6880662984719628
+     }
+    }
+   },
+   "top8_pool": {
+    "top8_vs_rest": [
+     224,
+     124,
+     116.95263590093249
+    ],
+    "top8_vs_rest_predcases": [
+     214,
+     0,
+     0.0
+    ],
+    "other_eligible_vs_ineligible": [
+     115,
+     65,
+     0.0
+    ]
+   }
+  },
+  "confirmation": {
+   "events": 36,
+   "methods": {
+    "0.5": {
+     "weight": 1163.5,
+     "log_loss": 0.6931546351626617,
+     "brier": 0.24995005549499438,
+     "event_mean_diff_vs_scale1": 0.0017405602290551073,
+     "interval_vs_scale1": [
+      -0.0027648492357925567,
+      0.006659158417261313
+     ],
+     "event_mean_diff_vs_constant": -0.007200572540074788,
+     "interval_vs_constant": [
+      -0.022742865159769463,
+      0.009213805367653113
+     ],
+     "events_better_than_constant": 20,
+     "events_worse_than_constant": 16
+    },
+    "1": {
+     "weight": 1163.5,
+     "log_loss": 0.6896496900753942,
+     "brier": 0.2482862977095249,
+     "event_mean_diff_vs_scale1": 0.0,
+     "interval_vs_scale1": null,
+     "event_mean_diff_vs_constant": -0.008941132769129896,
+     "interval_vs_constant": [
+      -0.020700448262978982,
+      0.003347073216331329
+     ],
+     "events_better_than_constant": 22,
+     "events_worse_than_constant": 14
+    },
+    "2": {
+     "weight": 1163.5,
+     "log_loss": 0.6885194299494765,
+     "brier": 0.24773625926981024,
+     "event_mean_diff_vs_scale1": 0.0006906500266278074,
+     "interval_vs_scale1": [
+      -0.0029186121807528997,
+      0.004271895841261876
+     ],
+     "event_mean_diff_vs_constant": -0.008250482742502088,
+     "interval_vs_constant": [
+      -0.01751449052747768,
+      0.0009993053405764679
+     ],
+     "events_better_than_constant": 23,
+     "events_worse_than_constant": 13
+    },
+    "opponent-plan-prior-v1": {
+     "weight": 1163.5,
+     "log_loss": 0.7006379252872245,
+     "brier": 0.2529624082969113,
+     "event_mean_diff_vs_scale1": 0.010830651413399981,
+     "interval_vs_scale1": [
+      -0.0013368548818647062,
+      0.024531822725081677
+     ],
+     "event_mean_diff_vs_constant": 0.0018895186442700854,
+     "interval_vs_constant": [
+      -0.014898593689076974,
+      0.021472133519030406
+     ],
+     "events_better_than_constant": 20,
+     "events_worse_than_constant": 16
+    },
+    "constant-0.5": {
+     "weight": 1163.5,
+     "log_loss": 0.6931471805599083,
+     "brier": 0.25,
+     "event_mean_diff_vs_scale1": 0.008941132769129896,
+     "interval_vs_scale1": [
+      -0.0033528625974119006,
+      0.020651533912321343
+     ],
+     "event_mean_diff_vs_constant": 0.0,
+     "interval_vs_constant": null,
+     "events_better_than_constant": 0,
+     "events_worse_than_constant": 0
+    },
+    "row-marginal": {
+     "weight": 1163.5,
+     "log_loss": 0.6907735400040572,
+     "brier": 0.2488500756384437,
+     "event_mean_diff_vs_scale1": 0.008663608960181444,
+     "interval_vs_scale1": [
+      -0.0023107131162083804,
+      0.02034254606296286
+     ],
+     "event_mean_diff_vs_constant": -0.0002775238089484501,
+     "interval_vs_constant": [
+      -0.00709501401427433,
+      0.006284683545095494
+     ],
+     "events_better_than_constant": 20,
+     "events_worse_than_constant": 16
+    }
+   },
+   "pooled_match_weighted_event_cluster_bootstrap": {
+    "1 minus constant-0.5": {
+     "point": -0.003497490484551391,
+     "interval": [
+      -0.012714792575373557,
+      0.0019154677385657681
+     ]
+    },
+    "2 minus 1": {
+     "point": -0.0011302601259157719,
+     "interval": [
+      -0.0028225188488355535,
+      0.0013533367671588747
+     ]
+    },
+    "row-marginal minus 1": {
+     "point": 0.0011238499286642112,
+     "interval": [
+      -0.005353552888058055,
+      0.0114661618551114
+     ]
+    },
+    "row-marginal minus constant-0.5": {
+     "point": -0.00237364055588718,
+     "interval": [
+      -0.005087411212081339,
+      0.0007882183634806417
+     ]
+    },
+    "2 minus constant-0.5": {
+     "point": -0.004627750610467163,
+     "interval": [
+      -0.011147873307087552,
+      -0.0006468828321906095
+     ]
+    }
+   },
+   "deck_rank_check": {
+    "decks_with_20_plus_followup_matches": 30,
+    "spearman_estimated_performance_vs_realised_win_rate": 0.43092324805339266,
+    "matches": 2220
+   },
+   "by_provenance": {
+    "paper": {
+     "0.5": {
+      "weight": 1059.5,
+      "log_loss": 0.6937520738206322
+     },
+     "1": {
+      "weight": 1059.5,
+      "log_loss": 0.6901227141969744
+     },
+     "2": {
+      "weight": 1059.5,
+      "log_loss": 0.6887925394303228
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 1059.5,
+      "log_loss": 0.7010249754935896
+     },
+     "constant-0.5": {
+      "weight": 1059.5,
+      "log_loss": 0.6931471805599101
+     },
+     "row-marginal": {
+      "weight": 1059.5,
+      "log_loss": 0.6904869575091133
+     }
+    },
+    "online": {
+     "0.5": {
+      "weight": 104.0,
+      "log_loss": 0.6870682288345898
+     },
+     "1": {
+      "weight": 104.0,
+      "log_loss": 0.6848307568367893
+     },
+     "2": {
+      "weight": 104.0,
+      "log_loss": 0.68573712711336
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 104.0,
+      "log_loss": 0.696694851309875
+     },
+     "constant-0.5": {
+      "weight": 104.0,
+      "log_loss": 0.6931471805599465
+     },
+     "row-marginal": {
+      "weight": 104.0,
+      "log_loss": 0.6936930991713081
+     }
+    }
+   },
+   "by_support_stratum": {
+    "n>=8": {
+     "0.5": {
+      "weight": 460.0,
+      "log_loss": 0.6940160707928532
+     },
+     "1": {
+      "weight": 460.0,
+      "log_loss": 0.6904973954289506
+     },
+     "2": {
+      "weight": 460.0,
+      "log_loss": 0.6884507810210697
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 460.0,
+      "log_loss": 0.6889156708217453
+     },
+     "constant-0.5": {
+      "weight": 460.0,
+      "log_loss": 0.6931471805599358
+     },
+     "row-marginal": {
+      "weight": 460.0,
+      "log_loss": 0.692488467940348
+     }
+    },
+    "n=1-7": {
+     "0.5": {
+      "weight": 482.0,
+      "log_loss": 0.6968582063642751
+     },
+     "1": {
+      "weight": 482.0,
+      "log_loss": 0.6917556898878342
+     },
+     "2": {
+      "weight": 482.0,
+      "log_loss": 0.6909805549731531
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 482.0,
+      "log_loss": 0.7106536470732904
+     },
+     "constant-0.5": {
+      "weight": 482.0,
+      "log_loss": 0.6931471805599337
+     },
+     "row-marginal": {
+      "weight": 482.0,
+      "log_loss": 0.6930455321651023
+     }
+    },
+    "n=0": {
+     "0.5": {
+      "weight": 221.5,
+      "log_loss": 0.6833064107425176
+     },
+     "1": {
+      "weight": 221.5,
+      "log_loss": 0.6833064107425176
+     },
+     "2": {
+      "weight": 221.5,
+      "log_loss": 0.6833064107425176
+     },
+     "opponent-plan-prior-v1": {
+      "weight": 221.5,
+      "log_loss": 0.7031871765433662
+     },
+     "constant-0.5": {
+      "weight": 221.5,
+      "log_loss": 0.6931471805599468
+     },
+     "row-marginal": {
+      "weight": 221.5,
+      "log_loss": 0.682268045320915
+     }
+    }
+   },
+   "top8_pool": {
+    "top8_vs_rest": [
+     469,
+     251,
+     238.31728612628478
+    ],
+    "top8_vs_rest_predcases": [
+     430,
+     0,
+     0.0
+    ],
+    "other_eligible_vs_ineligible": [
+     211,
+     112,
+     0.0
+    ]
+   }
+  }
+ },
+ "calls": [
+  {
+   "fold_id": "2026-07-13--2026-07-20",
+   "phase": "development",
+   "performance_leader": "ReaShow",
+   "performance_estimate": 0.5677456459877223,
+   "performance_leader_followup": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "floor_leader": "ReaShow",
+   "floor_estimate": 0.47964285714285715,
+   "floor_leader_worst_opponent": "Painter",
+   "floor_leader_followup_all": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 1,
+   "top8_floor_pairs_matches": 1
+  },
+  {
+   "fold_id": "2026-07-20--2026-07-27",
+   "phase": "development",
+   "performance_leader": "Oops! All Spells",
+   "performance_estimate": 0.5720057415893545,
+   "performance_leader_followup": {
+    "matches": 3,
+    "wins": 1,
+    "predicted_mean_same_matches": 0.5529812137923351,
+    "predicted_cases": 2
+   },
+   "floor_leader": "ReaShow",
+   "floor_estimate": 0.47964285714285715,
+   "floor_leader_worst_opponent": "Painter",
+   "floor_leader_followup_all": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 1,
+   "top8_floor_pairs_matches": 1
+  },
+  {
+   "fold_id": "2026-07-27--2026-08-03",
+   "phase": "development",
+   "performance_leader": "Oops! All Spells",
+   "performance_estimate": 0.5744500565569473,
+   "performance_leader_followup": {
+    "matches": 3,
+    "wins": 3,
+    "predicted_mean_same_matches": 0.5447916666666667,
+    "predicted_cases": 3
+   },
+   "floor_leader": "ReaShow",
+   "floor_estimate": 0.47964285714285715,
+   "floor_leader_worst_opponent": "Painter",
+   "floor_leader_followup_all": {
+    "matches": 2,
+    "wins": 2,
+    "predicted_mean_same_matches": 0.6116071428571429,
+    "predicted_cases": 1
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 0,
+   "top8_floor_pairs_matches": 0
+  },
+  {
+   "fold_id": "2026-08-17--2026-08-24",
+   "phase": "confirmation",
+   "performance_leader": "Aluren",
+   "performance_estimate": 0.545838680847796,
+   "performance_leader_followup": {
+    "matches": 137,
+    "wins": 80,
+    "predicted_mean_same_matches": 0.5703266714506167,
+    "predicted_cases": 127
+   },
+   "floor_leader": "Oops! All Spells",
+   "floor_estimate": 0.5,
+   "floor_leader_worst_opponent": "4c (no Blue) Reanimator",
+   "floor_leader_followup_all": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 4,
+   "top8_floor_pairs_matches": 7
+  },
+  {
+   "fold_id": "2026-08-24--2026-08-31",
+   "phase": "confirmation",
+   "performance_leader": "Dimir Delver",
+   "performance_estimate": 0.5509103812882279,
+   "performance_leader_followup": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "floor_leader": "Oops! All Spells",
+   "floor_estimate": 0.5,
+   "floor_leader_worst_opponent": "4c (no Blue) Reanimator",
+   "floor_leader_followup_all": {
+    "matches": 6,
+    "wins": 3,
+    "predicted_mean_same_matches": 0.528071965880354,
+    "predicted_cases": 6
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 0,
+   "top8_floor_pairs_matches": 0
+  },
+  {
+   "fold_id": "2026-08-31--2026-09-04",
+   "phase": "confirmation",
+   "performance_leader": "Tron",
+   "performance_estimate": 0.5663034438153051,
+   "performance_leader_followup": {
+    "matches": 5,
+    "wins": 2,
+    "predicted_mean_same_matches": 0.5667514746462115,
+    "predicted_cases": 5
+   },
+   "floor_leader": "Oops! All Spells",
+   "floor_estimate": 0.5,
+   "floor_leader_worst_opponent": "4c (no Blue) Reanimator",
+   "floor_leader_followup_all": {
+    "matches": 3,
+    "wins": 2,
+    "predicted_mean_same_matches": 0.5,
+    "predicted_cases": 3
+   },
+   "floor_leader_followup_deciding_pair": {
+    "matches": 0,
+    "wins": 0,
+    "predicted_mean_same_matches": null,
+    "predicted_cases": 0
+   },
+   "top8_floor_pairs_with_followup": 0,
+   "top8_floor_pairs_matches": 0
+  }
+ ]
+}

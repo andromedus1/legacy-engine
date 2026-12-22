@@ -1,0 +1,122 @@
+{
+ "rows": 92,
+ "eligible": 85,
+ "nonmirror_cells_all_rows": 23834,
+ "empty_share_all_rows": 0.8174,
+ "empty_share_eligible": 0.8066,
+ "median_field_under5": 0.5309,
+ "median_field_empty": 0.1593,
+ "median_direct_coef": 0.234,
+ "n_200plus": 44,
+ "median_direct_coef_200plus": 0.4561,
+ "pearson_perf_rowshr": 0.974,
+ "mean_abs_diff": 0.01111,
+ "max_abs_diff": 0.0736,
+ "rank_by_rowshr_of_perf_top5": [
+  [
+   "Necro Storm",
+   0.575,
+   0.6107,
+   125,
+   1
+  ],
+  [
+   "Creative combo",
+   0.5608,
+   0.5744,
+   153,
+   2
+  ],
+  [
+   "Cradle Control",
+   0.5598,
+   0.5697,
+   272,
+   3
+  ],
+  [
+   "Sultai Hogaak",
+   0.5569,
+   0.566,
+   1000,
+   5
+  ],
+  [
+   "Aluren",
+   0.5509,
+   0.556,
+   932,
+   6
+  ]
+ ],
+ "unordered_eligible_pairs": 3570,
+ "pairs_counts_reciprocal": 3570,
+ "pairs_sum_off_by_over_0.10": 625,
+ "pairs_sum_off_by_over_0.05": 1390,
+ "max_discrepancy": 0.3614,
+ "median_discrepancy": 0.0352,
+ "pairs_n_ge_2": 1489,
+ "perf_recompute_max_err": 0.0,
+ "served_perf_top3": [
+  [
+   "Necro Storm",
+   0.575
+  ],
+  [
+   "Creative combo",
+   0.5608
+  ],
+  [
+   "Cradle Control",
+   0.5598
+  ]
+ ],
+ "reconciled_perf_top3": [
+  [
+   "Sultai Hogaak",
+   0.5463
+  ],
+  [
+   "Aluren",
+   0.5414
+  ],
+  [
+   "Necro Storm",
+   0.5407
+  ]
+ ],
+ "served_floor_top3": [
+  [
+   "4c (no Red) Midrange",
+   0.4753,
+   "Cradle Control"
+  ],
+  [
+   "Dimir Reanimator",
+   0.4618,
+   "Dimir Tempo"
+  ],
+  [
+   "Temur Cascade Rhinos",
+   0.437,
+   "Dimir Delver"
+  ]
+ ],
+ "reconciled_floor_top3": [
+  [
+   "Dimir Reanimator",
+   0.4503,
+   "Golgari Landfall"
+  ],
+  [
+   "4c (no Red) Midrange",
+   0.4477,
+   "Cradle Control"
+  ],
+  [
+   "Rakdos Stompy",
+   0.4286,
+   "Blue Artifacts"
+  ]
+ ]
+}

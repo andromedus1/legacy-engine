@@ -1,0 +1,126 @@
+{
+ "development": {
+  "events": 43,
+  "scored_weight": 599.5,
+  "effective_events": 19.889057982042306,
+  "pooled": {
+   "0.5": 0.7046995880608588,
+   "1": 0.696730285071411,
+   "2": 0.6926914391119112,
+   "opponent-plan-prior-v1": 0.7022092891660368,
+   "constant-0.5": 0.6931471805599454,
+   "row-marginal": 0.6901115676491434,
+   "row-pooled": 0.6894070314246629
+  },
+  "1 minus constant-0.5": {
+   "point": 0.003583104511465642,
+   "se": 0.005945128623475538,
+   "interval": [
+    -0.007762911137916404,
+    0.015780188070951655
+   ],
+   "matches_needed_80pct_power_if_true_diff_is_observed": 12939.241201678655,
+   "matches_needed_if_true_diff_0.002": 41530.55825194707,
+   "matches_needed_if_true_diff_0.005": 6644.8893203115285,
+   "matches_needed_if_true_diff_0.010": 1661.2223300778821
+  },
+  "1 minus row-pooled": {
+   "point": 0.0073232536467482305,
+   "se": 0.006674145936896502,
+   "interval": [
+    -0.005036368534484109,
+    0.02131682890564472
+   ],
+   "matches_needed_80pct_power_if_true_diff_is_observed": 3903.8084021690247,
+   "matches_needed_if_true_diff_0.002": 52340.35406919544,
+   "matches_needed_if_true_diff_0.005": 8374.456651071268,
+   "matches_needed_if_true_diff_0.010": 2093.614162767817
+  },
+  "row-pooled minus constant-0.5": {
+   "point": -0.0037401491352825876,
+   "se": 0.0019582966997193753,
+   "interval": [
+    -0.008016982071535245,
+    -0.00042122887192494295
+   ],
+   "matches_needed_80pct_power_if_true_diff_is_observed": 1288.4999166447951,
+   "matches_needed_if_true_diff_0.002": 4506.114706374144,
+   "matches_needed_if_true_diff_0.005": 720.9783530198629,
+   "matches_needed_if_true_diff_0.010": 180.24458825496572
+  },
+  "2 minus 1": {
+   "point": -0.004038845959499799,
+   "se": 0.0020190064474373873,
+   "interval": [
+    -0.008393957602898378,
+    -0.00040272643627302374
+   ],
+   "matches_needed_80pct_power_if_true_diff_is_observed": 1174.5353236080748,
+   "matches_needed_if_true_diff_0.002": 4789.836293623339,
+   "matches_needed_if_true_diff_0.005": 766.3738069797344,
+   "matches_needed_if_true_diff_0.010": 191.5934517449336
+  }
+ },
+ "confirmation": {
+  "events": 36,
+  "scored_weight": 1163.5,
+  "effective_events": 7.207978531523173,
+  "pooled": {
+   "0.5": 0.6931546351626646,
+   "1": 0.6896496900753948,
+   "2": 0.688519429949479,
+   "opponent-plan-prior-v1": 0.7006379252872238,
+   "constant-0.5": 0.6931471805599462,
+   "row-marginal": 0.690773540004059,
+   "row-pooled": 0.6905131581866468
+  },
+  "1 minus constant-0.5": {
+   "point": -0.0034974904845513377,
+   "se": 0.003578906866553799,
+   "interval": [
+    -0.012774061897058828,
+    0.0019099366193251603
+   ],
+   "matches_needed_80pct_power_if_true_diff_is_observed": 9551.468791232364,
+   "matches_needed_if_true_diff_0.002": 29209.441483787672,
+   "matches_needed_if_true_diff_0.005": 4673.510637406028,
+   "matches_needed_if_true_diff_0.010": 1168.377659351507
+  },
+  "1 minus row-pooled": {
+   "point": -0.0008634681112519851,
+   "se": 0.0031339803545403617,
+   "interval": [
+    -0.008781214713174973,
+    0.00343737865859393
+   ],
+   "matches_needed_80pct_power_if_true_diff_is_observed": 120166.21536356841,
+   "matches_needed_if_true_diff_0.002": 22398.296969947263,
+   "matches_needed_if_true_diff_0.005": 3583.727515191562,
+   "matches_needed_if_true_diff_0.010": 895.9318787978905
+  },
+  "row-pooled minus constant-0.5": {
+   "point": -0.0026340223732993526,
+   "se": 0.0012787712988911774,
+   "interval": [
+    -0.005176592571521959,
+    -8.802607857099666e-05
+   ],
+   "matches_needed_80pct_power_if_true_diff_is_observed": 2149.954613276422,
+   "matches_needed_if_true_diff_0.002": 3729.1359772746887,
+   "matches_needed_if_true_diff_0.005": 596.6617563639502,
+   "matches_needed_if_true_diff_0.010": 149.16543909098755
+  },
+  "2 minus 1": {
+   "point": -0.0011302601259158013,
+   "se": 0.001097523862854921,
+   "interval": [
+    -0.002854694210890512,
+    0.001461200356049384
+   ],
+   "matches_needed_80pct_power_if_true_diff_is_observed": 8601.09175199763,
+   "matches_needed_if_true_diff_0.002": 2746.9477723116365,
+   "matches_needed_if_true_diff_0.005": 439.51164356986203,
+   "matches_needed_if_true_diff_0.010": 109.87791089246551
+  }
+ }
+}

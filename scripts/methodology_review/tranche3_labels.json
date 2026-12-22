@@ -1,0 +1,2067 @@
+{
+ "baseline": {
+  "eligible": 85,
+  "performance_leader": [
+   "Necro Storm",
+   0.575
+  ],
+  "floor_leader": [
+   "4c (no Red) Midrange",
+   0.4753,
+   "Cradle Control"
+  ],
+  "performance_top5": [
+   "Necro Storm",
+   "Creative combo",
+   "Cradle Control",
+   "Sultai Hogaak",
+   "Aluren"
+  ],
+  "floor_top5": [
+   "4c (no Red) Midrange",
+   "Dimir Reanimator",
+   "Temur Cascade Rhinos",
+   "Cradle Control",
+   "4c (no Blue) Stompy"
+  ],
+  "kind_of_leader_lists": {
+   "Necro Storm": {
+    "archetype": 227
+   },
+   "4c (no Red) Midrange": {
+    "fallback": 61,
+    "archetype": 8
+   }
+  },
+  "current_lists_of_leaders": {
+   "Necro Storm": 26,
+   "4c (no Red) Midrange": 3
+  },
+  "floors_decided_by_Unknown": [
+   "Ad Nauseam Tendrils"
+  ],
+  "median_field_share_of_Unknown": 0.0143
+ },
+ "split_parents": [
+  "Azorius Midrange",
+  "Blue Artifacts",
+  "Death & Taxes",
+  "Dimir Tempo",
+  "Doomsday",
+  "Eldrazi",
+  "Izzet Delver",
+  "Jeskai Midrange",
+  "Lands",
+  "Red Stompy",
+  "Show and Tell",
+  "Smallpox"
+ ],
+ "merge_families": {
+  "Tempo": [
+   "Dimir Tempo",
+   "Grixis Tempo"
+  ],
+  "Reanimator": [
+   "4c (no Green) Reanimator",
+   "Dimir Reanimator",
+   "Golgari Reanimator",
+   "Grixis Reanimator",
+   "Jund Reanimator",
+   "Mardu Reanimator",
+   "Rakdos Reanimator",
+   "Sultai Reanimator"
+  ],
+  "Stoneblade": [
+   "Azorius Stoneblade",
+   "Esper Stoneblade",
+   "Jeskai Stoneblade"
+  ],
+  "Stompy": [
+   "4c (no Blue) Stompy",
+   "Boros Stompy",
+   "Jund Stompy",
+   "Mardu Stompy",
+   "Rakdos Stompy",
+   "Red Stompy"
+  ],
+  "Delver": [
+   "Dimir Delver",
+   "Esper Delver",
+   "Grixis Delver",
+   "Izzet Delver"
+  ],
+  "Midrange": [
+   "4c (no Red) Midrange",
+   "Azorius Midrange",
+   "Black Midrange",
+   "Dimir Midrange",
+   "Esper Midrange",
+   "Grixis Midrange",
+   "Izzet Midrange",
+   "Jeskai Midrange",
+   "Sultai Midrange"
+  ],
+  "Energy": [
+   "Boros Energy",
+   "Mardu Energy"
+  ],
+  "Infect": [
+   "Bant Infect",
+   "Simic Infect"
+  ],
+  "Cradle Control": [
+   "4c (no Red) Cradle Control",
+   "Cradle Control",
+   "Golgari Cradle Control"
+  ]
+ },
+ "scenarios": [
+  {
+   "name": "baseline-repeat",
+   "class": "check",
+   "relabelled": 0,
+   "removed": 0,
+   "eligible": 85,
+   "performance_leader": [
+    "Necro Storm",
+    0.575
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 1.0,
+    "floor": 1.0
+   },
+   "max_abs_change_common": {
+    "performance": 0.0,
+    "floor": 0.0
+   },
+   "worst_opponent_changed_common": 0,
+   "common": 85
+  },
+  {
+   "name": "unknown: lists removed",
+   "class": "unknown",
+   "relabelled": 0,
+   "removed": 855,
+   "eligible": 86,
+   "performance_leader": [
+    "Necro Storm",
+    0.5729
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4699,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.9955,
+    "floor": 0.9939
+   },
+   "max_abs_change_common": {
+    "performance": 0.0128,
+    "floor": 0.0247
+   },
+   "worst_opponent_changed_common": 2,
+   "common": 85
+  },
+  {
+   "name": "conflict: lists removed",
+   "class": "conflict",
+   "relabelled": 0,
+   "removed": 1231,
+   "eligible": 85,
+   "performance_leader": [
+    "Necro Storm",
+    0.5758
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4785,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9996,
+    "floor": 0.9992
+   },
+   "max_abs_change_common": {
+    "performance": 0.0047,
+    "floor": 0.0064
+   },
+   "worst_opponent_changed_common": 0,
+   "common": 85
+  },
+  {
+   "name": "conflict: resolved to first-named deck",
+   "class": "conflict",
+   "relabelled": 1231,
+   "removed": 0,
+   "eligible": 86,
+   "performance_leader": [
+    "Necro Storm",
+    0.5698
+   ],
+   "floor_leader": [
+    "Dimir Reanimator",
+    0.4618,
+    "Dimir Tempo"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": true,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 2,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9701,
+    "floor": 0.9904
+   },
+   "max_abs_change_common": {
+    "performance": 0.0664,
+    "floor": 0.0509
+   },
+   "worst_opponent_changed_common": 10,
+   "common": 85
+  },
+  {
+   "name": "conflict: resolved to second-named deck",
+   "class": "conflict",
+   "relabelled": 1231,
+   "removed": 0,
+   "eligible": 88,
+   "performance_leader": [
+    "Necro Storm",
+    0.5652
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4747,
+    "Post"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.9954,
+    "floor": 0.9404
+   },
+   "max_abs_change_common": {
+    "performance": 0.0337,
+    "floor": 0.1291
+   },
+   "worst_opponent_changed_common": 8,
+   "common": 85
+  },
+  {
+   "name": "fallback: lists relabelled Unknown",
+   "class": "fallback",
+   "relabelled": 10174,
+   "removed": 0,
+   "eligible": 70,
+   "performance_leader": [
+    "Necro Storm",
+    0.5778
+   ],
+   "floor_leader": [
+    "Dimir Reanimator",
+    0.4618,
+    "Dimir Tempo"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": true,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": null,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 3
+   },
+   "spearman_common": {
+    "performance": 0.9705,
+    "floor": 0.9645
+   },
+   "max_abs_change_common": {
+    "performance": 0.0303,
+    "floor": 0.0467
+   },
+   "worst_opponent_changed_common": 13,
+   "common": 70
+  },
+  {
+   "name": "fallback: lists removed",
+   "class": "fallback",
+   "relabelled": 0,
+   "removed": 10174,
+   "eligible": 73,
+   "performance_leader": [
+    "Cradle Control",
+    0.5777
+   ],
+   "floor_leader": [
+    "Dimir Reanimator",
+    0.4617,
+    "Dimir Tempo"
+   ],
+   "performance_leader_changed": true,
+   "floor_leader_changed": true,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 2,
+   "rank_of_baseline_floor_leader": null,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 2
+   },
+   "spearman_common": {
+    "performance": 0.9312,
+    "floor": 0.952
+   },
+   "max_abs_change_common": {
+    "performance": 0.0383,
+    "floor": 0.0477
+   },
+   "worst_opponent_changed_common": 15,
+   "common": 70
+  },
+  {
+   "name": "fallback: colour prefix dropped (one unit per pile)",
+   "class": "fallback",
+   "relabelled": 10174,
+   "removed": 0,
+   "eligible": 76,
+   "performance_leader": [
+    "Necro Storm",
+    0.5749
+   ],
+   "floor_leader": [
+    "Dimir Reanimator",
+    0.4618,
+    "Dimir Tempo"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": true,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": null,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 3
+   },
+   "spearman_common": {
+    "performance": 0.9726,
+    "floor": 0.9639
+   },
+   "max_abs_change_common": {
+    "performance": 0.0363,
+    "floor": 0.0467
+   },
+   "worst_opponent_changed_common": 13,
+   "common": 70
+  },
+  {
+   "name": "split: Azorius Midrange",
+   "class": "split",
+   "relabelled": 981,
+   "removed": 0,
+   "eligible": 87,
+   "performance_leader": [
+    "Necro Storm",
+    0.5813
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.999,
+    "floor": 0.9999
+   },
+   "max_abs_change_common": {
+    "performance": 0.0063,
+    "floor": 0.0033
+   },
+   "worst_opponent_changed_common": 2,
+   "common": 84
+  },
+  {
+   "name": "split: Blue Artifacts",
+   "class": "split",
+   "relabelled": 2302,
+   "removed": 0,
+   "eligible": 89,
+   "performance_leader": [
+    "Necro Storm",
+    0.573
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4747,
+    "Post"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9965,
+    "floor": 0.9855
+   },
+   "max_abs_change_common": {
+    "performance": 0.011,
+    "floor": 0.0584
+   },
+   "worst_opponent_changed_common": 8,
+   "common": 84
+  },
+  {
+   "name": "split: Death & Taxes",
+   "class": "split",
+   "relabelled": 2201,
+   "removed": 0,
+   "eligible": 87,
+   "performance_leader": [
+    "Necro Storm",
+    0.5743
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.999,
+    "floor": 0.997
+   },
+   "max_abs_change_common": {
+    "performance": 0.0057,
+    "floor": 0.0203
+   },
+   "worst_opponent_changed_common": 4,
+   "common": 84
+  },
+  {
+   "name": "split: Dimir Tempo",
+   "class": "split",
+   "relabelled": 3919,
+   "removed": 0,
+   "eligible": 86,
+   "performance_leader": [
+    "Necro Storm",
+    0.5726
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 3
+   },
+   "spearman_common": {
+    "performance": 0.9949,
+    "floor": 0.9736
+   },
+   "max_abs_change_common": {
+    "performance": 0.0153,
+    "floor": 0.0819
+   },
+   "worst_opponent_changed_common": 11,
+   "common": 84
+  },
+  {
+   "name": "split: Doomsday",
+   "class": "split",
+   "relabelled": 2582,
+   "removed": 0,
+   "eligible": 87,
+   "performance_leader": [
+    "Necro Storm",
+    0.5749
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9989,
+    "floor": 0.9952
+   },
+   "max_abs_change_common": {
+    "performance": 0.0055,
+    "floor": 0.0367
+   },
+   "worst_opponent_changed_common": 7,
+   "common": 84
+  },
+  {
+   "name": "split: Eldrazi",
+   "class": "split",
+   "relabelled": 3232,
+   "removed": 0,
+   "eligible": 87,
+   "performance_leader": [
+    "Necro Storm",
+    0.5743
+   ],
+   "floor_leader": [
+    "Dimir Reanimator",
+    0.4618,
+    "Dimir Tempo"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": true,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 2,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 3
+   },
+   "spearman_common": {
+    "performance": 0.9979,
+    "floor": 0.9852
+   },
+   "max_abs_change_common": {
+    "performance": 0.0099,
+    "floor": 0.0513
+   },
+   "worst_opponent_changed_common": 12,
+   "common": 84
+  },
+  {
+   "name": "split: Izzet Delver",
+   "class": "split",
+   "relabelled": 2729,
+   "removed": 0,
+   "eligible": 87,
+   "performance_leader": [
+    "Necro Storm",
+    0.5742
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.9993,
+    "floor": 0.9973
+   },
+   "max_abs_change_common": {
+    "performance": 0.0023,
+    "floor": 0.0267
+   },
+   "worst_opponent_changed_common": 2,
+   "common": 84
+  },
+  {
+   "name": "split: Jeskai Midrange",
+   "class": "split",
+   "relabelled": 1233,
+   "removed": 0,
+   "eligible": 86,
+   "performance_leader": [
+    "Necro Storm",
+    0.5753
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.9996,
+    "floor": 1.0
+   },
+   "max_abs_change_common": {
+    "performance": 0.0023,
+    "floor": 0.0
+   },
+   "worst_opponent_changed_common": 0,
+   "common": 84
+  },
+  {
+   "name": "split: Lands",
+   "class": "split",
+   "relabelled": 2523,
+   "removed": 0,
+   "eligible": 88,
+   "performance_leader": [
+    "Necro Storm",
+    0.5709
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9685,
+    "floor": 0.9618
+   },
+   "max_abs_change_common": {
+    "performance": 0.1032,
+    "floor": 0.1093
+   },
+   "worst_opponent_changed_common": 7,
+   "common": 85
+  },
+  {
+   "name": "split: Red Stompy",
+   "class": "split",
+   "relabelled": 2227,
+   "removed": 0,
+   "eligible": 87,
+   "performance_leader": [
+    "Necro Storm",
+    0.5743
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9999,
+    "floor": 0.997
+   },
+   "max_abs_change_common": {
+    "performance": 0.0008,
+    "floor": 0.0483
+   },
+   "worst_opponent_changed_common": 3,
+   "common": 84
+  },
+  {
+   "name": "split: Show and Tell",
+   "class": "split",
+   "relabelled": 3608,
+   "removed": 0,
+   "eligible": 86,
+   "performance_leader": [
+    "Necro Storm",
+    0.5823
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.9946,
+    "floor": 0.9986
+   },
+   "max_abs_change_common": {
+    "performance": 0.0103,
+    "floor": 0.0127
+   },
+   "worst_opponent_changed_common": 4,
+   "common": 84
+  },
+  {
+   "name": "split: Smallpox",
+   "class": "split",
+   "relabelled": 550,
+   "removed": 0,
+   "eligible": 86,
+   "performance_leader": [
+    "Necro Storm",
+    0.5744
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.998,
+    "floor": 0.9993
+   },
+   "max_abs_change_common": {
+    "performance": 0.0067,
+    "floor": 0.0078
+   },
+   "worst_opponent_changed_common": 0,
+   "common": 84
+  },
+  {
+   "name": "split: all splittable decks at once",
+   "class": "split-all",
+   "relabelled": 28087,
+   "removed": 0,
+   "eligible": 108,
+   "performance_leader": [
+    "Necro Storm",
+    0.578
+   ],
+   "floor_leader": [
+    "4c (no Blue) Stompy",
+    0.4581,
+    "Izzet Delver [Delver of Secrets]"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": true,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 4,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 2
+   },
+   "spearman_common": {
+    "performance": 0.9498,
+    "floor": 0.8876
+   },
+   "max_abs_change_common": {
+    "performance": 0.1046,
+    "floor": 0.1093
+   },
+   "worst_opponent_changed_common": 42,
+   "common": 74
+  },
+  {
+   "name": "merge: Cradle Control (4c (no Red) Cradle Control, Cradle Control, Golgari Cradle Control)",
+   "class": "merge",
+   "relabelled": 1206,
+   "removed": 0,
+   "eligible": 83,
+   "performance_leader": [
+    "Necro Storm",
+    0.5744
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4747,
+    "Post"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.996,
+    "floor": 0.9722
+   },
+   "max_abs_change_common": {
+    "performance": 0.0157,
+    "floor": 0.0491
+   },
+   "worst_opponent_changed_common": 7,
+   "common": 82
+  },
+  {
+   "name": "merge: Delver (Dimir Delver, Esper Delver, Grixis Delver, Izzet Delver)",
+   "class": "merge",
+   "relabelled": 4772,
+   "removed": 0,
+   "eligible": 82,
+   "performance_leader": [
+    "Necro Storm",
+    0.5708
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.9913,
+    "floor": 0.9374
+   },
+   "max_abs_change_common": {
+    "performance": 0.0144,
+    "floor": 0.0742
+   },
+   "worst_opponent_changed_common": 11,
+   "common": 81
+  },
+  {
+   "name": "merge: Energy (Boros Energy, Mardu Energy)",
+   "class": "merge",
+   "relabelled": 2191,
+   "removed": 0,
+   "eligible": 84,
+   "performance_leader": [
+    "Necro Storm",
+    0.564
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.9969,
+    "floor": 0.9817
+   },
+   "max_abs_change_common": {
+    "performance": 0.0121,
+    "floor": 0.0435
+   },
+   "worst_opponent_changed_common": 10,
+   "common": 83
+  },
+  {
+   "name": "merge: Infect (Bant Infect, Simic Infect)",
+   "class": "merge",
+   "relabelled": 169,
+   "removed": 0,
+   "eligible": 84,
+   "performance_leader": [
+    "Necro Storm",
+    0.5751
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 1.0,
+    "floor": 1.0
+   },
+   "max_abs_change_common": {
+    "performance": 0.0001,
+    "floor": 0.0
+   },
+   "worst_opponent_changed_common": 1,
+   "common": 83
+  },
+  {
+   "name": "merge: Midrange (4c (no Red) Midrange, Azorius Midrange, Black Midrange, Dimir Midrange, Esper Midrange, Grixis Midrange, Izzet Midrange, Jeskai Midrange, Sultai Midrange)",
+   "class": "merge",
+   "relabelled": 5173,
+   "removed": 0,
+   "eligible": 77,
+   "performance_leader": [
+    "Necro Storm",
+    0.5763
+   ],
+   "floor_leader": [
+    "Dimir Reanimator",
+    0.4618,
+    "Dimir Tempo"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": true,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": true
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": null,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9869,
+    "floor": 0.9888
+   },
+   "max_abs_change_common": {
+    "performance": 0.0155,
+    "floor": 0.0398
+   },
+   "worst_opponent_changed_common": 8,
+   "common": 76
+  },
+  {
+   "name": "merge: Reanimator (4c (no Green) Reanimator, Dimir Reanimator, Golgari Reanimator, Grixis Reanimator, Jund Reanimator, Mardu Reanimator, Rakdos Reanimator, Sultai Reanimator)",
+   "class": "merge",
+   "relabelled": 7882,
+   "removed": 0,
+   "eligible": 78,
+   "performance_leader": [
+    "Necro Storm",
+    0.5754
+   ],
+   "floor_leader": [
+    "Creative combo",
+    0.4797,
+    "Burn"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": true,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 2,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9993,
+    "floor": 0.9908
+   },
+   "max_abs_change_common": {
+    "performance": 0.0035,
+    "floor": 0.1149
+   },
+   "worst_opponent_changed_common": 1,
+   "common": 77
+  },
+  {
+   "name": "merge: Stompy (4c (no Blue) Stompy, Boros Stompy, Jund Stompy, Mardu Stompy, Rakdos Stompy, Red Stompy)",
+   "class": "merge",
+   "relabelled": 3499,
+   "removed": 0,
+   "eligible": 80,
+   "performance_leader": [
+    "Necro Storm",
+    0.5754
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9995,
+    "floor": 0.993
+   },
+   "max_abs_change_common": {
+    "performance": 0.0019,
+    "floor": 0.0302
+   },
+   "worst_opponent_changed_common": 4,
+   "common": 79
+  },
+  {
+   "name": "merge: Stoneblade (Azorius Stoneblade, Esper Stoneblade, Jeskai Stoneblade)",
+   "class": "merge",
+   "relabelled": 642,
+   "removed": 0,
+   "eligible": 83,
+   "performance_leader": [
+    "Necro Storm",
+    0.5672
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.999,
+    "floor": 0.9995
+   },
+   "max_abs_change_common": {
+    "performance": 0.0078,
+    "floor": 0.0071
+   },
+   "worst_opponent_changed_common": 0,
+   "common": 82
+  },
+  {
+   "name": "merge: Tempo (Dimir Tempo, Grixis Tempo)",
+   "class": "merge",
+   "relabelled": 4298,
+   "removed": 0,
+   "eligible": 84,
+   "performance_leader": [
+    "Necro Storm",
+    0.5754
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.9997,
+    "floor": 0.9989
+   },
+   "max_abs_change_common": {
+    "performance": 0.0027,
+    "floor": 0.0208
+   },
+   "worst_opponent_changed_common": 7,
+   "common": 83
+  },
+  {
+   "name": "merge: curated family White creature",
+   "class": "merge",
+   "relabelled": 4514,
+   "removed": 0,
+   "eligible": 83,
+   "performance_leader": [
+    "Creative combo",
+    0.5632
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4747,
+    "Post"
+   ],
+   "performance_leader_changed": true,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 3,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9837,
+    "floor": 0.983
+   },
+   "max_abs_change_common": {
+    "performance": 0.0191,
+    "floor": 0.0311
+   },
+   "worst_opponent_changed_common": 13,
+   "common": 82
+  },
+  {
+   "name": "merge: all base-name families at once",
+   "class": "merge-all",
+   "relabelled": 29832,
+   "removed": 0,
+   "eligible": 55,
+   "performance_leader": [
+    "Creative combo",
+    0.5654
+   ],
+   "floor_leader": [
+    "Creative combo",
+    0.4797,
+    "Burn"
+   ],
+   "performance_leader_changed": true,
+   "floor_leader_changed": true,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": true
+   },
+   "rank_of_baseline_performance_leader": 3,
+   "rank_of_baseline_floor_leader": null,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 1
+   },
+   "spearman_common": {
+    "performance": 0.9766,
+    "floor": 0.8279
+   },
+   "max_abs_change_common": {
+    "performance": 0.0262,
+    "floor": 0.1149
+   },
+   "worst_opponent_changed_common": 23,
+   "common": 46
+  },
+  {
+   "name": "noise: 2% of lists to Unknown, seed 1",
+   "class": "noise-unknown-2",
+   "relabelled": 1683,
+   "removed": 0,
+   "eligible": 84,
+   "performance_leader": [
+    "Creative combo",
+    0.5652
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": true,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 2,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9932,
+    "floor": 0.9771
+   },
+   "max_abs_change_common": {
+    "performance": 0.0166,
+    "floor": 0.0301
+   },
+   "worst_opponent_changed_common": 11,
+   "common": 84
+  },
+  {
+   "name": "noise: 2% of lists to a same-base sibling, seed 1",
+   "class": "noise-sibling-2",
+   "relabelled": 534,
+   "removed": 0,
+   "eligible": 84,
+   "performance_leader": [
+    "Necro Storm",
+    0.5757
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4737,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.995,
+    "floor": 0.9781
+   },
+   "max_abs_change_common": {
+    "performance": 0.0114,
+    "floor": 0.0278
+   },
+   "worst_opponent_changed_common": 7,
+   "common": 84
+  },
+  {
+   "name": "noise: 2% of lists to Unknown, seed 2",
+   "class": "noise-unknown-2",
+   "relabelled": 1598,
+   "removed": 0,
+   "eligible": 82,
+   "performance_leader": [
+    "Necro Storm",
+    0.5788
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.986,
+    "floor": 0.9467
+   },
+   "max_abs_change_common": {
+    "performance": 0.0248,
+    "floor": 0.0518
+   },
+   "worst_opponent_changed_common": 11,
+   "common": 82
+  },
+  {
+   "name": "noise: 2% of lists to a same-base sibling, seed 2",
+   "class": "noise-sibling-2",
+   "relabelled": 574,
+   "removed": 0,
+   "eligible": 85,
+   "performance_leader": [
+    "Necro Storm",
+    0.5759
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4713,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9808,
+    "floor": 0.9789
+   },
+   "max_abs_change_common": {
+    "performance": 0.0473,
+    "floor": 0.051
+   },
+   "worst_opponent_changed_common": 8,
+   "common": 85
+  },
+  {
+   "name": "noise: 2% of lists to Unknown, seed 3",
+   "class": "noise-unknown-2",
+   "relabelled": 1619,
+   "removed": 0,
+   "eligible": 85,
+   "performance_leader": [
+    "Necro Storm",
+    0.567
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4753,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9943,
+    "floor": 0.9619
+   },
+   "max_abs_change_common": {
+    "performance": 0.0191,
+    "floor": 0.0348
+   },
+   "worst_opponent_changed_common": 12,
+   "common": 85
+  },
+  {
+   "name": "noise: 2% of lists to a same-base sibling, seed 3",
+   "class": "noise-sibling-2",
+   "relabelled": 571,
+   "removed": 0,
+   "eligible": 85,
+   "performance_leader": [
+    "Necro Storm",
+    0.5719
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4702,
+    "Post"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 3
+   },
+   "spearman_common": {
+    "performance": 0.975,
+    "floor": 0.9628
+   },
+   "max_abs_change_common": {
+    "performance": 0.0484,
+    "floor": 0.051
+   },
+   "worst_opponent_changed_common": 11,
+   "common": 85
+  },
+  {
+   "name": "noise: 5% of lists to Unknown, seed 1",
+   "class": "noise-unknown-5",
+   "relabelled": 4144,
+   "removed": 0,
+   "eligible": 84,
+   "performance_leader": [
+    "Creative combo",
+    0.5663
+   ],
+   "floor_leader": [
+    "Dimir Reanimator",
+    0.4631,
+    "Painter"
+   ],
+   "performance_leader_changed": true,
+   "floor_leader_changed": true,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 4,
+   "rank_of_baseline_floor_leader": 2,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 5
+   },
+   "spearman_common": {
+    "performance": 0.9656,
+    "floor": 0.9467
+   },
+   "max_abs_change_common": {
+    "performance": 0.0246,
+    "floor": 0.0502
+   },
+   "worst_opponent_changed_common": 22,
+   "common": 84
+  },
+  {
+   "name": "noise: 5% of lists to a same-base sibling, seed 1",
+   "class": "noise-sibling-5",
+   "relabelled": 1348,
+   "removed": 0,
+   "eligible": 87,
+   "performance_leader": [
+    "Necro Storm",
+    0.5691
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4733,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9735,
+    "floor": 0.9398
+   },
+   "max_abs_change_common": {
+    "performance": 0.0351,
+    "floor": 0.0485
+   },
+   "worst_opponent_changed_common": 18,
+   "common": 85
+  },
+  {
+   "name": "noise: 5% of lists to Unknown, seed 2",
+   "class": "noise-unknown-5",
+   "relabelled": 3996,
+   "removed": 0,
+   "eligible": 81,
+   "performance_leader": [
+    "Necro Storm",
+    0.5761
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.474,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9728,
+    "floor": 0.9271
+   },
+   "max_abs_change_common": {
+    "performance": 0.0409,
+    "floor": 0.0518
+   },
+   "worst_opponent_changed_common": 22,
+   "common": 81
+  },
+  {
+   "name": "noise: 5% of lists to a same-base sibling, seed 2",
+   "class": "noise-sibling-5",
+   "relabelled": 1442,
+   "removed": 0,
+   "eligible": 85,
+   "performance_leader": [
+    "Necro Storm",
+    0.5649
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4733,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 3
+   },
+   "spearman_common": {
+    "performance": 0.9752,
+    "floor": 0.9268
+   },
+   "max_abs_change_common": {
+    "performance": 0.0326,
+    "floor": 0.0714
+   },
+   "worst_opponent_changed_common": 20,
+   "common": 83
+  },
+  {
+   "name": "noise: 5% of lists to Unknown, seed 3",
+   "class": "noise-unknown-5",
+   "relabelled": 4019,
+   "removed": 0,
+   "eligible": 83,
+   "performance_leader": [
+    "Necro Storm",
+    0.5863
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.474,
+    "Bant Infect"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 3
+   },
+   "spearman_common": {
+    "performance": 0.985,
+    "floor": 0.9349
+   },
+   "max_abs_change_common": {
+    "performance": 0.0197,
+    "floor": 0.0504
+   },
+   "worst_opponent_changed_common": 21,
+   "common": 83
+  },
+  {
+   "name": "noise: 5% of lists to a same-base sibling, seed 3",
+   "class": "noise-sibling-5",
+   "relabelled": 1438,
+   "removed": 0,
+   "eligible": 85,
+   "performance_leader": [
+    "Cradle Control",
+    0.5668
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4759,
+    "Eldrazi"
+   ],
+   "performance_leader_changed": true,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 2,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9569,
+    "floor": 0.95
+   },
+   "max_abs_change_common": {
+    "performance": 0.0472,
+    "floor": 0.0389
+   },
+   "worst_opponent_changed_common": 24,
+   "common": 83
+  },
+  {
+   "name": "noise: 10% of lists to Unknown, seed 1",
+   "class": "noise-unknown-10",
+   "relabelled": 8196,
+   "removed": 0,
+   "eligible": 80,
+   "performance_leader": [
+    "Necro Storm",
+    0.5741
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.454,
+    "Eldrazi"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9451,
+    "floor": 0.9021
+   },
+   "max_abs_change_common": {
+    "performance": 0.0287,
+    "floor": 0.0574
+   },
+   "worst_opponent_changed_common": 31,
+   "common": 80
+  },
+  {
+   "name": "noise: 10% of lists to a same-base sibling, seed 1",
+   "class": "noise-sibling-10",
+   "relabelled": 2752,
+   "removed": 0,
+   "eligible": 85,
+   "performance_leader": [
+    "Cradle Control",
+    0.5649
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4781,
+    "Cradle Control"
+   ],
+   "performance_leader_changed": true,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 2,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9479,
+    "floor": 0.911
+   },
+   "max_abs_change_common": {
+    "performance": 0.0443,
+    "floor": 0.0683
+   },
+   "worst_opponent_changed_common": 26,
+   "common": 83
+  },
+  {
+   "name": "noise: 10% of lists to Unknown, seed 2",
+   "class": "noise-unknown-10",
+   "relabelled": 8031,
+   "removed": 0,
+   "eligible": 80,
+   "performance_leader": [
+    "Necro Storm",
+    0.601
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4601,
+    "Eldrazi"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 4
+   },
+   "spearman_common": {
+    "performance": 0.9343,
+    "floor": 0.8989
+   },
+   "max_abs_change_common": {
+    "performance": 0.0656,
+    "floor": 0.0679
+   },
+   "worst_opponent_changed_common": 37,
+   "common": 80
+  },
+  {
+   "name": "noise: 10% of lists to a same-base sibling, seed 2",
+   "class": "noise-sibling-10",
+   "relabelled": 2899,
+   "removed": 0,
+   "eligible": 86,
+   "performance_leader": [
+    "Cradle Control",
+    0.5706
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4779,
+    "Eldrazi"
+   ],
+   "performance_leader_changed": true,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 3,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 3
+   },
+   "spearman_common": {
+    "performance": 0.9332,
+    "floor": 0.8228
+   },
+   "max_abs_change_common": {
+    "performance": 0.0549,
+    "floor": 0.1069
+   },
+   "worst_opponent_changed_common": 27,
+   "common": 83
+  },
+  {
+   "name": "noise: 10% of lists to Unknown, seed 3",
+   "class": "noise-unknown-10",
+   "relabelled": 7930,
+   "removed": 0,
+   "eligible": 81,
+   "performance_leader": [
+    "Necro Storm",
+    0.5763
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4726,
+    "Bant Infect"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 5,
+    "floor": 3
+   },
+   "spearman_common": {
+    "performance": 0.9495,
+    "floor": 0.8815
+   },
+   "max_abs_change_common": {
+    "performance": 0.0508,
+    "floor": 0.063
+   },
+   "worst_opponent_changed_common": 29,
+   "common": 81
+  },
+  {
+   "name": "noise: 10% of lists to a same-base sibling, seed 3",
+   "class": "noise-sibling-10",
+   "relabelled": 2908,
+   "removed": 0,
+   "eligible": 87,
+   "performance_leader": [
+    "Necro Storm",
+    0.5657
+   ],
+   "floor_leader": [
+    "4c (no Red) Midrange",
+    0.4647,
+    "Ruby Storm"
+   ],
+   "performance_leader_changed": false,
+   "floor_leader_changed": false,
+   "baseline_leader_was_relabelled": {
+    "performance": false,
+    "floor": false
+   },
+   "rank_of_baseline_performance_leader": 1,
+   "rank_of_baseline_floor_leader": 1,
+   "baseline_top5_kept": {
+    "performance": 4,
+    "floor": 2
+   },
+   "spearman_common": {
+    "performance": 0.9043,
+    "floor": 0.8912
+   },
+   "max_abs_change_common": {
+    "performance": 0.0969,
+    "floor": 0.099
+   },
+   "worst_opponent_changed_common": 32,
+   "common": 84
+  }
+ ],
+ "by_class": {
+  "unknown": {
+   "scenarios": 1,
+   "performance_leader_changed": 0,
+   "floor_leader_changed": 0
+  },
+  "conflict": {
+   "scenarios": 3,
+   "performance_leader_changed": 0,
+   "floor_leader_changed": 1
+  },
+  "fallback": {
+   "scenarios": 3,
+   "performance_leader_changed": 1,
+   "floor_leader_changed": 3
+  },
+  "split": {
+   "scenarios": 12,
+   "performance_leader_changed": 0,
+   "floor_leader_changed": 1
+  },
+  "split-all": {
+   "scenarios": 1,
+   "performance_leader_changed": 0,
+   "floor_leader_changed": 1
+  },
+  "merge": {
+   "scenarios": 10,
+   "performance_leader_changed": 1,
+   "floor_leader_changed": 2
+  },
+  "merge-all": {
+   "scenarios": 1,
+   "performance_leader_changed": 1,
+   "floor_leader_changed": 1
+  },
+  "noise-unknown": {
+   "scenarios": 9,
+   "performance_leader_changed": 2,
+   "floor_leader_changed": 1
+  },
+  "noise-sibling": {
+   "scenarios": 9,
+   "performance_leader_changed": 3,
+   "floor_leader_changed": 0
+  }
+ }
+}
