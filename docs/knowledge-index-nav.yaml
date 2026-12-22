@@ -1,12 +1,16 @@
 # Auto-generated. DO NOT EDIT BY HAND. Run /knowledge-index (scripts/gen_knowledge_index.py) to regenerate.
 schema_version: 3
-generated_at: '2026-09-06T00:16:17Z'
+generated_at: '2026-12-22T21:33:55Z'
 generated_from: frontmatter
-total_docs: 33
+total_docs: 36
 by_kind:
-  planning: 8
-  research: 25
+  planning: 9
+  research: 27
 recent:
+- path: docs/analysis/deck-rankings-methodology-review.md
+  title: Deck Rankings methodology review — where it stands and what to decide next
+  kind: planning
+  updated: '2026-12-22'
 - path: docs/ARCHITECTURE.md
   title: 'Architecture: legacy-engine'
   kind: planning
@@ -43,6 +47,9 @@ recent:
   title: 'Parent: Ingestion + Archetype-Parser Data Contracts for legacy-engine'
   kind: research
   updated: '2026-05-29'
-load_bearing: []
+load_bearing:
+- path: docs/analysis/deck-rankings-methodology-review.md
+  title: Deck Rankings methodology review — where it stands and what to decide next
+  kind: planning
 full_index_path: docs/knowledge-index.yaml
 detail_index_path: docs/knowledge-index-detail.yaml

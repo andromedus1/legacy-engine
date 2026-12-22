@@ -1,5 +1,5 @@
 # Auto-generated. DO NOT EDIT BY HAND. Run /knowledge-index (scripts/gen_knowledge_index.py) to regenerate.
-generated_at: '2026-09-06T00:16:17Z'
+generated_at: '2026-12-22T21:33:55Z'
 generated_from: frontmatter
 schema_version: 2
 documents:
@@ -192,6 +192,33 @@ documents:
       no phase publishes a method.
     - The generated page is disposable. Edit the tracked script or template, then
       regenerate decks/deck-rankings.html; do not hand-edit the output.
+  docs/analysis/deck-rankings-methodology-review.md:
+    summary: 'Entry point to the December 2026 methodology review of Deck Rankings,
+      deck grouping and
+
+      history windows. Round 1 of 5 ended "awaiting change": nine major findings,
+      five design
+
+      items filed, nothing built. The next session reviews the findings and decides
+      what to
+
+      build first.
+
+      '
+    decisions:
+    - Next session starts by reviewing the findings below and choosing which of the
+      five design items to design and build first; no item is authorised beyond design.
+    - The method, the page and the sealed benchmark artifacts are unchanged by the
+      review. Every remedy goes through feature design and a pull request.
+    - Both published priorities (performance and matchup floor) are kept for now;
+      the field model is retained.
+    - 'Stated limits accepted without remedy: floor call not checkable against later
+      results (METH-006), player mix (010), results-dependent pairing (011), pre-boundary
+      values (015), uncalibrated boundary detection (016, calibration study deferred).'
+    - Whether the pairing layer improves on a deck's pooled record (METH-009) is unresolved;
+      no design may assume either answer.
+    - The review record in .work/ owns findings, decisions and assessments; this page
+      only points to it.
   docs/analysis/doomsday-variant-rankings.md:
     summary: 'Runbook for decks/doomsday-variant-rankings.html, a self-contained comparison
       of
@@ -1964,3 +1991,46 @@ documents:
       that needed verification at their consumption seams.
     - Findings were follow-up work for the orchestrator; the review performed no reverts
       or substrate mutations.
+  docs/reviews/2026-12-19-methodology-review-completeness-challenge-1.md:
+    summary: 'Staged blind completeness challenge for methodology review methodology-review-deck-rankings-taxonomy-eras.
+      A fresh Codex session on gpt-6.3-astra listed approach families blind (stage
+      1), compared them with the domain map and draft sample (stage 2), then judged
+      empty dimension cells and held-out families (stage 3). Verbatim challenger output;
+      adjudication lives in the review''s loop record.
+
+      '
+    key_findings:
+    - 'The challenger recorded 70 entries blind: 27 without a counterpart on the map,
+      19 on the map but unsampled, 24 sampled.'
+    - Absences concentrate on the observation process behind published results, the
+      field a competitor actually encounters, pilot effects, history mechanisms that
+      survive a change, abstention and deferral, and evaluation that separates error
+      sources.
+    - One of four held-out project families, ranking by probability of being best,
+      was absent from the map; the challenger's blind list contained it.
+    - The challenger judged the exclusion of approaches without a pairwise layer circular,
+      and the stated reasons for excluding dynamical rankings and bounded-depth reasoning
+      unsound.
+    - Counts are observed counts under one challenger and one frame; they support
+      no estimate of the total number of families.
+  docs/reviews/2026-12-20-methodology-review-completeness-challenge-2.md:
+    summary: 'Second staged blind completeness challenge for methodology review methodology-review-deck-rankings-taxonomy-eras,
+      by a fresh Codex session on gpt-6.3-astra with a different cue. Verbatim challenger
+      output for the blind list (stage 1), the comparison with the refreshed map and
+      sample revision 2 (stage 2), and the judgement of uncovered values and held-out
+      families (stage 3). Adjudication lives in the review''s loop record.
+
+      '
+    key_findings:
+    - 'The challenger recorded 88 entries blind: 8 without a counterpart on the refreshed
+      map (7 after merging), 24 on the map but unsampled, 56 sampled.'
+    - The first challenge found 27 of 70 entries absent from the map; after the refresh
+      the second found 8 of 88. Both are observed counts from single challengers and
+      support no estimate of a total.
+    - The pushed second pass still produced four map gaps after merging, so a quiet
+      pass was not reached.
+    - All four held-out project families were recovered at least partly by both the
+      blind list and the refreshed map.
+    - 'The challenger advised revising the sample before commissioning: several exclusions
+      marked ''already the current method'' hide untested variants, and feasibility
+      exclusions were applied inconsistently.'
