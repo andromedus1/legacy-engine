@@ -1,0 +1,18 @@
+# References — boundaries specialist (block 3200-3299)
+
+3201. **mac3-bound-li-bt-cpd** — Li, Wang, Rinaldo, Detecting Abrupt Changes in Sequential Pairwise Comparison Data (arXiv 2205.12431v2; NeurIPS 2022), fetched 2026-12-21. Source: https://arxiv.org/pdf/2205.12431
+3202. **mac3-bound-han-pscare** — Han and Lee, Change Point Detection in Pairwise Comparison Data with Covariates (arXiv 2408.13642v1), fetched 2026-12-21. Source: https://arxiv.org/pdf/2408.13642
+3203. **mac3-bound-ross-bernoulli-cpm** — Ross, Tasoulis, Adams, Sequential Monitoring of a Bernoulli Sequence when the Pre-change Parameter is Unknown (arXiv 1212.6020v1), fetched 2026-12-21. Source: https://arxiv.org/pdf/1212.6020
+3204. **mac3-bound-de-exact-cpd** — De and Mukherjee, Exact Tests for Offline Changepoint Detection in Multichannel Binary and Count Data with Application to Networks (arXiv 2008.09083), fetched 2026-12-21. Source: https://arxiv.org/pdf/2008.09083
+3205. **mac3-bound-vdburg-cpd** — van den Burg and Williams, An Evaluation of Change Point Detection Algorithms (arXiv 2003.06222v3; full-text extension of entry 401), fetched 2026-12-21. Source: https://arxiv.org/pdf/2003.06222
+3206. **mac3-bound-pesaran-window** — Pesaran and Timmermann, Selection of Estimation Window in the Presence of Breaks (working paper, January 2006; full-text extension of entry 405), fetched 2026-12-21. Source: https://rady.ucsd.edu/_files/faculty-research/timmermann/estimation-window.pdf
+3207. **mac3-bound-tian-spectral-dbt** — Tian and Shi, A Spectral Approach for the Dynamic Bradley-Terry Model (arXiv 2307.16642), fetched 2026-12-21. Source: https://arxiv.org/pdf/2307.16642
+3208. **mac3-bound-bong-dynamic-bt** — Bong, Li, Shrotriya, Rinaldo, Nonparametric Estimation in the Dynamic Bradley-Terry Model (AISTATS 2020; arXiv 2003.00083), fetched 2026-12-21. Source: https://arxiv.org/pdf/2003.00083
+3209. **mac3-bound-zhang-keegan-psi** — Zhang and Keegan, Characterizing disruptions in online gaming behavior following software patches (arXiv 2207.02736v1), fetched 2026-12-21. Source: https://arxiv.org/pdf/2207.02736
+3210. **mac3-bound-he-patch-hte** — He et al., Heterogeneous Effects of Software Patches in a Multiplayer Online Battle Arena Game (arXiv 2110.14632), fetched 2026-12-21. Source: https://arxiv.org/pdf/2110.14632
+3211. **mac3-bound-kica-lol-patches** — Kica et al., Nerfs, Buffs and Bugs: Analysis of the Impact of Patching on League of Legends (full-text extension of entry 407), fetched 2026-12-21. Source: https://web.cs.wpi.edu/~claypool/papers/lol-crawler/paper.pdf
+3212. **mac3-bound-peabody-meta-shift** — Peabody, Detecting Metagame Shifts in League of Legends Using Unsupervised Learning (MS thesis, University of New Orleans, 2018), fetched 2026-12-21. Source: https://www.cs.uky.edu/~sgware/reading/papers/peabody2018detecting.pdf
+3213. **mac3-bound-saravanan-ban-meta** — Saravanan and Guzdial, A Framework for Predicting the Impact of Game Balance Changes through Meta Discovery (arXiv 2409.07340), fetched 2026-12-21. Source: https://arxiv.org/pdf/2409.07340
+3214. **mac3-bound-anderson-ecpf** — Anderson, Koh, Dobbie, Bifet, Recurring Concept Meta-learning for Evolving Data Streams (arXiv 1905.08848), fetched 2026-12-21. Source: https://arxiv.org/pdf/1905.08848
+3215. **mac3-bound-tahmasbi-driftsurf** — Tahmasbi et al., DriftSurf: A Risk-competitive Learning Algorithm under Concept Drift (arXiv 2003.06508v2), fetched 2026-12-21. Source: https://arxiv.org/pdf/2003.06508
+3216. **mac3-bound-gowerwinter-window-dilemma** — Gower-Winter, Groen, Krempl, The Window Dilemma: Why Concept Drift Detection is Ill-Posed (full-text extension of entry 406), fetched 2026-12-21. Source: https://arxiv.org/pdf/2602.06456

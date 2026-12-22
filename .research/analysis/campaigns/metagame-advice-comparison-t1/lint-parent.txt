@@ -1,0 +1,49 @@
+
+## parent.md
+  [info] L325 [mac1-obs-kvarven-rrr]{1018} → reduced-substrate-attestation
+  [info] L391 [mac1-strat-palacios-minimax]{1314} → reduced-substrate-attestation
+  [info] L392 [mac1-strat-wooders-experience]{1316} → reduced-substrate-attestation
+  [info] L392 [mac1-strat-levitt-list-reiley]{1315} → reduced-substrate-attestation
+  [info] L397 [mac1-choice-demiguel-naive]{1217} → reduced-substrate-attestation
+  [info] L1028 [mac1-obs-cochrane-missing-results]{1016} → reduced-substrate-attestation
+  [info] L1032 [mac1-field-marketshare-naive-snippet]{1119} → reduced-substrate-attestation
+  [info] L1060 [mac1-obs-kvarven-rrr]{1018} → reduced-substrate-attestation
+  [info] L1062 [mac1-choice-demiguel-naive]{1217} → reduced-substrate-attestation
+  [info] L1063 [mac1-obs-cochrane-missing-results]{1016} → reduced-substrate-attestation
+  [info] L1064 [mac1-field-marketshare-naive-snippet]{1119} → reduced-substrate-attestation
+  [warn] L69 decimal-with-attribution: [mac1-hyg-choe-ramdas]{1511}, and for one paper on holdout reuse in multiclass benchmarks,
+  [warn] L105 version-number: a selected arm cut median bias from 0.61 to -0.18 yet had slightly higher median absolute
+  [warn] L112 decimal-with-attribution: affected 329 papers in 17 fields [mac1-hyg-kapoor-leakage]{1516}.
+  [warn] L120 version-number: between Day 1 and Day 2 sum to about 17.8, 13.5 and 5.0 percentage points at three events
+  [warn] L140 comparative-superlative: minimax regret [mac1-obs-manski-mmr]{1014}; a hybrid takes the worst case over the set and
+  [warn] L147 version-number: entrant share is 0.05 to 0.80 {inferred: arithmetic on the bound in
+  [warn] L342 decimal-with-attribution: [mac1-choice-akm-winners]{1202}; a platform paper says the no-adjustment view holds "only
+  [warn] L358 version-number: [mac1-dval-walsh-betting]{1401}. A calibration error of 0.2 caused zero payoff loss for a
+  [warn] L386 comparative-superlative: set.** The first optimises against the worst case in the set
+  [warn] L387 comparative-superlative: [mac1-obs-bgk-datadriven-sets]{1009}; the second minimises the worst distance from the
+  [warn] L399 decimal-with-attribution: the overfit", so every trial is to be reported [mac1-hyg-bailey-pbo]{1500}. A companion paper by
+  [warn] L403 comparative-superlative: 16. **Which rank measure?** One comparison judged a top-weighted gain measure the most reliable of six on a video game [
+  [warn] L424 version-number: - **Vintage.** Long-sample error statistics were insensitive (2.38 against 2.40) while
+  [warn] L485 version-number: evidence on resolution: a 95% sequence of (-0.00265, -0.00062) for a Brier difference over
+  [warn] L547 version-number: picks; widths of about 0.46 to 0.64 were reported even with assumptions when the observed
+  [warn] L600 version-number: others. Where the published fraction is small the bound is wide: it spans 0.05 to 0.80, a width of
+  [warn] L601 version-number: 0.75, in the illustration above; and in another field bounds were still 0.46 to 0.64 wide
+  [warn] L620 comparative-superlative: estimated field and one on the best worst pairing.
+  [warn] L645 comparative-superlative: [mac1-strat-hsreplay-gametheory]{1311} and a stated win rate the most-played deck would
+  [warn] L677 version-number: leader. Published sizes are 0.85, 1.03 and 1.54 standard deviations at three, four and ten
+  [warn] L678 version-number: equal options, falling to 0.21 at a separation of 2.0 for three
+  [warn] L706 comparative-superlative: among the most underplayed [mac1-strat-hsreplay-gametheory]{1311}.
+  [warn] L715 comparative-superlative: resamples of cells and shares; and, for the worst-pairing statistic, a check of how far a
+  [warn] L752 comparative-superlative: data's scale, the worst-case statistic, a claimed-against-realised record, mean against
+  [warn] L865 version-number: **Next evidence that would settle it.** Experiments V1 to V6 below cover paired replay of
+  [warn] L919 version-number: - **V1. Paired replay of rules at past dates.** Rebuild the field as of each date, have each
+  [warn] L923 version-number: - **V2. Power at the available sample.** Simulate pairs of methods with known score gaps
+  [warn] L926 version-number: - **V3. Agreement of scoring levels.** Rank configurations by rolling-origin probability
+  [warn] L927 version-number: score and by V1's decision score; examine discordant cases.
+  [warn] L928 version-number: - **V4. Vintage and leakage audit.** Re-score past forecasts from inputs and classifications
+  [warn] L931 version-number: - **V5. Trial count and holdout access.** Count configurations tried and confirmation-set
+  [warn] L933 version-number: - **V6. Withheld calls.** For the thresholds in R5, report both the error among calls made
+  [warn] L946 comparative-superlative: 5. Which window or decay gives the lowest held-out loss for next-event shares, and does it
+  [warn] L1060 comparative-superlative: corrections [mac1-obs-kvarven-rrr]{1018}, which is the only real-world leg of
+
+1 file(s) · 378 resolved/non-broken citation(s) · 0 broken · 0 thin · 34 pattern flag(s)

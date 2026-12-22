@@ -1,0 +1,31 @@
+---
+source_handle: mac1-obs-mcshane2016
+fetched: 2026-12-20
+source_url: https://faculty.ucmerced.edu/jvevea/classes/290_21/readings/week%2012/McShane%20et%20al%202016.pdf
+provenance: source-direct
+substrate_confidence: source-direct
+---
+# McShane, Böckenholt & Hansen 2016 — Adjusting for Publication Bias in Meta-Analysis: An Evaluation of Selection Methods and Some Cautionary Notes (Perspectives on Psychological Science 11(5):730-749)
+
+Read in full text: abstract, selection-method review (pp.731-734), modelling considerations (pp.735-736), simulation design and Simulations 1-3 (pp.736-742), discussion (pp.742-745). Appendices and supplemental material not read.
+
+## Summary
+Review and simulation evaluation (ground truth known by construction) of selection methods for result-dependent publication: Hedges 1984 (only significant results published), Iyengar-Greenhouse step/power weight functions, Hedges 1992/Vevea-Hedges multi-parameter weight functions, Copas-type models, and the p-curve and p-uniform estimators. The authors conclude selection methods are better used for sensitivity analysis than for a single ex-post adjusted estimate.
+
+## Key passages
+- Model structure (p.731): "The statistical model underlying selection methods consists of two components, a data model and a selection model." The selection model "describes the publication process" and "might specify that (a) only studies with results that are statistically significant are published ... or (c) studies with results that are not statistically significant ... are relatively less likely to be published".
+- Advantage claimed (p.732): explicit models "allow identifiability ... to be assessed" and estimation by maximum likelihood.
+- Weight-function parametrisation (p.733-734): Iyengar & Greenhouse introduced "a weight function approach that models the likelihood that a study with results that are not statistically significant is published relative to the likelihood that a study with results that are statistically significant is published", estimated from the data; models considered have "no more than three parameters": effect size, heterogeneity, and a weight parameter, which "can be well estimated with comparably little data (i.e., a relatively small number of studies)".
+- Complex weight functions (p.734): "these approaches can sometimes pose difficulties for estimation and interpretation (Hedges & Vevea, 2005); consequently, one recommendation ... is to use these approaches for sensitivity analysis (Copas, 2013; Vevea & Woods, 2005) rather than estimation."
+- Copas-type models (p.734): "In practice, it is not always possible to estimate all of the parameters of these models simultaneously; further, even when it is, the likelihood suggests that there is little information about the key parameters. Consequently, these methods are mostly used for sensitivity analysis".
+- Table 1 point 1 (p.732): publication bias biases the average effect "typically ... upward" and heterogeneity estimates "typically ... downward".
+- Heterogeneity (p.736): methods that assume homogeneity under significance-based selection "will, by Jensen's inequality ... produce upwardly biased estimates of the population average effect size"; heterogeneity estimates from standard methods "are generally downwardly biased when there is publication bias".
+- Simulation design (pp.736-738): each simulated study two-group; per-condition n uniform 25-100; true effect normal(delta, tau); studies published always if significant and directionally consistent, with probability q otherwise; 20-100 published studies; delta 0.1-0.9; q = 0, .10, .25; tau = 0, .20 (also .10, .40 in supplement); 1,000 repetitions; metrics bias, RMSE, log(SE/SD), coverage, coverage width.
+- Metric note (p.738): "bias is a particularly poor metric for evaluating models with respect to estimation accuracy ... biased estimators can and often do perform exceedingly well".
+- Simulation 1 (p.738-740): with q=0, tau=0 "the p-curve approach performs 6% to 15% worse and the p-uniform approach performs 4% to 9% worse than the Hedges (1984) approach" on RMSE.
+- Simulation 2 (p.740): with q>0 the p-curve and p-uniform estimators "exhibit a negative bias that is especially pronounced when both the effect size δ and the number of studies are small" and "yield inaccurate estimates".
+- Simulation 3 (p.742): with tau=.20 (I2 about 50%), p-curve and p-uniform "exhibit a positive bias"; "The maximum likelihood selection method approach produces standard error estimates that are too small ... This results in confidence intervals that have coverage somewhat below the nominal coverage percentage."; "one-sided selection combined with heterogeneity can make estimation particularly difficult (see Appendix A)".
+- Discussion (p.744-745): "Real life data models and selection models are far more complicated, sequential, and iterative"; "the population average effect size estimates produced by selection methods can be highly sensitive to the data model and the selection model assumed (particularly the latter), and more realistic data models and selection models typically cannot be well estimated without a large amount of data."; selection arising from "availability and accessibility of studies" is "(a) likely to be as important or more important ... and (b) far more difficult to model (even conceptually)"; "we are not optimistic that much more can be done under current data collection conditions."
+- Sensitivity-analysis practice (p.745): "one can apply a variety of selection models that assume different forms of and severity of selection and then examine the variation in the resulting estimates. If the estimates are relatively stable regardless of the selection model assumed, this suggests that publication bias is unlikely to drive the unadjusted estimate. On the other hand, if the estimates vary considerably ... this suggests that publication bias may well drive the unadjusted estimate."
+- Tooling (p.745): the three-parameter model and generalisations are implemented in the R package "weightr" and a web application; default one-sided cutpoint .05.
+- Alternative perspective (p.745): for meta-analyses "with large numbers of studies, an imperfectly" specified selection model may still capture an important aspect of selection (passage cut at page end; remainder not read).

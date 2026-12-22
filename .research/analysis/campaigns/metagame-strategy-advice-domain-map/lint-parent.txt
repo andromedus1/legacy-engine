@@ -1,0 +1,236 @@
+
+## .research/analysis/campaigns/metagame-strategy-advice-domain-map/parent.md
+  [info] L103 [msa-practice-seemeta-tft]{113} → reduced-substrate-attestation
+  [info] L103 [msa-practice-ewgf-about]{115} → reduced-substrate-attestation
+  [info] L104 [msa-practice-smogon-weighted-stats]{103} → reduced-substrate-attestation
+  [info] L104 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L104 [msa-estimation-hier-variant-nowcast]{203} → reduced-substrate-attestation
+  [info] L105 [msa-practice-limitless-matchups]{114} → reduced-substrate-attestation
+  [info] L105 [msa-estimation-sae-pfeffermann]{207} → reduced-substrate-attestation
+  [info] L106 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L106 [msa-temporal-lu-drift-review]{400} → reduced-substrate-attestation
+  [info] L106 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L107 [msa-practice-magicgg-big-data]{109} → reduced-substrate-attestation
+  [info] L107 [msa-practice-hsreplay-game-theory]{104} → reduced-substrate-attestation
+  [info] L108 [msa-temporal-fpp3-tscv]{410} → reduced-substrate-attestation
+  [info] L108 [msa-temporal-nosek-prereg]{414} → reduced-substrate-attestation
+  [info] L108 [msa-temporal-dudik-doubly-robust]{416} → reduced-substrate-attestation
+  [info] L160 [msa-practice-ewgf-about]{115} → reduced-substrate-attestation
+  [info] L164 [msa-units-pfr974-lda]{501} → reduced-substrate-attestation
+  [info] L164 [msa-units-dockhorn-fuzzy-multiset]{502} → reduced-substrate-attestation
+  [info] L164 [msa-units-dota-roles]{513} → reduced-substrate-attestation
+  [info] L165 [msa-units-tierney-bayes]{500} → reduced-substrate-attestation
+  [info] L166 [msa-units-mora-hearthstone]{503} → reduced-substrate-attestation
+  [info] L166 [msa-units-dockhorn-fuzzy-multiset]{502} → reduced-substrate-attestation
+  [info] L167 [msa-units-pfr974-lda]{501} → reduced-substrate-attestation
+  [info] L167 [msa-units-dena-lda]{515} → reduced-substrate-attestation
+  [info] L168 [msa-units-card2vec]{507} → reduced-substrate-attestation
+  [info] L168 [msa-units-bertram-card-repr]{508} → reduced-substrate-attestation
+  [info] L169 [msa-units-valorant-clustering]{512} → reduced-substrate-attestation
+  [info] L169 [msa-units-dota-roles]{513} → reduced-substrate-attestation
+  [info] L170 [msa-units-aaia18-hearthstone]{514} → reduced-substrate-attestation
+  [info] L171 [msa-units-avclass]{506} → reduced-substrate-attestation
+  [info] L171 [msa-units-claravy]{505} → reduced-substrate-attestation
+  [info] L171 [msa-units-motif]{504} → reduced-substrate-attestation
+  [info] L172 [msa-units-dequeiroz-species]{511} → reduced-substrate-attestation
+  [info] L174 [msa-gappilot-greenhill-horizontal]{716} → reduced-substrate-attestation
+  [info] L174 [msa-gappilot-currie-horizontal]{717} → reduced-substrate-attestation
+  [info] L181 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L181 [msa-practice-vs-drr-faq]{101} → reduced-substrate-attestation
+  [info] L182 [msa-practice-smogon-weighted-stats]{103} → reduced-substrate-attestation
+  [info] L183 [msa-estimation-hier-variant-nowcast]{203} → reduced-substrate-attestation
+  [info] L184 [msa-estimation-bdarma]{209} → reduced-substrate-attestation
+  [info] L185 [msa-estimation-mrp-xbox]{214} → reduced-substrate-attestation
+  [info] L185 [msa-estimation-nonprob-elliott-valliant]{215} → reduced-substrate-attestation
+  [info] L186 [msa-practice-magicgg-big-data]{109} → reduced-substrate-attestation
+  [info] L191 [msa-gapobs-mackenzie-occupancy]{606} → reduced-substrate-attestation
+  [info] L195 [msa-gapobs-magicgg-data]{613} → reduced-substrate-attestation
+  [info] L196 [msa-gap2-pbl-scenario-pitfalls]{904} → reduced-substrate-attestation
+  [info] L206 [msa-practice-limitless-matchups]{114} → reduced-substrate-attestation
+  [info] L206 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L207 [msa-estimation-sae-pfeffermann]{207} → reduced-substrate-attestation
+  [info] L207 [msa-estimation-brown-batting]{208} → reduced-substrate-attestation
+  [info] L208 [msa-estimation-ridge-paired]{202} → reduced-substrate-attestation
+  [info] L208 [msa-estimation-eb-pairwise]{205} → reduced-substrate-attestation
+  [info] L209 [msa-estimation-glicko-wiki]{210} → reduced-substrate-attestation
+  [info] L209 [msa-estimation-elo-sparsity]{204} → reduced-substrate-attestation
+  [info] L210 [msa-estimation-reevaluating-evaluation]{201} → reduced-substrate-attestation
+  [info] L210 [msa-estimation-counter-compositions]{213} → reduced-substrate-attestation
+  [info] L211 [msa-estimation-mnar-ranking]{211} → reduced-substrate-attestation
+  [info] L212 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L212 [msa-estimation-hs-skill-dr278]{212} → reduced-substrate-attestation
+  [info] L213 [msa-practice-smogon-weighted-stats]{103} → reduced-substrate-attestation
+  [info] L213 [msa-practice-seemeta-tft]{113} → reduced-substrate-attestation
+  [info] L214 [msa-practice-magicgg-big-data]{109} → reduced-substrate-attestation
+  [info] L219 [msa-gapchoice-chhs-suppression]{813} → reduced-substrate-attestation
+  [info] L220 [msa-gap2-mantzios-weather]{906} → reduced-substrate-attestation
+  [info] L226 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L226 [msa-practice-seemeta-tft]{113} → reduced-substrate-attestation
+  [info] L227 [msa-temporal-window-dilemma]{406} → reduced-substrate-attestation
+  [info] L227 [msa-temporal-pesaran-window]{405} → reduced-substrate-attestation
+  [info] L227 [msa-practice-smogon-weighted-stats]{103} → reduced-substrate-attestation
+  [info] L228 [msa-temporal-lu-drift-review]{400} → reduced-substrate-attestation
+  [info] L228 [msa-temporal-adams-mackay-bocpd]{402} → reduced-substrate-attestation
+  [info] L228 [msa-temporal-vandenburg-cpd]{401} → reduced-substrate-attestation
+  [info] L229 [msa-temporal-glickman-dynamic-pc]{403} → reduced-substrate-attestation
+  [info] L230 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L241 [msa-choice-smith-winkler]{303} → reduced-substrate-attestation
+  [info] L241 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L242 [msa-choice-smith-winkler]{303} → reduced-substrate-attestation
+  [info] L242 [msa-choice-andrews-winners]{304} → reduced-substrate-attestation
+  [info] L243 [msa-choice-kaufmann-bai]{305} → reduced-substrate-attestation
+  [info] L244 [msa-choice-sadler-minimax-regret]{308} → reduced-substrate-attestation
+  [info] L244 [msa-choice-sniedovich-infogap]{307} → reduced-substrate-attestation
+  [info] L245 [msa-choice-rahimian-dro]{306} → reduced-substrate-attestation
+  [info] L245 [msa-choice-rockafellar-cvar]{309} → reduced-substrate-attestation
+  [info] L246 [msa-choice-hsreplay-gametheory]{300} → reduced-substrate-attestation
+  [info] L246 [msa-choice-wellman-egta-survey]{312} → reduced-substrate-attestation
+  [info] L246 [msa-practice-pokemon-nash-arxiv]{105} → reduced-substrate-attestation
+  [info] L247 [msa-choice-omidshafiei-alpharank]{310} → reduced-substrate-attestation
+  [info] L248 [msa-choice-chong-cognitive-hierarchy]{314} → reduced-substrate-attestation
+  [info] L249 [msa-choice-seel-strack]{316} → reduced-substrate-attestation
+  [info] L249 [msa-choice-cornell-nash-blog]{301} → reduced-substrate-attestation
+  [info] L250 [msa-choice-rockafellar-cvar]{309} → reduced-substrate-attestation
+  [info] L251 [msa-choice-rand-rdm]{315} → reduced-substrate-attestation
+  [info] L252 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L252 [msa-practice-seemeta-tft]{113} → reduced-substrate-attestation
+  [info] L253 [msa-practice-ringer-smash-tiers]{108} → reduced-substrate-attestation
+  [info] L258 [msa-gapchoice-sandorf-satisficing]{815} → reduced-substrate-attestation
+  [info] L259 [msa-gapchoice-qianmurphy-itr]{816} → reduced-substrate-attestation
+  [info] L265 [msa-temporal-gneiting-scoring]{409} → reduced-substrate-attestation
+  [info] L265 [msa-temporal-tetlock-mellers-judging]{418} → reduced-substrate-attestation
+  [info] L266 [msa-temporal-fpp3-tscv]{410} → reduced-substrate-attestation
+  [info] L266 [msa-temporal-bergmeir-cv]{411} → reduced-substrate-attestation
+  [info] L267 [msa-temporal-nosek-prereg]{414} → reduced-substrate-attestation
+  [info] L267 [msa-temporal-dwork-reusable-holdout]{413} → reduced-substrate-attestation
+  [info] L268 [msa-temporal-zhu-timmermann]{415} → reduced-substrate-attestation
+  [info] L269 [msa-temporal-walsh-joshi-calibration]{417} → reduced-substrate-attestation
+  [info] L269 [msa-temporal-dudik-doubly-robust]{416} → reduced-substrate-attestation
+  [info] L270 [msa-temporal-tetlock-mellers-judging]{418} → reduced-substrate-attestation
+  [info] L271 [msa-temporal-bailey-pbo]{412} → reduced-substrate-attestation
+  [info] L272 [msa-practice-riot-framework-update]{107} → reduced-substrate-attestation
+  [info] L273 [msa-practice-pokemon-nash-arxiv]{105} → reduced-substrate-attestation
+  [info] L273 [msa-units-hennig-clusterboot]{509} → reduced-substrate-attestation
+  [info] L275 [msa-gapchoice-kallus-zhou-cr]{817} → reduced-substrate-attestation
+  [info] L278 [msa-gapchoice-lipsitch-negctrl]{814} → reduced-substrate-attestation
+  [info] L285 [msa-practice-limitless-matchups]{114} → reduced-substrate-attestation
+  [info] L285 [msa-estimation-ridge-paired]{202} → reduced-substrate-attestation
+  [info] L285 [msa-estimation-mnar-ranking]{211} → reduced-substrate-attestation
+  [info] L286 [msa-estimation-reevaluating-evaluation]{201} → reduced-substrate-attestation
+  [info] L286 [msa-estimation-elo-sparsity]{204} → reduced-substrate-attestation
+  [info] L287 [msa-estimation-hier-variant-nowcast]{203} → reduced-substrate-attestation
+  [info] L287 [msa-units-tierney-bayes]{500} → reduced-substrate-attestation
+  [info] L287 [msa-units-bertram-card-repr]{508} → reduced-substrate-attestation
+  [info] L288 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L288 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L288 [msa-temporal-vandenburg-cpd]{401} → reduced-substrate-attestation
+  [info] L289 [msa-choice-smith-winkler]{303} → reduced-substrate-attestation
+  [info] L289 [msa-choice-sadler-minimax-regret]{308} → reduced-substrate-attestation
+  [info] L289 [msa-choice-hsreplay-gametheory]{300} → reduced-substrate-attestation
+  [info] L290 [msa-temporal-bailey-pbo]{412} → reduced-substrate-attestation
+  [info] L290 [msa-temporal-dwork-reusable-holdout]{413} → reduced-substrate-attestation
+  [info] L290 [msa-temporal-zhu-timmermann]{415} → reduced-substrate-attestation
+  [info] L293 [msa-gapchoice-chhs-suppression]{813} → reduced-substrate-attestation
+  [info] L294 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L295 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L296 [msa-practice-magicgg-big-data]{109} → reduced-substrate-attestation
+  [info] L296 [msa-practice-hsreplay-game-theory]{104} → reduced-substrate-attestation
+  [info] L297 [msa-units-dota-roles]{513} → reduced-substrate-attestation
+  [info] L297 [msa-units-sep-simpson]{510} → reduced-substrate-attestation
+  [info] L298 [msa-practice-magicgg-big-data]{109} → reduced-substrate-attestation
+  [info] L299 [msa-practice-riot-framework-update]{107} → reduced-substrate-attestation
+  [info] L307 [msa-estimation-elo-intransitivity]{200} → reduced-substrate-attestation
+  [info] L307 [msa-estimation-elo-sparsity]{204} → reduced-substrate-attestation
+  [info] L308 [msa-temporal-vandenburg-cpd]{401} → reduced-substrate-attestation
+  [info] L308 [msa-units-motif]{504} → reduced-substrate-attestation
+  [info] L310 [msa-temporal-window-dilemma]{406} → reduced-substrate-attestation
+  [info] L311 [msa-temporal-zhu-timmermann]{415} → reduced-substrate-attestation
+  [info] L312 [msa-temporal-tetlock-mellers-judging]{418} → reduced-substrate-attestation
+  [info] L329 [msa-estimation-elo-sparsity]{204} → reduced-substrate-attestation
+  [info] L330 [msa-estimation-counter-compositions]{213} → reduced-substrate-attestation
+  [info] L333 [msa-estimation-brown-batting]{208} → reduced-substrate-attestation
+  [info] L334 [msa-estimation-hier-variant-nowcast]{203} → reduced-substrate-attestation
+  [info] L335 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L337 [msa-temporal-vandenburg-cpd]{401} → reduced-substrate-attestation
+  [info] L339 [msa-choice-smith-winkler]{303} → reduced-substrate-attestation
+  [info] L339 [msa-choice-andrews-winners]{304} → reduced-substrate-attestation
+  [info] L342 [msa-practice-hsreplay-game-theory]{104} → reduced-substrate-attestation
+  [info] L343 [msa-practice-pokemon-nash-arxiv]{105} → reduced-substrate-attestation
+  [info] L344 [msa-choice-wellman-egta-survey]{312} → reduced-substrate-attestation
+  [info] L351 [msa-practice-riot-framework-update]{107} → reduced-substrate-attestation
+  [info] L352 [msa-practice-pokemon-nash-arxiv]{105} → reduced-substrate-attestation
+  [info] L360 [msa-estimation-reevaluating-evaluation]{201} → reduced-substrate-attestation
+  [info] L360 [msa-estimation-elo-sparsity]{204} → reduced-substrate-attestation
+  [info] L360 [msa-estimation-elo-intransitivity]{200} → reduced-substrate-attestation
+  [info] L361 [msa-estimation-elo-sparsity]{204} → reduced-substrate-attestation
+  [info] L361 [msa-estimation-counter-compositions]{213} → reduced-substrate-attestation
+  [info] L362 [msa-temporal-pesaran-window]{405} → reduced-substrate-attestation
+  [info] L362 [msa-temporal-window-dilemma]{406} → reduced-substrate-attestation
+  [info] L363 [msa-temporal-bergmeir-cv]{411} → reduced-substrate-attestation
+  [info] L363 [msa-temporal-bailey-pbo]{412} → reduced-substrate-attestation
+  [info] L364 [msa-temporal-walsh-joshi-calibration]{417} → reduced-substrate-attestation
+  [info] L364 [msa-temporal-tetlock-mellers-judging]{418} → reduced-substrate-attestation
+  [info] L365 [msa-choice-hsreplay-gametheory]{300} → reduced-substrate-attestation
+  [info] L365 [msa-choice-omidshafiei-alpharank]{310} → reduced-substrate-attestation
+  [info] L365 [msa-choice-chong-cognitive-hierarchy]{314} → reduced-substrate-attestation
+  [info] L366 [msa-choice-sadler-minimax-regret]{308} → reduced-substrate-attestation
+  [info] L367 [msa-choice-sniedovich-infogap]{307} → reduced-substrate-attestation
+  [info] L368 [msa-practice-hsreplay-game-theory]{104} → reduced-substrate-attestation
+  [info] L368 [msa-practice-smogon-weighted-stats]{103} → reduced-substrate-attestation
+  [info] L368 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L369 [msa-practice-vs-drr-faq]{101} → reduced-substrate-attestation
+  [info] L369 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L369 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L369 [msa-practice-riot-framework-update]{107} → reduced-substrate-attestation
+  [info] L370 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L370 [msa-practice-limitless-matchups]{114} → reduced-substrate-attestation
+  [info] L371 [msa-units-tierney-bayes]{500} → reduced-substrate-attestation
+  [info] L371 [msa-units-pfr974-lda]{501} → reduced-substrate-attestation
+  [info] L372 [msa-units-valorant-clustering]{512} → reduced-substrate-attestation
+  [info] L372 [msa-units-dota-roles]{513} → reduced-substrate-attestation
+  [info] L373 [msa-units-sep-simpson]{510} → reduced-substrate-attestation
+  [info] L374 [msa-practice-ringer-smash-tiers]{108} → reduced-substrate-attestation
+  [info] L380 [msa-gappilot-greenhill-horizontal]{716} → reduced-substrate-attestation
+  [info] L394 [msa-practice-blizzard-hsreplay-accuracy]{111} → reduced-substrate-attestation
+  [info] L397 [msa-practice-magicgg-big-data]{109} → reduced-substrate-attestation
+  [info] L397 [msa-estimation-hs-skill-dr278]{212} → reduced-substrate-attestation
+  [info] L399 [msa-choice-kaufmann-bai]{305} → reduced-substrate-attestation
+  [info] L401 [msa-choice-rand-rdm]{315} → reduced-substrate-attestation
+  [info] L402 [msa-practice-magicgg-big-data]{109} → reduced-substrate-attestation
+  [info] L403 [msa-practice-ewgf-about]{115} → reduced-substrate-attestation
+  [warn] L79 version-number: jobs: C9, P6 and V11 (bounding what the data cannot identify); C5 and H7 (reweighting to a
+  [warn] L85 version-number: - **Partly found entries.** Ten refresh entries (U10, U12, C13, C17, P11, P15, H6, D20, V13, V14) are marked
+  [warn] L165 comparative-superlative: | U2 | **Supervised classification.** Labelled examples give per-class component frequencies; a new artifact takes the m
+  [warn] L243 comparative-superlative: | D3 | **Ranking and selection with active sampling.** Decide what to observe next to certify the best options [msa-choi
+  [warn] L250 decimal-with-attribution: | D10 | **Portfolio hedging.** Diversify across events or a line-up. It has no source of its own; the principle is carri
+  [warn] L254 comparative-superlative: | D14 | **Risk averaged over the uncertainty in the inputs.** Choose the action with the smallest risk averaged over the
+  [warn] L265 version-number: | V1 | **Proper scoring and calibration.** Score probabilities with rules that reward honest forecasts [msa-temporal-gne
+  [warn] L266 version-number: | V2 | **Rolling-origin and blocked cross-validation.** Each test uses only earlier data [msa-temporal-fpp3-tscv]{410}[m
+  [warn] L267 version-number: | V3 | **Preregistered and sealed protocols.** Fix the plan before outcomes; guard holdout reuse [msa-temporal-nosek-pre
+  [warn] L268 version-number: | V4 | **Paired forecast comparison tests.** Test equal predictive accuracy of two methods [msa-temporal-zhu-timmermann]
+  [warn] L269 version-number: | V5 | **Decision-value and policy evaluation.** Score the action taken, not the probability [msa-temporal-walsh-joshi-c
+  [warn] L270 version-number: | V6 | **Forecasting tournaments.** Many forecasters on a common resolved question set [msa-temporal-tetlock-mellers-jud
+  [warn] L271 version-number: | V7 | **Overfitting accounting.** Estimate how likely a selected configuration is overfit given how many were tried [ms
+  [warn] L272 version-number: | V8 | **Predicted-versus-actual monitoring.** After each release, check predictions against what followed [msa-practice
+  [warn] L273 version-number: | V9 | **Within-sample resampling stability.** Resample the data and see whether the answer holds [msa-practice-pokemon-
+  [warn] L274 version-number: | V10 | **Forward validation of rankings.** Score a predicted ordering fixed in advance against the realised one, with a
+  [warn] L275 version-number: | V11 | **Bounded policy value.** When the value of advice cannot be pinned down because past choices were confounded, r
+  [warn] L276 version-number: | V12 | **Risk-coverage evaluation.** Report how often advice is given together with the error rate when it is; the sour
+  [warn] L277 version-number: | V13 | **Error decomposition (partly found).** Use a structural model to say which shocks explain a miss or a revision 
+  [warn] L278 version-number: | V14 | **Negative controls (partly found).** Include a comparison that cannot be affected by the factor of interest but
+  [warn] L279 version-number: | V15 | **Vintage evaluation.** Rebuild each past forecast from the data available at that date. In one example long-sam
+  [warn] L280 version-number: | V16 | **Synthetic ground truth.** Generate data from known parameters and check the method recovers them; this checks 
+  [warn] L281 version-number: | V17 | **Monitoring valid under repeated looks.** Evidence measures that stay valid at any stopping time, so continuous
+  [warn] L290 decimal-with-attribution: - **Many configurations were tried.** V7 estimates the chance the selected one is overfit [msa-temporal-bailey-pbo]{412}
+  [warn] L290 version-number: - **Many configurations were tried.** V7 estimates the chance the selected one is overfit [msa-temporal-bailey-pbo]{412}
+  [warn] L293 version-number: - **The evidence is thin.** D16 withholds advice below a confidence threshold [msa-gapchoice-elyaniv-reject]{802}; P14 h
+  [warn] L296 comparative-superlative: - **Field reacts (adverse).** A deck that looked strong before an event performed among the worst afterwards [msa-practi
+  [warn] L314 version-number: C2, C7, C15, P1, P5, P7, P8, P9, P11, P13, H1, H2, D1, D6, D12, D13, V8 and V9 are marked "yes"
+  [warn] L315 version-number: above; of these D12 and V8 serve a rule-maker. "Yes" means a fetched source applies the family to such data, not
+  [warn] L347 named-feature-claim: - *Is probability of being best a sound criterion?* One source accepts rankings read alongside certainty assessments [ms
+  [warn] L467 comparative-superlative: | Likely the best | probability of being best, rank probability, SUCRA, P-score |
+  [warn] L493 version-number: challenge. Added entries U10, U11, C8 to C16, P10 to P13, H6 to H10, D14 to D20 and V10 to V17
+  [warn] L499 version-number: V14 as partly found; corrected a scenario that misapplied H5; restored inference markers;
+  [warn] L516 version-number: marked the evidence cells of P11, D20 and V13 as being for the nearest approach and qualified
+
+1 file(s) · 289 resolved/non-broken citation(s) · 0 broken · 0 thin · 34 pattern flag(s)

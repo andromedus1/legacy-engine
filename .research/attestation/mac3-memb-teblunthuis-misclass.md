@@ -1,0 +1,24 @@
+---
+source_handle: mac3-memb-teblunthuis-misclass
+fetched: 2026-12-21
+source_url: https://arxiv.org/pdf/2307.06483
+provenance: source-direct
+substrate_confidence: source-direct
+title: Misclassification in Automated Content Analysis Causes Bias in Regression. Can We Fix It? Yes We Can! (TeBlunthuis, Hase, Chan; Communication Methods and Measures; arXiv 2307.06483v2, Dec 2023)
+---
+
+# Attestation: TeBlunthuis, Hase, Chan — misclassification bias from an automated classifier, and four corrections
+
+## Summary
+
+Read from the PDF: abstract, introduction, the real-data example (pp3-4), the literature review (p6), the method overview (Table 1, pp6-7), simulation design and results for Simulations 1a, 1b, 2a, 2b (pp11-16), recommendations (pp16-19). Appendices (including H, additional simulations on accuracy, skew and misspecification) were not read. Figures give results as dot plots; the text gives no numeric bias values for the simulations, so none are recorded here. The classifier is a supervised text classifier; the labelled variable is either an independent variable (IV) or a dependent variable (DV) of a downstream regression.
+
+## Key passages
+
+- Real-data example (pp3-4, Civil Comments data, 448,000 comments, Perspective toxicity classifier): "accuracy of 92% and an F1 score of 0.79"; "systematic misclassifications: It disproportionately misclassifies comments as toxic if they disclose racial or ethnic identity (Pearson's rho = 0.121; 95% CI = [0.12, 0.124])". With toxicity as an IV, the automated version "may reject a hypothesized direct relationship between likes and identity disclosure"; with toxicity as a DV, the automated labels "result in a small negative direct effect of likes. However, there is no detectable relationship when using manual annotations" (a false positive). The authors describe the first as a type-II and the second as a type-I error. Figures 1a/1b compare coefficients; no numbers in the text.
+- Misconception stated (p5): misclassification causing only bias toward the null "is true for bivariate least squares regression when misclassifications are nonsystematic"; "In regression models with more than one IV or in nonlinear models ... even nonsystematic misclassification can cause bias away from 0. Moreover, systematic misclassification can bias inference in any direction."
+- Literature review (p6): 48 empirical studies 2013-2021; 85% reported metrics such as recall or precision; 19% explicitly stated that the classifier misclassified texts; "Only a single article reported using error correction methods."
+- Methods (Table 1, p6): GMM calibration (Fong and Tyler), multiple imputation MI (Blackwell et al.), pseudo-likelihood PL (Zhang), and the authors' maximum likelihood adjustment MLA. Table 1 marks which of four situations each handles: GMM yes only for random misclassification of an IV; MI yes for random IV, random DV, systematic IV, no for systematic DV; PL no in all four; MLA yes in all four. Naive = ignore misclassification; "feasible" = use only the manually annotated subset.
+- Simulation design (pp11-12): Y continuous (Sim 1) or logistic (Sim 2); X binary balanced, Z normal, correlated with X (rho = 0.24); in Sim 1 X and Z explain 10% of the variance of Y. Classifier accuracy "72%" (1a), "74%" (1b, differential, correlation -0.17 with regression residuals), 72% (2a) and 73% (2b, systematic, correlation 0.1 with X); accuracy "varies between our simulations". Panels: total observations 1000, 5000, 10000 by manual annotations 100 and 400 (Figures 3-6).
+- Results (pp12-15): 1a, "the naive estimator is severely biased in its estimation of B_X"; GMM, MI and MLA consistent; PL "inconsistent, and considerable bias remains when the sample of annotations is much smaller than the entire dataset"; MI precision gains with more data "less pronounced" than GMM and MLA. 1b (systematic error in an IV): "the naive estimator is opposite in sign to the true parameter. Of the four methods we test, only the MLA and the MI approach provide consistent estimates"; "When few annotations of X are observed, GMM is nearly as bad as the naive estimator"; MI's "practicality is limited by its inefficiency". 2a: "the MI estimator is inconsistent and does not improve with more human-labeled data"; PL "inconsistent"; MLA consistent. 2b: "MLA ... is consistent, but only does much better than the feasible estimator when the dataset is large."
+- Recommendations (pp16-19): "In our simulations, the feasible estimator is less precise but consistent in all cases. So if fortune shines and this estimate sufficiently answers one's research question, manual coding is sufficient." Detect systematic misclassification by testing conditional independence of the classifier output given annotations; "MLA ... requires specifying a valid error model to obtain consistent estimates. One should take care that the model not have omitted variables including nonlinearities and interactions."

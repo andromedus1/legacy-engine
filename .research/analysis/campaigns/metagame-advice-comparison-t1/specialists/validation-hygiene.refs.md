@@ -1,0 +1,21 @@
+1500. **mac1-hyg-bailey-pbo** — The Probability of Backtest Overfitting (Bailey, Borwein, Lopez de Prado, Zhu), full text, fetched 2026-12-20. Source: https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf
+1501. **mac1-hyg-bailey-dsr** — The Deflated Sharpe Ratio (Bailey and Lopez de Prado), full text, fetched 2026-12-20. Source: https://www.davidhbailey.com/dhbpapers/deflated-sharpe.pdf
+1502. **mac1-hyg-dwork-holdout** — Generalization in Adaptive Data Analysis and Holdout Reuse (Dwork et al.), full text, fetched 2026-12-20. Source: https://arxiv.org/pdf/1506.02629
+1503. **mac1-hyg-blum-ladder** — The Ladder: A Reliable Leaderboard for Machine Learning Competitions (Blum and Hardt), full text, fetched 2026-12-20. Source: https://arxiv.org/pdf/1502.04585
+1504. **mac1-hyg-roelofs-meta** — A Meta-Analysis of Overfitting in Machine Learning (Roelofs et al., NeurIPS 2019), fetched 2026-12-20. Source: https://papers.nips.cc/paper_files/paper/2019/file/ee39e503b6bedf0c98c388b7e8589aca-Paper.pdf
+1505. **mac1-hyg-feldman-multiclass** — The advantages of multiple classes for reducing overfitting from test set reuse (Feldman, Frostig, Hardt), fetched 2026-12-20. Source: https://arxiv.org/pdf/1905.10360
+1506. **mac1-hyg-gelman-loken** — The garden of forking paths (Gelman and Loken, 2013), fetched 2026-12-20. Source: http://www.stat.columbia.edu/~gelman/research/unpublished/forking.pdf
+1507. **mac1-hyg-croushore-vintage** — A Real-Time Data Set for Macroeconomists: Does Data Vintage Matter for Forecasting? (Croushore and Stark, FRB Philadelphia WP 00-6), full text read, fetched 2026-12-20. Source: https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2000/wp00-6.pdf
+1508. **mac1-hyg-coroneo-iacone** — Comparing predictive accuracy in small samples (Coroneo and Iacone, York DP 15/15), fetched 2026-12-20. Source: https://www.york.ac.uk/media/economics/documents/discussionpapers/2015/1515.pdf
+1509. **mac1-hyg-giacomini-white** — Tests of conditional predictive ability (Giacomini and White, April 2003 working paper), fetched 2026-12-20. Source: https://econwpa.ub.uni-muenchen.de/econ-wp/em/papers/0308/0308001.pdf
+1510. **mac1-hyg-henzi-ziegel** — Valid sequential inference on probability forecast performance (Henzi and Ziegel), fetched 2026-12-20. Source: https://arxiv.org/pdf/2103.08402
+1511. **mac1-hyg-choe-ramdas** — Comparing Sequential Forecasters (Choe and Ramdas), fetched 2026-12-20. Source: https://arxiv.org/pdf/2110.00115
+1512. **mac1-hyg-arnold-calibration** — Sequentially valid tests for forecast calibration (Arnold, Henzi, Ziegel), abstract and keyword passages, fetched 2026-12-20. Source: https://arxiv.org/pdf/2109.11761
+1513. **mac1-hyg-ramdas-savi** — Game-Theoretic Statistics and Safe Anytime-Valid Inference (Ramdas, Grunwald, Vovk, Shafer), deeper read, fetched 2026-12-20. Source: https://arxiv.org/pdf/2210.01948
+1514. **mac1-hyg-talts-sbc** — Validating Bayesian Inference Algorithms with Simulation-Based Calibration (Talts et al.), deeper read, fetched 2026-12-20. Source: https://arxiv.org/pdf/1804.06788
+1515. **mac1-hyg-shaw-plasmode** — A cautionary note for plasmode simulation studies in the setting of causal inference (Shaw et al.), fetched 2026-12-20. Source: https://arxiv.org/pdf/2504.11740
+1516. **mac1-hyg-kapoor-leakage** — Leakage and the Reproducibility Crisis in ML-based Science (Kapoor and Narayanan), fetched 2026-12-20. Source: https://arxiv.org/pdf/2207.07048
+1517. **mac1-hyg-ojala-permutation** — Permutation Tests for Studying Classifier Performance (Ojala and Garriga, JMLR 2010), fetched 2026-12-20. Source: https://www.jmlr.org/papers/volume11/ojala10a/ojala10a.pdf
+1518. **mac1-hyg-scheel-regreports** — An excess of positive results: comparing the standard psychology literature with Registered Reports (Scheel, Schijen, Lakens; preprint), fetched 2026-12-20. Source: https://osf.io/download/p6e9c/
+1519. **mac1-hyg-claesen-prereg** — Comparing dream to reality: adherence of the first generation of preregistered studies (Claesen et al.), fetched 2026-12-20. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8548785/
+1520. **mac1-hyg-csurilla-uefa** — Match forecasts in UEFA club competitions: Elo ratings versus Transfermarkt valuations (Csurilla and Csato, 2026 preprint), fetched 2026-12-20. Source: https://arxiv.org/pdf/2609.21674

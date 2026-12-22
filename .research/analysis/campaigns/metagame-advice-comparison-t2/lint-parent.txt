@@ -1,0 +1,68 @@
+
+## .research/analysis/campaigns/metagame-advice-comparison-t2/parent.md
+  [info] L141 [mac2-pair-spearing-baseball]{2117} → reduced-substrate-attestation
+  [info] L213 [mac2-pilot-hs-dr279]{2209} → reduced-substrate-attestation
+  [info] L223 [mac2-pilot-hs-dr279]{2209} → reduced-substrate-attestation
+  [info] L251 [msa-practice-sixprizes-matchup-model]{112} → reduced-substrate-attestation
+  [info] L386 [msa-estimation-elo-sparsity]{204} → reduced-substrate-attestation
+  [info] L416 [mac2-pilot-pokemon-top-players]{2210} → reduced-substrate-attestation
+  [info] L504 [mac2-pilot-hs-dr279]{2209} → reduced-substrate-attestation
+  [info] L555 [mac2-pilot-hs-dr279]{2209} → reduced-substrate-attestation
+  [info] L623 [mac2-pilot-pokemon-top-players]{2210} → reduced-substrate-attestation
+  [info] L934 [mac2-pair-spearing-baseball]{2117} → reduced-substrate-attestation
+  [info] L940 [mac2-pilot-pav-chess-piece-values]{2214} → reduced-substrate-attestation
+  [info] L942 [mac2-pilot-pokemon-top-players]{2210} → reduced-substrate-attestation
+  [warn] L102 version-number: four-dimensional Elo and of the shrunk pair rate on tennis (0.6242, 0.6365, 0.6820) and
+  [warn] L103 version-number: StarCraft (0.5713, 0.5832, 0.6753), and slightly behind both on a Hearthstone set of 27
+  [warn] L104 version-number: players with thousands of games each (0.6898, 0.6847, 0.6853)
+  [warn] L105 decimal-with-attribution: [mac2-unit-tang-elo-misspec]{2003}. The same paper rejects the one-strength model by a
+  [warn] L122 decimal-with-attribution: later matches [mac2-pair-lin-counter-tables]{2104}. In the same paper's sparse game
+  [warn] L127 version-number: equal Brier scores alone (0.214) and combined to 0.2113 against 0.2130 for the recalibrated
+  [warn] L130 version-number: log-likelihood from -1.0123 to -0.9969, less than moving-average features (-0.9797)
+  [warn] L135 version-number: the held-out gains are small: about 0.005 of log loss with thousands of games per player,
+  [warn] L136 version-number: 0.015 of log-likelihood in football, log-likelihood gains of unstated size on Dota 2 and tennis
+  [warn] L137 version-number: with little or no accuracy gain, and 0.0017 of Brier score from a combination in tennis; one
+  [warn] L153 version-number: random order, accuracy was 58.8, 60.5 and 61.9 for the opponent-blind win rate against 60.1,
+  [warn] L154 version-number: 61.4 and 62.6 for Glicko-2, with Elo and team TrueSkill between (TrueSkill 0.3 above the win
+  [warn] L155 version-number: rate at each size) and a per-player TrueSkill at 59.6, 60.7 and 61.8, below the win rate at the
+  [warn] L156 version-number: largest size; under the study's best match order the win rate scored 59.0, 60.7 and 61.3
+  [warn] L157 version-number: against 61.2, 62.4 and 63.1 for Glicko-2 and 62.1, 63.2 and 64.1 for a per-player TrueSkill
+  [warn] L159 decimal-with-attribution: same paper as the dense results of finding 2, an overall win value matched a linear strength
+  [warn] L160 version-number: model on Hearthstone (80.9 against 81.1) and Age of Empires II (64.5 against 64.5), and on a
+  [warn] L161 version-number: team-composition game scored 79.7 against 53.0 for the linear model and 82.8 for the neural
+  [warn] L168 decimal-with-attribution: [mac2-unit-bober-csgo-ratings]{2015}. {inferred: most structured-model papers read use Bradley-Terry or a per-pair table
+  [warn] L218 version-number: Dota 2, and a player-by-champion term added 1.42 points in the first and 0.13 in the second
+  [warn] L220 version-number: found a residual first-move effect of about 0.2 percentage points of score (2 points per 1,000
+  [warn] L222 version-number: analysis found per-deck changes between two rank groups from +3.55 to -4.64 points, averaging
+  [warn] L237 comparative-superlative: under stronger assumptions a bound on the largest entry error, with unstated constants; none is
+  [warn] L276 comparative-superlative: inappropriate" when interest is in "the true effect for the largest observed Y_i"
+  [warn] L293 comparative-superlative: value of the cell selected as lowest, shrinkage reduces the selection bias. For the lowest true
+  [warn] L307 version-number: difference of 0.0017 reached p < 0.001 on 12,052 tennis matches
+  [warn] L310 version-number: [mac2-unit-kiraly-bt-elo]{2009}. The CS:GO differences of 0.3 to 1.3 points are each an average
+  [warn] L350 version-number: half has a standard error of about 0.16}; a source on hierarchical models notes that using the
+  [warn] L429 version-number: about 22,000 players at 38.7 games per player, online scalar Elo had lower log loss than a
+  [warn] L432 version-number: low-rank skew-symmetric model beat batch Bradley-Terry, accuracy 0.766 against 0.713
+  [warn] L445 decimal-with-attribution: transfer to another, which is part of why contradiction 1 cannot be settled from the papers.
+  [warn] L466 comparative-superlative: pairs play [mac2-unit-hamilton-elo-intransitivity]{2004}; scalar ratings still had the lowest
+  [warn] L473 comparative-superlative: on CS:GO at "roughly 1-4 matches per team" Glicko-2 was the best team-level system
+  [warn] L482 version-number: player-by-champion terms add accuracy; in Dota 2 they add 0.4 and a non-significant 0.13 points
+  [warn] L488 version-number: raw preference between two first moves and left about 0.2 percentage points of score
+  [warn] L502 version-number: correction above 3.4 points implausible, as a stated judgement
+  [warn] L529 comparative-superlative: largest and the smallest of many estimates in simulation
+  [warn] L547 version-number: signal combined with a weighted rating lowered Brier score by 0.0017
+  [warn] L573 decimal-with-attribution: Against: StarCraft II in two papers [mac2-pair-chen-joachims-bladechest]{2102}
+  [warn] L588 version-number: group mean beat elaborate estimators (0.127 against 0.164 and 0.212 of the naive error)
+  [warn] L592 version-number: had mean absolute error 4.41 against 4.40 for a hierarchical model, with root mean square
+  [warn] L594 version-number: young players (2.62 against 4.15 and 4.62), and the spread between two ways of fitting the
+  [warn] L595 version-number: prior on batting data (0.593 against 0.902 of the naive error)
+  [warn] L617 comparative-superlative: - **Against bounds.** The worst-case width is the outcome range times the unobserved share
+  [warn] L741 comparative-superlative: informs a decision. {inferred: for a pair with no matches the worst-case width is the whole
+  [warn] L764 version-number: 10 and the posterior mode with 71 units about 16.4 [mac2-cell-bda3-hierarchical-binomial]{2305}. When the prior
+  [warn] L770 version-number: uncertainty {inferred: arithmetic, a uniform prior has a 95% range of 0.025 to 0.975, while a
+  [warn] L771 version-number: prior centred at one half with a strength of 15 pseudo-matches has about 0.26 to 0.74}.
+  [warn] L803 version-number: detecting a difference d with 80% power at the 5% level needs about ((1.96 + 0.84) s / d)
+  [warn] L821 comparative-superlative: events; report the largest connected set's share of matches before and after leave-one-out
+  [warn] L836 version-number: the standard error of an estimated 95% coverage is about 0.022 with 100 cells and 0.011 with
+  [warn] L902 decimal-with-attribution: [mac2-pair-qin-gxestat]{2113}; a unit-pair effect in game papers
+
+1 file(s) · 305 resolved/non-broken citation(s) · 0 broken · 0 thin · 52 pattern flag(s)

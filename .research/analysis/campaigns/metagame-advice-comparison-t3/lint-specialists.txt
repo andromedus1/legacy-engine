@@ -1,0 +1,146 @@
+== unit-membership
+
+## .research/analysis/campaigns/metagame-advice-comparison-t3/specialists/unit-membership.md
+  [info] L23 [msa-units-pfr974-lda]{501} → reduced-substrate-attestation
+  [info] L23 [msa-units-dockhorn-fuzzy-multiset]{502} → reduced-substrate-attestation
+  [info] L23 [mac3-memb-thoughtscour-archetypes]{3012} → reduced-substrate-attestation
+  [info] L45 [msa-units-tierney-bayes]{500} → reduced-substrate-attestation
+  [info] L51 [msa-units-pfr974-lda]{501} → reduced-substrate-attestation
+  [info] L51 [msa-units-dena-lda]{515} → reduced-substrate-attestation
+  [info] L65 [msa-units-dockhorn-fuzzy-multiset]{502} → reduced-substrate-attestation
+  [info] L65 [msa-units-hennig-clusterboot]{509} → reduced-substrate-attestation
+  [info] L73 [msa-units-avclass]{506} → reduced-substrate-attestation
+  [info] L73 [msa-units-motif]{504} → reduced-substrate-attestation
+  [info] L73 [msa-units-claravy]{505} → reduced-substrate-attestation
+  [info] L81 [msa-units-dequeiroz-species]{511} → reduced-substrate-attestation
+  [info] L81 [mac3-memb-thoughtscour-archetypes]{3012} → reduced-substrate-attestation
+  [info] L96 [mac3-memb-thoughtscour-archetypes]{3012} → reduced-substrate-attestation
+  [info] L96 [msa-units-pfr974-lda]{501} → reduced-substrate-attestation
+  [info] L96 [msa-units-dockhorn-fuzzy-multiset]{502} → reduced-substrate-attestation
+  [info] L97 [msa-units-tierney-bayes]{500} → reduced-substrate-attestation
+  [info] L98 [msa-units-pfr974-lda]{501} → reduced-substrate-attestation
+  [info] L100 [msa-units-hennig-clusterboot]{509} → reduced-substrate-attestation
+  [info] L100 [msa-units-dockhorn-fuzzy-multiset]{502} → reduced-substrate-attestation
+  [info] L101 [msa-units-claravy]{505} → reduced-substrate-attestation
+  [info] L101 [msa-units-motif]{504} → reduced-substrate-attestation
+  [info] L102 [msa-units-dequeiroz-species]{511} → reduced-substrate-attestation
+  [info] L122 [msa-units-claravy]{505} → reduced-substrate-attestation
+  [info] L130 [msa-units-claravy]{505} → reduced-substrate-attestation
+  [info] L141 [msa-units-hennig-clusterboot]{509} → reduced-substrate-attestation
+  [info] L160 [msa-units-motif]{504} → reduced-substrate-attestation
+  [info] L163 [msa-units-dequeiroz-species]{511} → reduced-substrate-attestation
+  [info] L163 [mac3-memb-thoughtscour-archetypes]{3012} → reduced-substrate-attestation
+  [warn] L23 decimal-with-attribution: Native description. People name groups by recognised core components; statistical studies of artifacts often use such la
+  [warn] L45 comparative-superlative: Native description. Labelled examples give per-class component frequencies; a new list takes the most probable class. In
+  [warn] L81 comparative-superlative: Define what a unit is first; treat similarity, results and expert labels as separate lines of evidence. The only source 
+  [warn] L85 decimal-with-attribution: - Validation or audit sample with known sampling probability, then a bias-corrected estimator: needs the gold-standard s
+  [warn] L96 decimal-with-attribution: | U1 expert taxonomy | practitioner essay arguing for lists over labels [mac3-memb-thoughtscour-archetypes]{3012} | used
+  [warn] L100 decimal-with-attribution: | U3 clustering | stability rules of thumb [msa-units-hennig-clusterboot]{509} | game clustering papers [msa-units-dockh
+  [warn] L110 version-number: - Size depends on class separation and sample size, not on accuracy alone: modal assignment bias of 8.0%, 14.8% and 22.5
+  [warn] L111 comparative-superlative: - Whether a choice (the highest-ranked unit, a worst-case pairing) changes is not measured anywhere I read. Rank and dec
+  [warn] L129 decimal-with-attribution: - Pseudo-class draws. Hammerton et al.: non-inclusive draws had the largest bias (29.9% at poor separation) and inclusiv
+  [warn] L129 comparative-superlative: - Pseudo-class draws. Hammerton et al.: non-inclusive draws had the largest bias (29.9% at poor separation) and inclusiv
+  [warn] L131 decimal-with-attribution: - Sample splitting. Gao et al.: splitting data to cluster in one part and test in the other does not repair the post-clu
+  [warn] L132 decimal-with-attribution: - Whether the problem is bias or variance. Battaglia et al.: "the primary issue is bias, not incorrect standard errors" 
+  [warn] L133 decimal-with-attribution: - Value of the measurement of accuracy. Metrics such as accuracy are said to give "little safeguard against misclassific
+  [warn] L190 decimal-with-attribution: - Nylund-Gibson et al. 2019, comprehensive review of ways to relate latent classes to a distal outcome; named by [mac3-m
+  [warn] L192 decimal-with-attribution: - Carroll et al., the measurement-error text cited as [12] for the likelihood adjustment, and Fong and Tyler 2021; named
+  [warn] L193 decimal-with-attribution: - Shieh 2009, Hubbard et al. 2016 and Chu, Gustafson and Le 2010; named by [mac3-memb-hahn-xia-mixture]{3004} for mixtur
+
+1 file(s) · 142 resolved/non-broken citation(s) · 0 broken · 0 thin · 16 pattern flag(s)
+== unit-basis-and-grain
+
+## .research/analysis/campaigns/metagame-advice-comparison-t3/specialists/unit-basis-and-grain.md
+  [info] L36 [msa-units-valorant-clustering]{512} → reduced-substrate-attestation
+  [info] L65 [msa-gappilot-greenhill-horizontal]{716} → reduced-substrate-attestation
+  [info] L90 [msa-units-dota-roles]{513} → reduced-substrate-attestation
+  [info] L134 [msa-gappilot-greenhill-horizontal]{716} → reduced-substrate-attestation
+  [warn] L26 comparative-superlative: - In that paper's own comparison of four representations, bag-of-cards with a Gaussian-process model scored 5.812 agains
+  [warn] L28 decimal-with-attribution: - A covariate extension of Bradley-Terry-Luce gives each item a score of an intercept plus a linear function of d attrib
+  [warn] L47 comparative-superlative: - Grouping decks by what the game logs show about how cards are used gave the worst of four representations in the predi
+  [warn] L48 decimal-with-attribution: - Unordered interaction-pattern blocks (the degree-corrected block model) predicted better than ordered blocks where the
+  [warn] L75 decimal-with-attribution: - Aggregate against disaggregate forecasting of one aggregate: with mean shifts in the components the disaggregate route
+  [warn] L106 comparative-superlative: Effect on the chosen strategy (rank order, top choice) of changing the grouping was not reported in any source read. The
+  [warn] L117 decimal-with-attribution: 6. Check the transitivity assumption of ordered blocks by counting block-level cycles, as the ordered-block paper does [
+  [warn] L137 decimal-with-attribution: | Rank-clusters "may improve" prediction [mac3-grain-pearce-rankcluster]{3103} | no held-out comparison of it was found 
+  [warn] L138 decimal-with-attribution: | Disaggregate forecasting preferred with moderate breaks [mac3-grain-larson-aggregate]{3106} | Aggregate better without
+  [warn] L184 decimal-with-attribution: - [mac3-grain-larson-aggregate]{3106} is a preliminary working paper; its data are not games.
+  [warn] L187 decimal-with-attribution: - Two searched sources on Simpson-type reversal and a 2019 zoning-bias regression paper could not be fetched (PMC challe
+  [warn] L197 decimal-with-attribution: - Basini et al. (2023), named in [mac3-grain-santi-tsbm]{3105} as an antecedent in football modelling; class `ingestible
+
+1 file(s) · 123 resolved/non-broken citation(s) · 0 broken · 0 thin · 12 pattern flag(s)
+== boundaries
+
+## .research/analysis/campaigns/metagame-advice-comparison-t3/specialists/boundaries.md
+  [info] L18 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L18 [msa-practice-seemeta-tft]{113} → reduced-substrate-attestation
+  [info] L33 [msa-temporal-vandenburg-cpd]{401} → reduced-substrate-attestation
+  [info] L56 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L56 [msa-practice-seemeta-tft]{113} → reduced-substrate-attestation
+  [info] L93 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L135 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L135 [msa-practice-seemeta-tft]{113} → reduced-substrate-attestation
+  [info] L135 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L135 [msa-temporal-vandenburg-cpd]{401} → reduced-substrate-attestation
+  [warn] L16 version-number: ### 1.1 H1, declared-boundary segmentation (work patch to patch, or filter to the current set)
+  [warn] L25 version-number: ### 1.2 H3, detected boundaries
+  [warn] L33 comparative-superlative: **Generic benchmarks.** On real annotated series of mean length 327.7 (42 series including five quality-control series),
+  [warn] L35 version-number: ### 1.3 Variants asked about
+  [warn] L37 decimal-with-attribution: - **Declared-only against detected-only against both.** No fetched source compares estimates or choices under these thre
+  [warn] L37 comparative-superlative: - **Declared-only against detected-only against both.** No fetched source compares estimates or choices under these thre
+  [warn] L40 version-number: ### 1.4 H8, recurring-regime retrieval
+  [warn] L44 version-number: ### 1.5 Carried items
+  [warn] L56 comparative-superlative: | H1 declared cut | Developer framework works patch to patch [msa-practice-riot-balance-framework]{106} | Public site fi
+  [warn] L69 version-number: - **Search for cases where soft time variation did no better than static or fixed.** Kernel-smoothed time-varying streng
+  [warn] L71 version-number: - **Search for patches that did not move behaviour.** Within the 11 patches, the five with the lowest index (6.88, 6.80,
+  [warn] L71 comparative-superlative: - **Search for patches that did not move behaviour.** Within the 11 patches, the five with the lowest index (6.88, 6.80,
+  [warn] L82 decimal-with-attribution: 5. **Early changes.** The sequential monitor is close to a CUSUM that knows the rates when the change is late (300 obser
+  [warn] L83 decimal-with-attribution: 6. **Meaning of "oracle".** One benchmark uses it for the best grid-searched setting per series [mac3-bound-vdburg-cpd]{
+  [warn] L83 comparative-superlative: 6. **Meaning of "oracle".** One benchmark uses it for the best grid-searched setting per series [mac3-bound-vdburg-cpd]{
+  [warn] L89 comparative-superlative: **Keeping hard cuts at declared events and detected per-unit boundaries.** What would have to hold: (a) declared events 
+  [warn] L112 comparative-superlative: - **Measured sizes in the sources:** none in game data. In regression simulations, using the wrong window costs a few pe
+  [warn] L114 version-number: - **Link to strategy choice:** not measured in any source. {inferred: from 1.1 and 1.2} a choice that ranks strategies b
+  [warn] L134 decimal-with-attribution: - Full or near-full text read (main text; appendices not): [mac3-bound-li-bt-cpd]{3201} (Sections 1-5; appendices A.3, B
+  [warn] L148 decimal-with-attribution: - Rastogi et al. (2020), the two-sample testing sample-complexity result for Bradley-Terry data, named in [mac3-bound-li
+  [warn] L149 decimal-with-attribution: - Turner et al. (2009), hyperparameter learning for Bayesian online change-point detection, named in [mac3-bound-vdburg-
+
+1 file(s) · 156 resolved/non-broken citation(s) · 0 broken · 0 thin · 21 pattern flag(s)
+== borrowing-and-drift
+
+## .research/analysis/campaigns/metagame-advice-comparison-t3/specialists/borrowing-and-drift.md
+  [info] L21 [mac3-drift-nocciola-cointegrated-window]{3303} → reduced-substrate-attestation
+  [info] L22 [mac3-drift-li-adaptive-window-selection]{3304} → reduced-substrate-attestation
+  [info] L24 [mac3-drift-dangauthier-ttt]{3310} → reduced-substrate-attestation
+  [info] L28 [msa-temporal-glickman-dynamic-pc]{403} → reduced-substrate-attestation
+  [info] L32 [mac3-drift-dangauthier-ttt]{3310} → reduced-substrate-attestation
+  [info] L37 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L90 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L105 [msa-temporal-window-dilemma]{406} → reduced-substrate-attestation
+  [info] L145 [mac3-drift-dangauthier-ttt]{3310} → reduced-substrate-attestation
+  [info] L153 [mac3-drift-dangauthier-ttt]{3310} → reduced-substrate-attestation
+  [info] L155 [mac3-drift-li-adaptive-window-selection]{3304} → reduced-substrate-attestation
+  [info] L160 [mac3-drift-nocciola-cointegrated-window]{3303} → reduced-substrate-attestation
+  [info] L160 [mac3-drift-li-adaptive-window-selection]{3304} → reduced-substrate-attestation
+  [info] L160 [mac3-drift-dangauthier-ttt]{3310} → reduced-substrate-attestation
+  [info] L160 [msa-temporal-glickman-dynamic-pc]{403} → reduced-substrate-attestation
+  [info] L160 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L160 [msa-temporal-window-dilemma]{406} → reduced-substrate-attestation
+  [info] L168 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L169 [msa-temporal-glickman-dynamic-pc]{403} → reduced-substrate-attestation
+  [info] L174 [mac3-drift-li-adaptive-window-selection]{3304} → reduced-substrate-attestation
+  [warn] L22 decimal-with-attribution: - Adaptive selection of window length is an active line; the introduction of one 2026 paper attributes combinations of r
+  [warn] L45 comparative-superlative: - Drift confined to a region of input space is handled by dropping data only in that region; the region is defined by de
+  [warn] L50 decimal-with-attribution: - Importance weighting is consistent but "can also produce an unstable predictor due to high variance of the importance 
+  [warn] L76 version-number: - Window choice, no break to a large break: relative MSFE from 1.03 (cost of a hedged window when nothing broke) to 0.74
+  [warn] L77 version-number: - Time-varying against static in sports prediction: log-loss gaps of 0.003 to 0.062 [mac3-drift-maystre-flexible-dynamic
+  [warn] L79 version-number: - Borrowing: fixed-discount borrowing inflated type I error to 0.156 and 0.428 under moderate and large between-trial he
+  [warn] L90 decimal-with-attribution: | H5 agreement-weighted | yes {confidence: search-summary} [msa-temporal-hobbs-commensurate]{404} | trial practice [mac3
+  [warn] L123 version-number: **Time-varying strength model (H4) warranted if:** later-result prediction under a rolling origin shows gains over both 
+  [warn] L139 decimal-with-attribution: 5. Power. Before running 1, state the log-loss gap that would matter to the owner and the number of later matches needed
+  [warn] L139 version-number: 5. Power. Before running 1, state the log-loss gap that would matter to the owner and the number of later matches needed
+  [warn] L159 decimal-with-attribution: - Read in substantial part from PDF text: [mac3-drift-pesaran-timmermann-window]{3301} (working-paper version, not the j
+  [warn] L161 decimal-with-attribution: - Not read: Glickman 2001 full text, Hobbs et al. 2011 full text, Raftery, Karny and Ettler 2010 (the fetched PDF would 
+  [warn] L173 decimal-with-attribution: - Schmidli et al. 2014 (Biometrics), named as the source of the robust meta-analytic-predictive prior [mac3-drift-weru-r
+  [warn] L174 decimal-with-attribution: - Clark and McCracken 2009 and Giraitis et al. 2013, named as window-combination and downweighting-rate papers [mac3-dri
+
+1 file(s) · 142 resolved/non-broken citation(s) · 0 broken · 0 thin · 14 pattern flag(s)

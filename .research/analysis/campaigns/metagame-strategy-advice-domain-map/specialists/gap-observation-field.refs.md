@@ -1,0 +1,16 @@
+# References — gap-observation-field (block 600-699)
+
+600. **msa-gapobs-mcshane2016** — McShane, Böckenholt, Hansen, Adjusting for Publication Bias in Meta-Analysis: An Evaluation of Selection Methods and Some Cautionary Notes (Perspectives on Psychological Science 11(5), 2016), fetched 2026-12-20. Source: https://faculty.ucmerced.edu/jvevea/classes/290_21/readings/week%2012/McShane%20et%20al%202016.pdf
+601. **msa-gapobs-almalik-copas** — Almalik, Zhan, van den Heuvel, Copas' method is sensitive to different mechanisms of publication bias (arXiv:2007.15955), fetched 2026-12-20. Source: https://arxiv.org/pdf/2007.15955
+602. **msa-gapobs-horowitz-manski** — Horowitz & Manski, Censoring of Outcomes and Regressors due to Survey Nonresponse (working paper, Oct 1995), fetched 2026-12-20. Source: https://econwpa.ub.uni-muenchen.de/econ-wp/em/papers/9602/9602007.pdf
+603. **msa-gapobs-binette-mse** — Binette & Steorts, On the Reliability of Multiple Systems Estimation for the Quantification of Modern Slavery (arXiv:2112.01594), fetched 2026-12-20. Source: https://arxiv.org/pdf/2112.01594
+604. **msa-gapobs-sun-crc-partial** — Sun, Van Baelen, Plettinckx, Crawford, Dependence-robust confidence intervals for capture-recapture surveys (arXiv:2008.00127v2), fetched 2026-12-20. Source: https://arxiv.org/pdf/2008.00127
+605. **msa-gapobs-hohle-nowcast** — Höhle & an der Heiden, Bayesian Nowcasting during the STEC O104:H4 Outbreak in Germany, 2011 (Biometrics preprint), fetched 2026-12-20. Source: https://staff.math.su.se/hoehle/pubs/hoehle_anderheiden2014-preprint.pdf
+606. **msa-gapobs-mackenzie-occupancy** — MacKenzie et al., Estimating site occupancy rates when detection probabilities are less than one (Ecology 83(8), 2002; abstract record only), fetched 2026-12-20. Source: https://pubs.usgs.gov/publication/5224176
+607. **msa-gapobs-szikla-swiss** — Sziklai, Biró, Csató, The efficacy of tournament designs (arXiv:2103.06023v4), fetched 2026-12-20. Source: https://arxiv.org/pdf/2103.06023
+608. **msa-gapobs-cseh-gambit** — Cseh, Führlich, Lenzner, The Swiss Gambit (arXiv:2302.10595), fetched 2026-12-20. Source: https://arxiv.org/pdf/2302.10595
+609. **msa-gapobs-zuparic-hearthstone** — Zuparic, Khuu, Zach, Information theory and player archetype choice in Hearthstone (arXiv:2008.07663v2), fetched 2026-12-20. Source: https://arxiv.org/pdf/2008.07663
+610. **msa-gapobs-chiba-markov** — Chiba, Hino, Akaho, Murata, Time-Varying Transition Probability Matrix Estimation and Its Application to Brand Share Analysis (PLOS ONE 12(1), 2017), fetched 2026-12-20. Source: https://tsukuba.repo.nii.ac.jp/record/40366/files/PO_12-1-e0169981.pdf
+611. **msa-gapobs-langrene-bass** — Langrené, Liu, Wu, Zhi, The dynamics of innovation diffusion: A survey of Bass-type models (arXiv:2602.19488), fetched 2026-12-20. Source: https://arxiv.org/pdf/2602.19488
+612. **msa-gapobs-pearl-transport** — Pearl & Bareinboim, External Validity: From Do-Calculus to Transportability Across Populations (Statistical Science 29(4), 2014; arXiv:1503.01603), fetched 2026-12-20. Source: https://arxiv.org/pdf/1503.01603
+613. **msa-gapobs-magicgg-data** — magic.gg, How big data is and isn't changing professional Magic (practitioner interviews; tool-processed extract), fetched 2026-12-20. Source: https://magic.gg/news/how-big-data-is-and-isnt-changing-professional-magic

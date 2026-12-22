@@ -1,0 +1,31 @@
+
+## .research/analysis/campaigns/metagame-advice-comparison-t3/parent.md
+  [info] L49 [mac3-memb-thoughtscour-archetypes]{3012} → reduced-substrate-attestation
+  [info] L49 [mac3-drift-nocciola-cointegrated-window]{3303} → reduced-substrate-attestation
+  [info] L49 [mac3-drift-li-adaptive-window-selection]{3304} → reduced-substrate-attestation
+  [info] L49 [mac3-drift-dangauthier-ttt]{3310} → reduced-substrate-attestation
+  [info] L105 [msa-practice-riot-balance-framework]{106} → reduced-substrate-attestation
+  [info] L105 [msa-practice-seemeta-tft]{113} → reduced-substrate-attestation
+  [info] L161 [msa-units-pfr974-lda]{501} → reduced-substrate-attestation
+  [info] L182 [msa-units-claravy]{505} → reduced-substrate-attestation
+  [info] L186 [msa-gappilot-greenhill-horizontal]{716} → reduced-substrate-attestation
+  [info] L194 [msa-units-pfr974-lda]{501} → reduced-substrate-attestation
+  [info] L279 [msa-temporal-hobbs-commensurate]{404} → reduced-substrate-attestation
+  [info] L279 [msa-temporal-glickman-dynamic-pc]{403} → reduced-substrate-attestation
+  [warn] L54 decimal-with-attribution: Three sources were attested twice by different facets. The figures used here come from one record of each pair where onl
+  [warn] L80 named-feature-claim: When groups are defined by clustering and then compared on the same data, a classical test of their difference "yields a
+  [warn] L91 decimal-with-attribution: Stated failure cases. A related ordered-block network model lost to unconstrained blocks where cycles were built into si
+  [warn] L93 decimal-with-attribution: No grouping. Outcomes were modelled from the component list on bot play: 299,680 games among 400 decks made by "randomly
+  [warn] L130 version-number: - A Gaussian-process model against its constant version, chronological split, log loss: 0.552 against 0.581 (tennis), 0.
+  [warn] L135 decimal-with-attribution: Windows, from forecasting with breaks. In one simulated regression design (break dates at 25%, 50% or 75% of the sample;
+  [warn] L135 version-number: Windows, from forecasting with breaks. In one simulated regression design (break dates at 25%, 50% or 75% of the sample;
+  [warn] L149 decimal-with-attribution: Forecasting from components had lower error when components shifted, 1.65% against 2.16% for the aggregate with an inter
+  [warn] L172 version-number: | Window pooling | boundary date not needed | about 0.74 relative error after one kind of break [mac3-drift-pesaran-timm
+  [warn] L178 version-number: 1. **Time-varying against static strength** (`tension`). A Gaussian-process model beats its constant version on four dat
+  [warn] L225 version-number: **Soften the cut with pooled windows or decay.** Evidence: pooling scored about 0.74 after one kind of break and 1.4% to
+  [warn] L229 version-number: **Time-varying strength.** Evidence: gains over a constant model of 0.003 to 0.062 log loss on long histories; none with
+  [warn] L246 version-number: 8. Before any of these, state the difference that would matter and the number of later matches needed to detect it. The 
+  [warn] L268 decimal-with-attribution: - "Oracle" means the setting tuned per series in one benchmark and knowledge of the true change times in another paper [
+  [warn] L294 version-number: - Correction 2, 2026-12-22, after the second adversarial read (5 material, 14 minor; 38 of 40 earlier items resolved, 2 
+
+1 file(s) · 156 resolved/non-broken citation(s) · 0 broken · 0 thin · 15 pattern flag(s)

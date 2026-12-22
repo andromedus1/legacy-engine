@@ -1,0 +1,9 @@
+900. **msa-gap2-roever-heterogeneity** — Röver et al., Summarizing empirical information on between-study heterogeneity for Bayesian random-effects meta-analysis (arXiv 2202.12538v2), fetched 2026-12-20. Source: https://arxiv.org/pdf/2202.12538
+901. **msa-gap2-bartos-empirical-priors** — Bartoš et al., Empirical prior distributions for Bayesian meta-analyses of binary and time to event outcomes (arXiv 2306.11468v1), fetched 2026-12-20. Source: https://arxiv.org/pdf/2306.11468
+902. **msa-gap2-bgk-datadriven-ro** — Bertsimas, Gupta, Kallus, Data-Driven Robust Optimization (arXiv 1401.0212), fetched 2026-12-20. Source: https://arxiv.org/pdf/1401.0212
+903. **msa-gap2-ningyou-review** — Ning and You, Optimization under Uncertainty in the Era of Big Data and Deep Learning (arXiv 1904.01934), fetched 2026-12-20. Source: https://arxiv.org/pdf/1904.01934
+904. **msa-gap2-pbl-scenario-pitfalls** — PBL guide, Scenario analysis, Pitfalls (tool extract), fetched 2026-12-20. Source: https://leidraad.pbl.nl/tools/55
+905. **msa-gap2-pouraboughadareh-gei** — Pour-Aboughadareh et al., Stability Indices to Deciphering the GEI Effect, Plants 11(3):414, fetched 2026-12-20. Source: https://mdpi-res.com/d_attachment/plants/plants-11-00414/article_deploy/plants-11-00414.pdf
+906. **msa-gap2-mantzios-weather** — Mantzios et al., Effects of Weather Parameters on Endurance Running Performance (tool extract), fetched 2026-12-20. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8677617
+907. **msa-gap2-abel-approx-abstraction** — Abel, Hershkowitz, Littman, Near Optimal Behavior via Approximate State Abstraction (arXiv 1701.04113), fetched 2026-12-20. Source: https://arxiv.org/pdf/1701.04113
+908. **msa-gap2-zhang-hierarchy-clustering** — Zhang, Panagiotelis, Li, Constructing hierarchical time series through clustering (arXiv 2404.06064v2), fetched 2026-12-20. Source: https://arxiv.org/pdf/2404.06064
